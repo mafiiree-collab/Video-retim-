@@ -2,9 +2,9 @@
  "width": 1920,
  "height": 1080,
  "fps": 15,
- "timings": "Abdullah_Basfar_192kbps.bin",
- "audio_folder": "Abdullah_Basfar_192kbps",
- "reciter_display": "Abdulloh Basfar",
+ "timings": "Mansour_Al-Salemi.bin",
+ "audio_folder": "",
+ "reciter_display": "Mansour Al-Salimi",
  "title_tpl": "{n}. {name}",
  "screen_language": "uz",
  "bismillah": true,
@@ -181,19 +181,20 @@
    "Quran",
    "Qur'on",
    "Kuran",
-   "Abdullah Basfar",
-   "Abdulloh Basfar",
+   "Mansour Al-Salimi",
+   "Mansur as-Solimiy",
+   "منصور السالمي",
    "word by word",
    "Quran tilovat",
    "Kuran meali"
   ],
   "reciter": {
-   "uz": "Abdulloh Basfar",
-   "tr": "Abdullah Basfar",
-   "ru": "Абдулла Басфар",
-   "ar": "عبد الله بصفر",
-   "en": "Abdullah Basfar",
-   "uz-Latn": "Abdulloh Basfar"
+   "uz": "Mansur as-Solimiy",
+   "uz-Latn": "Mansur as-Solimiy",
+   "tr": "Mansur es-Sâlimî",
+   "ru": "Мансур ас-Салими",
+   "ar": "منصور السالمي",
+   "en": "Mansour Al-Salimi"
   },
   "title": {
    "uz": "{name} surasi ({n}) — {reciter} | soʻzma-soʻz kuzatish, oʻzbekcha tarjima",
@@ -239,5 +240,7 @@
   "ru",
   "en"
  ],
- "zip_prefix": "Abdullah_Basfar"
+ "zip_prefix": "Mansour_Al-Salimi",
+ "audio_mode": "surah",
+ "audio_url": "https://cdn.mp3quran.net/audio/mansour-salimi/r1/{s:03}.mp3"
 }

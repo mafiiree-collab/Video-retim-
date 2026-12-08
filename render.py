@@ -261,11 +261,28 @@ def main():
         ayets = list(range(int(a), int(b or a) + 1))
 
     # oynatma listesi: (anahtar, ses dosyasi, arapca, zamanlama, meal anahtari)
-    items = []
-    if s not in (1, 9) and CFG.get("bismillah", True):
-        items.append(("b", "001001.mp3", 1, 1))
-    for a in ayets:
-        items.append((str(a), f"{s:03}{a:03}.mp3", s, a))
+    # oynatma listesi: (anahtar, sure, ayet, sure_ms, zamanlama, ses_dosyasi)
+    items, audio_files = [], []
+    if CFG.get("audio_mode") == "surah":
+        # tam sure dosyasi: ayet sinirlari TIM["~s"] icinde
+        path = os.path.join(args.audio, f"{s:03}.mp3")
+        if not os.path.exists(path):
+            sys.exit(f"Ses yok: {path}")
+        fdur = dur_ms(path); audio_files.append(path)
+        L = TIM["~s"][str(s)]
+        if L[0][0] > 0:
+            if s not in (1, 9):
+                items.append(("b", 1, 1, L[0][0], "all"))
+            else:
+                items.append(("i", s, 1, L[0][0], "none"))
+        for a in range(1, len(L) + 1):
+            end = L[a][0] if a < len(L) else fdur
+            items.append((str(a), s, a, max(1, end - L[a - 1][0]), TIM.get(f"{s}:{a}") or []))
+    else:
+        if s not in (1, 9) and CFG.get("bismillah", True):
+            items.append(("b", 1, 1, None, None))
+        for a in ayets:
+            items.append((str(a), s, a, None, None))
 
     bg = make_bg()
     sn = lambda lang: (NAMES.get(lang) or NAMES["en"])[s - 1]
@@ -278,22 +295,26 @@ def main():
               "label": LC.get("label", "")}
 
     tmp = tempfile.mkdtemp()
-    concat_img, concat_aud = [], []
+    concat_img, concat_aud = [], list(audio_files)
     subs = {l: [] for l in langs}
     clock = 0
     total = len(Q[s - 1])
     maxw = W - 2 * CFG["margin"] - 40
     fno = 0
-    for key, fn, rs, ra in items:
-        path = os.path.join(args.audio, fn)
-        if not os.path.exists(path):
-            sys.exit(f"Ses yok: {path}")
-        dur = dur_ms(path)
-        concat_aud.append(path)
+    for key, rs, ra, dur, sg in items:
+        if dur is None:
+            path = os.path.join(args.audio, f"{rs:03}{ra:03}.mp3")
+            if not os.path.exists(path):
+                sys.exit(f"Ses yok: {path}")
+            dur = dur_ms(path)
+            concat_aud.append(path)
+            sg = TIM.get(f"{rs}:{ra}") or []
         raw = Q[rs - 1][ra - 1].split()
         words = [w for w in raw if not MARK.match(w)]
         n = len(words)
-        sg = TIM.get(f"{rs}:{ra}") or []
+        fixed = sg if isinstance(sg, str) else None
+        if fixed:
+            sg = []
         # Arapca yazi boyutu: sigana kadar kucult, sigmazsa sayfala
         for size in range(CFG["arabic_max"], CFG["arabic_min"] - 1, -4):
             ar = ArLayout(words, size, maxw)
@@ -311,10 +332,10 @@ def main():
                 tchunks = [tl]; break
         if tchunks is None:
             tchunks = [tl[i:i + CFG["trans_max_lines"]] for i in range(0, len(tl), CFG["trans_max_lines"])]
-        badge = "﷽" if False else (f"{rs}:{ra}" if key != "b" else "Bismillah")
+        badge = f"{rs}:{ra}"
         if key == "b":
             badge = CFG.get("bismillah_badge", "Bismillah")
-        ayno = int(key) if key != "b" else 0
+        ayno = int(key) if key.isdigit() else 0
 
         # durum degisim anlari
         cuts = sorted(set([0] + [x for k in range(0, len(sg), 4) for x in sg[k + 2:k + 4]] ))
@@ -324,7 +345,7 @@ def main():
             t0, t1 = cuts[i], cuts[i + 1]
             if t1 - t0 < 1:
                 continue
-            st = word_states(sg, n, t0) if sg else [2] * n
+            st = word_states(sg, n, t0) if sg else ([0] * n if fixed == "none" else [2] * n)
             if segs and segs[-1][2] == st:
                 segs[-1][1] = t1
             else:
