@@ -390,7 +390,7 @@ def main():
     base = f"{s:03}_{screen}"
     out = os.path.join(args.out, base + ".mp4")
     subprocess.check_call(["ffmpeg", "-y", "-v", "error",
-                           "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "aud.txt"),
+                           "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "aud.txt"), "-vn", "-map", "0:a",
                            "-c:a", "aac", "-b:a", "128k", os.path.join(tmp, "a.m4a")])
     subprocess.check_call(["ffmpeg", "-y", "-v", "error",
                            "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "img.txt"),
