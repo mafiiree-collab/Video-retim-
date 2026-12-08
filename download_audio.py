@@ -26,7 +26,10 @@ has_seg = bool(REC.get("seg_url") and TIM.get("~s", {}).get(str(s)))
 if REC.get("everyayah"):
     names = ["001001"] + [f"{s:03}{a:03}" for a in range(1, len(Q[s - 1]) + 1)]
     # ayni kaydin baska klasorleri (zamanlama dosyasinin adi genelde ayni kaydin baska kalitesi)
-    alts = [REC["everyayah"]] + [x for x in [os.path.basename(REC["timings"])[:-4]] if x != REC["everyayah"]]
+    import re
+    base = re.sub(r"_?\d+kbps.*$", "", REC["everyayah"])
+    cands = [REC["everyayah"], os.path.basename(REC["timings"])[:-4]] + [f"{base}_{b}kbps" for b in (192, 128, 64, 48, 40, 32)]
+    alts = list(dict.fromkeys(cands))
 
     def one(n):
         return any(get(f"https://everyayah.com/data/{f}/{n}.mp3", os.path.join(out, n + ".mp3")) for f in alts)
