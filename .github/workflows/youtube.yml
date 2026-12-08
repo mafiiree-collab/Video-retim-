@@ -1,8 +1,6 @@
 name: YouTube'a yukle
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 9 * * *"   # her gun (YouTube kotasi Pasifik gece yarisi sifirlanir)
 permissions:
   contents: write
 concurrency: youtube
