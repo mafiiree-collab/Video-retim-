@@ -20,7 +20,36 @@ MARK = re.compile(r"^[ۖ-ۭ٠-٩۰-۹\d]+$")
 
 Q = json.load(open(os.path.join(D, "quran_ar.json"), encoding="utf-8"))
 NAMES = json.load(open(os.path.join(D, "surah_names.json"), encoding="utf-8"))
-TIM = json.loads(gzip.decompress(open(os.path.join(D, CFG["timings"]), "rb").read()))
+KL = json.load(open(os.path.join(HERE, "kariler.json"), encoding="utf-8"))
+KARI = os.environ.get("KARI") or KL["order"][0]
+REC = KL["reciters"][KARI]
+TIM = json.loads(gzip.decompress(open(os.path.join(D, REC["timings"]), "rb").read()))
+VOC = ("يَا", "هَا", "وَيَا")
+
+
+def verse_words(rs, ra, sg):
+    """Metni kelimelere boler ve karinin zamanlamasindaki kelime sayisina uydurur.
+    Bazi zamanlamalar "يَا أَيُّهَا" gibi nida kelimelerini tek kelime sayar."""
+    w = [t for t in Q[rs - 1][ra - 1].split() if not MARK.match(t)]
+    if not sg:
+        return w, sg
+    m = max(sg[1::4])
+    if m == len(w):
+        return w, sg
+    mg, i = [], 0
+    while i < len(w):
+        if w[i] in VOC and i + 1 < len(w):
+            mg.append(w[i] + " " + w[i + 1]); i += 2
+        else:
+            mg.append(w[i]); i += 1
+    if m == len(mg):
+        return mg, sg
+    # nadir durum: zamanlamayi orantili dagit
+    n, out = len(w), []
+    for x in range(0, len(sg), 4):
+        a = min(n - 1, sg[x] * n // m); b = max(a + 1, min(n, sg[x + 1] * n // m))
+        out += [a, b, sg[x + 2], sg[x + 3]]
+    return w, out
 
 
 FONT_DIRS = [D, "/usr/share/fonts/truetype/noto", "/usr/share/fonts/opentype/noto"]
@@ -263,7 +292,7 @@ def main():
     # oynatma listesi: (anahtar, ses dosyasi, arapca, zamanlama, meal anahtari)
     # oynatma listesi: (anahtar, sure, ayet, sure_ms, zamanlama, ses_dosyasi)
     items, audio_files = [], []
-    if CFG.get("audio_mode") == "surah":
+    if os.path.exists(os.path.join(args.audio, f"{s:03}.mp3")) and TIM.get("~s", {}).get(str(s)):
         # tam sure dosyasi: ayet sinirlari TIM["~s"] icinde
         path = os.path.join(args.audio, f"{s:03}.mp3")
         if not os.path.exists(path):
@@ -289,7 +318,7 @@ def main():
     title_name = sn(CFG["languages"][screen].get("names", screen))
     if CFG["languages"][screen].get("latin"):
         title_name = uz_latin(title_name)
-    rec = CFG["youtube"]["reciter"]
+    rec = {k: REC[k] for k in ("uz", "tr", "ru", "en", "ar")}
     header = {"title": CFG["title_tpl"].format(name=title_name, n=s),
               "reciter": rec.get(screen, rec.get(screen.split("-")[0], rec["en"])), "ar": NAMES["ar"][s - 1],
               "label": LC.get("label", "")}
@@ -309,12 +338,11 @@ def main():
             dur = dur_ms(path)
             concat_aud.append(path)
             sg = TIM.get(f"{rs}:{ra}") or []
-        raw = Q[rs - 1][ra - 1].split()
-        words = [w for w in raw if not MARK.match(w)]
-        n = len(words)
         fixed = sg if isinstance(sg, str) else None
         if fixed:
             sg = []
+        words, sg = verse_words(rs, ra, sg)
+        n = len(words)
         # Arapca yazi boyutu: sigana kadar kucult, sigmazsa sayfala
         for size in range(CFG["arabic_max"], CFG["arabic_min"] - 1, -4):
             ar = ArLayout(words, size, maxw)

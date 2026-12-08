@@ -2,11 +2,17 @@ name: Videolari olustur
 # istek.json degisince calisir: {"sureler": "1-114", "diller": ["uz","tr"]}
 on:
   push:
-    branches: [main]
+    branches: [kuran-video]
     paths: [istek.json]
   workflow_dispatch:
+    inputs:
+      kari:
+        description: "Kari kimligi (kariler.json); bos = istek.json"
+        default: ""
+        required: false
 permissions:
   contents: write
+  actions: write
 concurrency: videolar
 jobs:
   hazirla:
@@ -14,6 +20,7 @@ jobs:
     outputs:
       liste: ${{ steps.l.outputs.liste }}
       diller: ${{ steps.l.outputs.diller }}
+      kari: ${{ steps.l.outputs.kari }}
     steps:
       - uses: actions/checkout@v4
       - id: l
@@ -25,6 +32,9 @@ jobs:
               a,_,b=p.partition("-"); out+=range(int(a),int(b or a)+1)
           print("liste="+json.dumps(sorted(set(x for x in out if 1<=x<=114))))
           print("diller="+json.dumps(r["diller"]))
+          k="${{ github.event.inputs.kari }}" or r.get("kari") or json.load(open("kariler.json"))["order"][0]
+          assert k in json.load(open("kariler.json"))["reciters"], k
+          print("kari="+k)
           E
       - name: Ek dillerin meallerini indir
         run: python3 fetch_translations.py
@@ -39,13 +49,15 @@ jobs:
         run: |
           for d in $(python3 -c "import json;print(' '.join(json.load(open('istek.json'))['diller']))"); do
             gh release delete parca-$d --cleanup-tag -y 2>/dev/null || true
-            gh release create parca-$d --target main --prerelease --title "gecici $d" --notes "gecici, paketlenince silinir"
+            gh release create parca-$d --target kuran-video --prerelease --title "gecici $d" --notes "gecici, paketlenince silinir"
           done
-          gh release view kuran-videolari >/dev/null 2>&1 || gh release create kuran-videolari --target main --title "Kur'an videolari (zip)" --notes "Kelime takipli, mealli Kur'an videolari"
+          gh release view kuran-videolari >/dev/null 2>&1 || gh release create kuran-videolari --target kuran-video --title "Kur'an videolari (zip)" --notes "Kelime takipli, mealli Kur'an videolari"
 
   video:
     needs: hazirla
     runs-on: ubuntu-latest
+    env:
+      KARI: ${{ needs.hazirla.outputs.kari }}
     strategy:
       fail-fast: false
       max-parallel: 20
@@ -63,7 +75,7 @@ jobs:
           pip install -q pillow
           python3 -c "from PIL import features;assert features.check('raqm'),'raqm yok'"
       - name: Sesleri indir
-        run: bash download_audio.sh ${{ matrix.sure }} audio
+        run: python3 download_audio.py ${{ matrix.sure }} audio
       - name: Her dil icin video
         env:
           GH_TOKEN: ${{ github.token }}
@@ -78,7 +90,10 @@ jobs:
 
   paketle:
     needs: [hazirla, video]
+    if: always() && needs.hazirla.result == 'success'
     runs-on: ubuntu-latest
+    env:
+      KARI: ${{ needs.hazirla.outputs.kari }}
     strategy:
       matrix:
         dil: ${{ fromJson(needs.hazirla.outputs.diller) }}
@@ -90,6 +105,30 @@ jobs:
         run: |
           d=${{ matrix.dil }}
           gh release download parca-$d -D parca
+          python3 -c "
+          import os,json
+          have={int(f[:3]) for f in os.listdir('parca') if f.endswith('_$d.mp4')}
+          miss=[x for x in json.loads('${{ needs.hazirla.outputs.liste }}') if x not in have]
+          if miss: open('eksik.txt','w').write(' '.join(map(str,miss)))
+          print('eksik sureler:',miss)"
           python3 pack.py $d parca zip | tee adlar.txt
           for z in $(cat adlar.txt); do gh release upload kuran-videolari zip/$z --clobber; done
           gh release delete parca-$d --cleanup-tag -y
+
+  sonraki:
+    # bir kari bitince siradakini baslatir (istek.json "zincir": true ise)
+    needs: [hazirla, paketle]
+    if: always() && needs.hazirla.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          KARI: ${{ needs.hazirla.outputs.kari }}
+        run: |
+          N=$(python3 -c "
+          import json,os
+          r=json.load(open('istek.json')); o=json.load(open('kariler.json'))['order']; k=os.environ['KARI']
+          if r.get('zincir') and k in o and o.index(k)+1<len(o): print(o[o.index(k)+1])")
+          echo "siradaki: $N"
+          [ -n "$N" ] && gh workflow run render.yml -f kari=$N || true

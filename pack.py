@@ -9,6 +9,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 NAMES = json.load(open(os.path.join(HERE, "data", "surah_names.json"), encoding="utf-8"))
 LIMIT = int(1.9 * 1024 ** 3)
+KL = json.load(open(os.path.join(HERE, "kariler.json"), encoding="utf-8"))
+CFG["zip_prefix"] = KL["reciters"][os.environ.get("KARI") or KL["order"][0]]["zip"]
 
 lang, src, dst = sys.argv[1:4]
 os.makedirs(dst, exist_ok=True)

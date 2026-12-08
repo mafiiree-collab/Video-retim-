@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Karinin bir suresinin seslerini indirir.  Kullanim: KARI=... python download_audio.py <sure> <klasor>
+Once everyayah'tan ayet ayet; eksik varsa ve tam sure kaynagi + zamanlamasi varsa tam sure dosyasi."""
+import gzip, json, os, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+HERE = os.path.dirname(os.path.abspath(__file__))
+KL = json.load(open(os.path.join(HERE, "kariler.json"), encoding="utf-8"))
+REC = KL["reciters"][os.environ.get("KARI") or KL["order"][0]]
+Q = json.load(open(os.path.join(HERE, "data", "quran_ar.json"), encoding="utf-8"))
+TIM = json.loads(gzip.decompress(open(os.path.join(HERE, "data", REC["timings"]), "rb").read()))
+s, out = int(sys.argv[1]), sys.argv[2]
+os.makedirs(out, exist_ok=True)
+
+
+def get(url, path):
+    if os.path.exists(path) and os.path.getsize(path) > 0:
+        return True
+    r = subprocess.run(["curl", "-sfL", "--retry", "6", "--retry-delay", "4", "-o", path, url])
+    if r.returncode or not os.path.exists(path) or os.path.getsize(path) == 0:
+        if os.path.exists(path): os.remove(path)
+        return False
+    return True
+
+
+has_seg = bool(REC.get("seg_url") and TIM.get("~s", {}).get(str(s)))
+if REC.get("everyayah"):
+    names = ["001001"] + [f"{s:03}{a:03}" for a in range(1, len(Q[s - 1]) + 1)]
+    with ThreadPoolExecutor(8) as ex:
+        ok = list(ex.map(lambda n: get(f"https://everyayah.com/data/{REC['everyayah']}/{n}.mp3", os.path.join(out, n + ".mp3")), names))
+    if all(ok):
+        print("ayet ayet indirildi:", len(names)); sys.exit(0)
+    print("eksik ayet:", [n for n, o in zip(names, ok) if not o][:10])
+    if not has_seg:
+        sys.exit("ses eksik ve tam sure kaynagi yok")
+    for n in names[1:]:
+        p = os.path.join(out, n + ".mp3")
+        if os.path.exists(p): os.remove(p)
+if not has_seg:
+    sys.exit("ses kaynagi yok")
+if not get(REC["seg_url"] + f"{s:03}.mp3", os.path.join(out, f"{s:03}.mp3")):
+    sys.exit("tam sure indirilemedi")
+print("tam sure indirildi")

@@ -10,6 +10,10 @@ import json, os, sys, glob, urllib.request, urllib.parse, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 YT = CFG["youtube"]
+KL = json.load(open(os.path.join(HERE, "kariler.json"), encoding="utf-8"))
+REC = KL["reciters"][os.environ.get("KARI") or KL["order"][0]]
+YT["reciter"] = {k: REC[k] for k in ("uz", "tr", "ru", "en", "ar")}
+YT["tags"] = ["Quran", "Qur'on", "Kuran", REC["en"], REC["uz"], REC["ar"], "word by word", "Quran tilovat", "Kuran meali"]
 NAMES = json.load(open(os.path.join(HERE, "data", "surah_names.json"), encoding="utf-8"))
 Q = json.load(open(os.path.join(HERE, "data", "quran_ar.json"), encoding="utf-8"))
 META_F = os.path.join(HERE, "data", "translations_extra_meta.json")
