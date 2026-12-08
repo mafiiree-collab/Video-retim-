@@ -90,7 +90,7 @@ jobs:
 
   paketle:
     needs: [hazirla, video]
-    if: always() && needs.hazirla.result == 'success'
+    if: ${{ !cancelled() && needs.hazirla.result == 'success' }}
     runs-on: ubuntu-latest
     env:
       KARI: ${{ needs.hazirla.outputs.kari }}
@@ -118,7 +118,7 @@ jobs:
   sonraki:
     # bir kari bitince siradakini baslatir (istek.json "zincir": true ise)
     needs: [hazirla, paketle]
-    if: always() && needs.hazirla.result == 'success'
+    if: ${{ !cancelled() && needs.hazirla.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
