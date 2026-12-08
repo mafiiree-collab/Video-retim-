@@ -2,7 +2,7 @@ name: Videolari olustur
 # istek.json degisince calisir: {"sureler": "1-114", "diller": ["uz","tr"]}
 on:
   push:
-    branches: [kuran-video]
+    branches: [main]
     paths: [istek.json]
   workflow_dispatch:
     inputs:
@@ -49,9 +49,9 @@ jobs:
         run: |
           for d in $(python3 -c "import json;print(' '.join(json.load(open('istek.json'))['diller']))"); do
             gh release delete parca-$d --cleanup-tag -y 2>/dev/null || true
-            gh release create parca-$d --target kuran-video --prerelease --title "gecici $d" --notes "gecici, paketlenince silinir"
+            gh release create parca-$d --target main --prerelease --title "gecici $d" --notes "gecici, paketlenince silinir"
           done
-          gh release view kuran-videolari >/dev/null 2>&1 || gh release create kuran-videolari --target kuran-video --title "Kur'an videolari (zip)" --notes "Kelime takipli, mealli Kur'an videolari"
+          gh release view kuran-videolari >/dev/null 2>&1 || gh release create kuran-videolari --target main --title "Kur'an videolari (zip)" --notes "Kelime takipli, mealli Kur'an videolari"
 
   video:
     needs: hazirla
