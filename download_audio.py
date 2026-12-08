@@ -25,8 +25,13 @@ def get(url, path):
 has_seg = bool(REC.get("seg_url") and TIM.get("~s", {}).get(str(s)))
 if REC.get("everyayah"):
     names = ["001001"] + [f"{s:03}{a:03}" for a in range(1, len(Q[s - 1]) + 1)]
+    # ayni kaydin baska klasorleri (zamanlama dosyasinin adi genelde ayni kaydin baska kalitesi)
+    alts = [REC["everyayah"]] + [x for x in [os.path.basename(REC["timings"])[:-4]] if x != REC["everyayah"]]
+
+    def one(n):
+        return any(get(f"https://everyayah.com/data/{f}/{n}.mp3", os.path.join(out, n + ".mp3")) for f in alts)
     with ThreadPoolExecutor(8) as ex:
-        ok = list(ex.map(lambda n: get(f"https://everyayah.com/data/{REC['everyayah']}/{n}.mp3", os.path.join(out, n + ".mp3")), names))
+        ok = list(ex.map(one, names))
     if all(ok):
         print("ayet ayet indirildi:", len(names)); sys.exit(0)
     print("eksik ayet:", [n for n, o in zip(names, ok) if not o][:10])
