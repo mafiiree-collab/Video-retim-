@@ -1,0 +1,43 @@
+name: YouTube'a yukle
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * *"   # her gun (YouTube kotasi Pasifik gece yarisi sifirlanir)
+permissions:
+  contents: write
+concurrency: youtube
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Siradaki videolari indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dl
+          # sira: video_languages sirasiyla, her dilde 1..114; yuklenmemis ilk 6 video
+          python3 - > liste.txt <<'P'
+          import json,os
+          st=json.load(open("yukleme.json")) if os.path.exists("yukleme.json") else {}
+          for d in json.load(open("config.json"))["video_languages"]:
+              for s in range(1,115):
+                  if not st.get(f"{d}/{s}",{}).get("video"): print(d, f"{s:03}")
+          P
+          n=0
+          while read d s; do
+            if gh release download video-$d -p "${s}_${d}.mp4" -p "${s}_${d}_thumb.jpg" -D dl 2>/dev/null; then n=$((n+1)); fi
+            [ $n -ge 6 ] && break
+          done < liste.txt
+          ls -la dl
+      - name: Yukle
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 upload_youtube.py
+      - name: Kaldigi yeri kaydet
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add yukleme.json 2>/dev/null && git commit -m "YouTube yukleme durumu" && git push || true

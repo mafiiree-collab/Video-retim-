@@ -1,0 +1,95 @@
+name: Videolari olustur
+# istek.json degisince calisir: {"sureler": "1-114", "diller": ["uz","tr"]}
+on:
+  push:
+    branches: [main]
+    paths: [istek.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: videolar
+jobs:
+  hazirla:
+    runs-on: ubuntu-latest
+    outputs:
+      liste: ${{ steps.l.outputs.liste }}
+      diller: ${{ steps.l.outputs.diller }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'E'
+          import json
+          r=json.load(open("istek.json")); out=[]
+          for p in str(r["sureler"]).replace(" ","").split(","):
+              a,_,b=p.partition("-"); out+=range(int(a),int(b or a)+1)
+          print("liste="+json.dumps(sorted(set(x for x in out if 1<=x<=114))))
+          print("diller="+json.dumps(r["diller"]))
+          E
+      - name: Ek dillerin meallerini indir
+        run: python3 fetch_translations.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ekmeal
+          path: data/translations_extra*.json
+          retention-days: 2
+      - name: Gecici surumler
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for d in $(python3 -c "import json;print(' '.join(json.load(open('istek.json'))['diller']))"); do
+            gh release delete parca-$d --cleanup-tag -y 2>/dev/null || true
+            gh release create parca-$d --target main --prerelease --title "gecici $d" --notes "gecici, paketlenince silinir"
+          done
+          gh release view kuran-videolari >/dev/null 2>&1 || gh release create kuran-videolari --target main --title "Kur'an videolari (zip)" --notes "Kelime takipli, mealli Kur'an videolari"
+
+  video:
+    needs: hazirla
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        sure: ${{ fromJson(needs.hazirla.outputs.liste) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ekmeal
+          path: data
+      - name: Araclar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 fonts-noto-core >/dev/null
+          pip install -q pillow
+          python3 -c "from PIL import features;assert features.check('raqm'),'raqm yok'"
+      - name: Sesleri indir
+        run: bash download_audio.sh ${{ matrix.sure }} audio
+      - name: Her dil icin video
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(printf "%03d" ${{ matrix.sure }})
+          for d in $(python3 -c "import json;print(' '.join(json.load(open('istek.json'))['diller']))"); do
+            python3 render.py --sure ${{ matrix.sure }} --audio audio --out out --dil $d
+            python3 meta_text.py ${{ matrix.sure }} $d out
+            gh release upload parca-$d out/${N}_$d.mp4 out/${N}_${d}_thumb.jpg out/${N}_$d.txt --clobber
+            rm -f out/${N}_$d.mp4
+          done
+
+  paketle:
+    needs: [hazirla, video]
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        dil: ${{ fromJson(needs.hazirla.outputs.diller) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip yap ve yukle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          d=${{ matrix.dil }}
+          gh release download parca-$d -D parca
+          python3 pack.py $d parca zip | tee adlar.txt
+          for z in $(cat adlar.txt); do gh release upload kuran-videolari zip/$z --clobber; done
+          gh release delete parca-$d --cleanup-tag -y

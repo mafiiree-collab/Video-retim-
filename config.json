@@ -1,0 +1,243 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 15,
+ "timings": "Abdullah_Basfar_192kbps.bin",
+ "audio_folder": "Abdullah_Basfar_192kbps",
+ "reciter_display": "Abdulloh Basfar",
+ "title_tpl": "{n}. {name}",
+ "screen_language": "uz",
+ "bismillah": true,
+ "bismillah_badge": "Bismillah",
+ "arabic_font": "AmiriQuran-Regular.ttf",
+ "arabic_max": 84,
+ "arabic_min": 60,
+ "arabic_max_lines": 3,
+ "arabic_line_height": 1.75,
+ "arabic_top": 300,
+ "trans_top": 760,
+ "trans_max": 40,
+ "trans_min": 30,
+ "trans_max_lines": 4,
+ "srt_chunk_chars": 110,
+ "margin": 90,
+ "bg_top": [
+  33,
+  92,
+  160
+ ],
+ "bg_bottom": [
+  14,
+  22,
+  44
+ ],
+ "color_read": [
+  255,
+  255,
+  255
+ ],
+ "color_current": [
+  255,
+  255,
+  255
+ ],
+ "color_wait": [
+  150,
+  172,
+  205
+ ],
+ "strip_brackets": false,
+ "languages": {
+  "uz": {
+   "source": "uz.sodik",
+   "names": "uz",
+   "yt": "uz",
+   "label": "Ўзбекча таржима"
+  },
+  "uz-Latn": {
+   "source": "uz.sodik",
+   "names": "uz",
+   "latin": true,
+   "yt": "uz-Latn",
+   "label": "Oʻzbekcha tarjima"
+  },
+  "tr": {
+   "source": "tr.diyanet",
+   "names": "tr",
+   "yt": "tr",
+   "label": "Türkçe meal"
+  },
+  "ru": {
+   "source": "ru.kuliev",
+   "names": "ru",
+   "yt": "ru",
+   "label": "Перевод на русский"
+  },
+  "en": {
+   "source": "en.sahih",
+   "names": "en",
+   "yt": "en",
+   "label": "English translation"
+  },
+  "kk": {
+   "source": "extra.kk",
+   "names": "en",
+   "yt": "kk",
+   "label": "Қазақша аударма"
+  },
+  "tg": {
+   "source": "extra.tg",
+   "names": "en",
+   "yt": "tg",
+   "label": "Тарҷумаи тоҷикӣ"
+  },
+  "ky": {
+   "source": "extra.ky",
+   "names": "en",
+   "yt": "ky",
+   "label": "Кыргызча котормо"
+  },
+  "az": {
+   "source": "extra.az",
+   "names": "en",
+   "yt": "az",
+   "label": "Azərbaycanca tərcümə"
+  },
+  "id": {
+   "source": "extra.id",
+   "names": "en",
+   "yt": "id",
+   "label": "Terjemahan Indonesia"
+  },
+  "ms": {
+   "source": "extra.ms",
+   "names": "en",
+   "yt": "ms",
+   "label": "Terjemahan Melayu"
+  },
+  "ur": {
+   "source": "extra.ur",
+   "names": "en",
+   "yt": "ur",
+   "label": "Urdu",
+   "rtl": true,
+   "font": "Amiri-Regular.ttf"
+  },
+  "fa": {
+   "source": "extra.fa",
+   "names": "en",
+   "yt": "fa",
+   "label": "Farsi",
+   "rtl": true,
+   "font": "Amiri-Regular.ttf"
+  },
+  "bn": {
+   "source": "extra.bn",
+   "names": "en",
+   "yt": "bn",
+   "label": "Bangla",
+   "font": "NotoSansBengali-Regular.ttf"
+  },
+  "ar": {
+   "source": "extra.ar",
+   "names": "en",
+   "yt": "ar",
+   "label": "Arabic",
+   "rtl": true,
+   "font": "Amiri-Regular.ttf"
+  },
+  "sq": {
+   "source": "extra.sq",
+   "names": "en",
+   "yt": "sq",
+   "label": "Përkthim shqip"
+  },
+  "bs": {
+   "source": "extra.bs",
+   "names": "en",
+   "yt": "bs",
+   "label": "Bosanski prijevod"
+  },
+  "ha": {
+   "source": "extra.ha",
+   "names": "en",
+   "yt": "ha",
+   "label": "Hausa"
+  },
+  "so": {
+   "source": "extra.so",
+   "names": "en",
+   "yt": "so",
+   "label": "Soomaali"
+  }
+ },
+ "youtube": {
+  "privacy": "public",
+  "category": "27",
+  "default_language": "uz",
+  "daily_quota": 9500,
+  "thumbnail": true,
+  "tags": [
+   "Quran",
+   "Qur'on",
+   "Kuran",
+   "Abdullah Basfar",
+   "Abdulloh Basfar",
+   "word by word",
+   "Quran tilovat",
+   "Kuran meali"
+  ],
+  "reciter": {
+   "uz": "Abdulloh Basfar",
+   "tr": "Abdullah Basfar",
+   "ru": "Абдулла Басфар",
+   "ar": "عبد الله بصفر",
+   "en": "Abdullah Basfar",
+   "uz-Latn": "Abdulloh Basfar"
+  },
+  "title": {
+   "uz": "{name} surasi ({n}) — {reciter} | soʻzma-soʻz kuzatish, oʻzbekcha tarjima",
+   "uz-Latn": "{name} surasi ({n}) — {reciter} | soʻzma-soʻz kuzatish, oʻzbekcha tarjima",
+   "tr": "{name} Suresi ({n}) — {reciter} | Kelime takipli, Türkçe meal",
+   "ru": "Сура {name} ({n}) — {reciter} | пословная подсветка, перевод на русский",
+   "en": "Surah {name} ({n}) — {reciter} | Word by word · {label}",
+   "id": "Surah {name} ({n}) — {reciter} | Per kata, terjemahan Indonesia",
+   "az": "{name} surəsi ({n}) — {reciter} | Söz-söz izləmə, Azərbaycanca tərcümə"
+  },
+  "description": {
+   "uz": "{name} surasi, {ayat} oyat. Qori: {reciter}.\nOʻqilayotgan soʻz ekranda belgilanadi.\nTarjima: {translator}.",
+   "tr": "{name} Suresi, {ayat} ayet. Kâri: {reciter}.\nOkunan kelime ekranda işaretlenir.\nMeal: {translator}.",
+   "ru": "Сура {name}, {ayat} аятов. Чтец: {reciter}.\nЧитаемое слово подсвечивается на экране.\nПеревод: {translator}.",
+   "en": "Surah {name}, {ayat} verses. Reciter: {reciter}.\nThe word being recited is highlighted on screen.\nTranslation: {translator}."
+  },
+  "playlist_ids": {
+   "uz": "",
+   "uz-Latn": "",
+   "tr": "",
+   "ru": "",
+   "en": "",
+   "kk": "",
+   "tg": "",
+   "ky": "",
+   "az": "",
+   "id": "",
+   "ms": "",
+   "ur": "",
+   "fa": "",
+   "bn": "",
+   "ar": "",
+   "sq": "",
+   "bs": "",
+   "ha": "",
+   "so": ""
+  }
+ },
+ "make_srt": false,
+ "video_languages": [
+  "uz",
+  "tr",
+  "ru",
+  "en"
+ ],
+ "zip_prefix": "Abdullah_Basfar"
+}

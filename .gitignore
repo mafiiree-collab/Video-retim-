@@ -1,0 +1,6 @@
+audio/
+out/
+dl/
+testaudio/
+testout/
+__pycache__/
