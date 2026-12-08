@@ -119,6 +119,10 @@ jobs:
           miss=[x for x in json.loads('${{ needs.hazirla.outputs.liste }}') if x not in have]
           if miss: open('eksik.txt','w').write(' '.join(map(str,miss)))
           print('eksik sureler:',miss)"
+          # tam (114) calistirmada eksik sure kaldiysa onlari ayri zip olarak bir kez daha dene
+          if [ -f eksik.txt ] && [ "$(python3 -c "import json;print(len(json.loads('${{ needs.hazirla.outputs.liste }}')))")" = "114" ]; then
+            gh workflow run render.yml -f kari=$KARI -f sureler="$(tr ' ' ',' < eksik.txt)" -f zincir=hayir || true
+          fi
           python3 pack.py $d parca zip | tee adlar.txt
           for z in $(cat adlar.txt); do gh release upload kuran-videolari zip/$z --clobber; done
           gh release delete parca-${{ needs.hazirla.outputs.kari }}-$d --cleanup-tag -y
