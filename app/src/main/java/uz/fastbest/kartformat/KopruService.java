@@ -20,7 +20,15 @@ public class KopruService extends Service {
     static final String ACT_ONCE = "uz.fastbest.kartformat.KOPRU_ONCE";
     private static final String CH = "kopru";
     private static final int NID = 4061;
-    private static final long PERIOD = 20000;
+    /** Komut gelince hızlı kontrol, uzun süre iş yoksa yavaşlar (GitHub'da 304 yanıtları kota harcamaz). */
+    static long period(Context c) {
+        long idle = System.currentTimeMillis() - Kopru.sp(c).getLong("active", 0);
+        if (idle < 15 * 60_000L) return 3000;
+        if (idle < 60 * 60_000L) return 10000;
+        return 30000;
+    }
+
+    private android.os.PowerManager.WakeLock wl;
 
     private final Object waiter = new Object();
     private volatile boolean alive, kick;
@@ -99,12 +107,25 @@ public class KopruService extends Service {
 
     private void loop() {
         while (alive) {
-            String hm = new SimpleDateFormat("HH:mm", Locale.US).format(new Date());
+            String hm = new SimpleDateFormat("HH:mm:ss", Locale.US).format(new Date());
             try {
-                int n = Kopru.sync(this);
+                // Ekran kapalıyken de işlem yarıda kalmasın
+                if (wl == null) {
+                    wl = ((android.os.PowerManager) getSystemService(POWER_SERVICE))
+                            .newWakeLock(android.os.PowerManager.PARTIAL_WAKE_LOCK, "gravity:kopru");
+                    wl.setReferenceCounted(false);
+                }
+                wl.acquire(30 * 60_000L);
+                int n;
+                try {
+                    n = Kopru.sync(this);
+                } finally {
+                    if (wl.isHeld()) wl.release();
+                }
                 int w = Kopru.waiting(this).length();
+                long per = period(this) / 1000;
                 show((n > 0 ? n + " komut uygulandı • " : "") + (w > 0 ? w + " onay bekliyor • " : "")
-                        + "son eşitleme " + hm);
+                        + "son kontrol " + hm + " • " + per + " sn'de bir");
             } catch (Exception e) {
                 String m = e.getMessage() == null ? e.toString() : e.getMessage();
                 Kopru.log(this, "Hata: " + m);
@@ -120,7 +141,7 @@ public class KopruService extends Service {
             synchronized (waiter) {
                 if (!kick) {
                     try {
-                        waiter.wait(PERIOD);
+                        waiter.wait(period(this));
                     } catch (InterruptedException ignored) {
                     }
                 }

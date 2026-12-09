@@ -37,7 +37,7 @@ public class KopruActivity extends Activity {
 
     private EditText token, repo, branch;
     private Switch auto;
-    private TextView status, last, log, perm;
+    private TextView status, last, log, perm, battery;
     private LinearLayout waitBox;
     private String shownWait = "";
     private final Handler h = new Handler(Looper.getMainLooper());
@@ -141,6 +141,20 @@ public class KopruActivity extends Activity {
         });
         add(col, perm, 10);
 
+        battery = text("", 14, 0xFFFFB74D, true);
+        battery.setOnClickListener(v -> {
+            try {
+                startActivity(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,
+                        Uri.parse("package:" + getPackageName())));
+            } catch (Exception e) {
+                try {
+                    startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+                } catch (Exception ignored) {
+                }
+            }
+        });
+        add(col, battery, 8);
+
         add(col, text("GitHub token", 14, Theme.TXT, true), 18);
         token = field("github_pat_… veya ghp_…", p.getString("token", ""), true);
         add(col, token, 6);
@@ -163,7 +177,7 @@ public class KopruActivity extends Activity {
         add(col, branch, 6);
 
         auto = new Switch(this);
-        auto.setText("Otomatik eşitle (arka planda, 20 saniyede bir)");
+        auto.setText("Otomatik eşitle (arka planda; iş varken 3 sn, boşta 30 sn'de bir)");
         auto.setTextColor(Theme.TXT);
         auto.setTextSize(15 * Theme.SCALE);
         auto.setChecked(p.getBoolean("auto", false));
@@ -230,6 +244,11 @@ public class KopruActivity extends Activity {
         boolean ok = Build.VERSION.SDK_INT < 30 || Environment.isExternalStorageManager();
         perm.setVisibility(ok ? View.GONE : View.VISIBLE);
         perm.setText("⚠ Tüm dosyalara erişim izni yok — vermek için dokun");
+        boolean free = Build.VERSION.SDK_INT < 23 || ((android.os.PowerManager) getSystemService(POWER_SERVICE))
+                .isIgnoringBatteryOptimizations(getPackageName());
+        battery.setVisibility(free ? View.GONE : View.VISIBLE);
+        battery.setText("⚡ Pil kısıtlaması açık: telefon arka planda köprüyü yavaşlatabilir ya da durdurabilir. "
+                + "Kaldırmak için dokun");
         SharedPreferences p = Kopru.sp(this);
         long t = p.getLong("last", 0);
         last.setText(t == 0 ? "Henüz eşitlenmedi" : "Son kontrol: "

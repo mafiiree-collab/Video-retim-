@@ -179,9 +179,16 @@ final class Kopru {
     }
 
     private static void putFile(Context c, String path, byte[] data, String message) throws Exception {
+        putFile(c, path, data, message, false);
+    }
+
+    /** yeni=true: dosyanın olmadığı varsayılır, önce sha sorulmaz (bir istek daha az). */
+    private static void putFile(Context c, String path, byte[] data, String message, boolean yeni) throws Exception {
         String sha = null;
-        Resp g = http(c, "GET", contents(c, path), null, null, null);
-        if (g.code == 200) sha = new JSONObject(g.text()).optString("sha", null);
+        if (!yeni) {
+            Resp g = http(c, "GET", contents(c, path), null, null, null);
+            if (g.code == 200) sha = new JSONObject(g.text()).optString("sha", null);
+        }
         StringBuilder u = new StringBuilder("/repos/").append(repo(c)).append("/contents");
         for (String seg : path.split("/")) if (!seg.isEmpty()) u.append('/').append(enc(seg));
         JSONObject body = new JSONObject();
@@ -190,6 +197,10 @@ final class Kopru {
         body.put("content", Base64.encodeToString(data, Base64.NO_WRAP));
         if (sha != null) body.put("sha", sha);
         Resp r = http(c, "PUT", u.toString(), body.toString(), null, null);
+        if (yeni && (r.code == 422 || r.code == 409)) {
+            putFile(c, path, data, message, false);
+            return;
+        }
         if (r.code != 200 && r.code != 201) throw new IOException("GitHub yazma hatası " + r.code + " " + r.msg());
     }
 
@@ -255,7 +266,7 @@ final class Kopru {
                     JSONArray list = parse(txt);
                     JSONObject res = "onay".equals(karar.optString(id))
                             ? execute(c, id, list) : rejected(id, list);
-                    putFile(c, "sonuclar/" + id + ".json", res.toString(2).getBytes("UTF-8"), "sonuç: " + id);
+                    putFile(c, "sonuclar/" + id + ".json", res.toString(2).getBytes("UTF-8"), "sonuç: " + id, true);
                     log(c, id + ": " + ("onay".equals(karar.optString(id)) ? "onaylandı ve uygulandı" : "reddedildi"));
                     ran++;
                 }
@@ -269,7 +280,11 @@ final class Kopru {
             // 2) Yeni komutlar
             Resp r = http(c, "GET", contents(c, "komutlar"), null, null, p.getString("etag", null));
             p.edit().putLong("last", System.currentTimeMillis()).apply();
-            if (r.code == 304) return ran;
+            if (r.code == 304) {
+                if (ran > 0) p.edit().putLong("active", System.currentTimeMillis()).apply();
+                return ran;
+            }
+            p.edit().putLong("active", System.currentTimeMillis()).apply();
             if (r.code == 404) return ran;
             if (r.code == 401) throw new IOException("Token geçersiz (401)");
             if (r.code != 200) throw new IOException("GitHub " + r.code + " " + r.msg());
@@ -316,13 +331,13 @@ final class Kopru {
                     res = new JSONObject().put("id", id).put("zaman", now())
                             .put("hata", "Komut JSON değil: " + e.getMessage());
                 }
-                putFile(c, "sonuclar/" + id + ".json", res.toString(2).getBytes("UTF-8"), "sonuç: " + id);
+                putFile(c, "sonuclar/" + id + ".json", res.toString(2).getBytes("UTF-8"), "sonuç: " + id, true);
                 log(c, id + ": " + summary(res));
                 done.add(id);
                 p.edit().putStringSet("done", new HashSet<>(done)).apply();
                 ran++;
             }
-            p.edit().putString("etag", r.etag).apply();
+            p.edit().putString("etag", r.etag).putLong("active", System.currentTimeMillis()).apply();
             if (newWait > 0) notifyApproval(c, wait.length());
             return ran;
         }
