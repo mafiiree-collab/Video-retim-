@@ -1,0 +1,745 @@
+   kod: 	   код: 
+   kullanıcı: kart   parola: 	   пользователь: kart   пароль: 
+  (açılamadı)	  (не удалось открыть)
+  (ilk 4 MB, salt okunur)	  (первые 4 МБ, только чтение)
+  (salt okunur)	  (только чтение)
+ (en çok 200 satır)	 (не более 200 строк)
+ açılamadı	 не удалось открыть
+ bayt)\n	 байт)\n
+ boş / 	 свободно / 
+ boş)	 свободно)
+ bölüm oluşturuldu.\n\n	 разделов создано.\n\n
+ dosya "	 файл "
+ dosya birleştirildi.	 файлов дефрагментировано.
+ dosya birleştirilemedi: 	 файлов не удалось дефрагментировать: 
+ dosya incelendi, 	 файлов проверено, 
+ dosya karta kopyalandı.	 файлов скопировано на карту.
+ dosya kopyalandı.	 файлов скопировано.
+ dosya).	 файлов).
+ dosya, 	 файлов, 
+ gerekli, 	 требуется, 
+ içi • uzun bas: kapat	 содержимое • долгое нажатие: закрыть
+ için boyut girin.	 укажите размер.
+ kart, sıkıştırılmış 	 карта, сжатый 
+ klasör	 папок
+ klasörü kaydedildi (	 папка сохранена (
+ klasörü oluşturulamadı	 не удалось создать папку
+ olarak biçimlendirildi.\n\n	 отформатирована как\n\n
+ olarak biçimlendirilsin mi?	 — форматировать?
+ oluşturulamadı	 не удалось создать
+ oluşturuldu (	 создан (
+ oluşturuldu.	 создан.
+ parçaya bölünecek.	 частей будет создано.
+ satır)	 строк)
+ silindi.	 удалено.
+ sonuç • uzun bas: kapat	 результатов • долгое нажатие: закрыть
+ tablo	 таблиц
+ telefona kaydedildi.	 сохранено в телефон.
+ yazıldı ve doğrulandı.\n\nOkuyucuyu çıkarabilirsiniz.	 записан и проверен.\n\nМожно извлечь картридер.
+ öğe	 объектов
+ öğe daha\n	 ещё объектов\n
+ öğe panoya 	 объектов в буфер: 
+ öğe seçili\n	 объектов выбрано\n
+ öğe silindi	 объектов удалено
+ öğe silinsin mi?	 объектов — удалить?
+ öğe taşındı.	 объектов перемещено.
+ öğe çöp kutusuna taşındı	 объектов перемещено в корзину
+ öğe)	 объектов)
+ öğe\n→ 	 объектов\n→ 
+ öğeyi yeniden adlandır	 объектов — переименовать
+ • uzun bas: kapat	 • долгое нажатие: закрыть
+# → sıra numarası (## = 01, 02…)\n* → eski ad (uzantısız)\nUzantılar korunur.	# → порядковый номер (## = 01, 02…)\n* → старое имя (без расширения)\nРасширения сохраняются.
+(GPL), Apache Commons Compress ve Net (Apache-2.0), 	(GPL), Apache Commons Compress и Net (Apache-2.0), 
+(boş)	(пусто)
+(geri) 	(восстановлено) 
++ Dosya ekle	+ Добавить файл
++ Klasör	+ Папка
+. Hedef klasöre uzun basıp "Yapıştır" seçin.	. Долго нажмите на целевую папку и выберите «Вставить».
+.img.gz dosyası).\n\nGeri yüklemek için "İmaj yaz" ile bu dosyayı 	.img.gz).\n\nДля восстановления запишите этот файл через «Записать образ» 
+APK kopyalanıyor	Копирование APK
+APK paylaş	Поделиться APK
+APK'yı paylaş	Поделиться APK
+APK'yı yedekle (İndirilenler/APK)	Сохранить APK (Загрузки/APK)
+Ad	Имя
+Ad (ör. Bilgisayarım)	Имя (напр. Мой компьютер)
+Ad değiştir	Переименовать
+Ad: 	Имя: 
+Ada göre	По имени
+Adres (ör. 192.168.1.10)	Адрес (напр. 192.168.1.10)
+Adres (ör. https://webdav.yandex.ru)	Адрес (напр. https://webdav.yandex.ru)
+Adres gerekli	Нужен адрес
+Ara	Поиск
+Ara: 	Поиск: 
+Arama: "	Поиск: "
+Aranıyor	Поиск
+Aranıyor: 	Поиск: 
+Araç çubuğu yazıları	Подписи панели инструментов
+Artan sırala	По возрастанию
+Arşiv / ISO aç (zip, 7z, tar, iso)	Открыть архив / ISO (zip, 7z, tar, iso)
+Arşiv açılıyor	Открытие архива
+Arşiv hazırlanıyor…	Подготовка архива…
+Arşiv okunuyor	Чтение архива
+Arşivi aç	Распаковать
+Arşivi bir klasöre çıkarmayı deneyin.	Попробуйте распаковать архив в папку.
+Arşivi çıkar	Распаковать архив
+Arşivin içine bak	Просмотреть архив
+Ayarlar	Настройки
+Aynı WiFi'deki bilgisayarda tarayıcıyı açıp şu adrese gidin:\n\n	На компьютере в той же сети WiFi откройте браузер и перейдите по адресу:\n\n
+Azalan sırala	По убыванию
+Aç	Открыть
+Açmak için dokunun	Нажмите, чтобы открыть
+Açık	Вкл
+Açık kaynak bileşenler: ntfs-3g (GPL-2.0), Rufus/ms-sys 	Компоненты с открытым кодом: ntfs-3g (GPL-2.0), Rufus/ms-sys 
+Açık • uzun bas: kilitle	Открыто • долгое нажатие: заблокировать
+Açılamadı: 	Не удалось открыть: 
+Açılışta son klasörler	Открывать последние папки при запуске
+Ağaç çizgileri	Линии дерева
+Başka uygulamayla aç	Открыть в другом приложении
+Başlangıç klasörü	Начальная папка
+Beklenmeyen hata: 	Непредвиденная ошибка: 
+Bilgisayardan (Windows Gezgini adres çubuğu ya da FileZilla) bağlanın:\n\n	Подключитесь с компьютера (адресная строка Проводника или FileZilla):\n\n
+Bir arşiv dosyası seçin	Выберите файл архива
+Bir dosyaya dokunun	Нажмите на файл
+Bir işlem sürüyor	Выполняется операция
+Bir klasör kendi içine kopyalanamaz: 	Папку нельзя скопировать в саму себя: 
+Bir klasöre dokunup ⭐ ile ekleyebilirsiniz	Нажмите на папку и добавьте её через ⭐
+Birleştir (defrag)	Дефрагментация
+Birleştiriliyor	Дефрагментация
+Birleştiriliyor: 	Дефрагментация: 
+Birlikte aç	Открыть с помощью
+Biçimlendir	Форматировать
+Biçimlendir  •  	Форматировать  •  
+Biçimlendir, imaj yaz, Windows / FreeDOS, PS2…	Форматирование, запись образа, Windows / FreeDOS, PS2…
+Biçimlendiriliyor	Форматирование
+Biçimlendirme, imaj yazma ve silme karttaki bütün dosyaları siler. Önce yedek alın.	Форматирование, запись образа и очистка удаляют все файлы на карте. Сначала сделайте копию.
+Boyut: 	Размер: 
+Boyuta göre	По размеру
+Boş	Свободно
+Bu dosya tanınan bir arşiv değil	Этот файл не является поддерживаемым архивом
+Bu dosya tanınan bir arşiv değil (zip, 7z, tar, 	Этот файл не является поддерживаемым архивом (zip, 7z, tar, 
+Bu dosyayı açacak uygulama yok	Нет приложения для открытия этого файла
+Bu klasör boş.	Папка пуста.
+Bu klasöre çıkar	Распаковать сюда
+Bu konum salt okunur	Это место только для чтения
+Bu uygulamanın açılacak ekranı yok	У этого приложения нет открываемого экрана
+Bu video oynatılamıyor; başka uygulamayla açmayı deneyin	Видео не воспроизводится; попробуйте другое приложение
+Bulunamadı	Не найдено
+Bulunan kart: 	Найдена карта: 
+Buraya yapıştır (	Вставить сюда (
+Buraya çıkar	Распаковать сюда
+Bölüm 	Раздел 
+Bölüm sayısı	Количество разделов
+Bölüm sihirbazı	Мастер разделов
+Bölüm sihirbazı  •  	Мастер разделов  •  
+Bölüm tablosu	Таблица разделов
+Bölümler oluşturulsun mu?	Создать разделы?
+Bölümler oluşturuluyor	Создание разделов
+Büyük	Крупный
+Cihaz ekle	Добавить устройство
+Dahili depolama	Внутренняя память
+Devam	Продолжить
+Devre dışı	Выключено
+Değişiklikler kaydedilsin mi?	Сохранить изменения?
+Değiştirilme: 	Изменён: 
+Disk analizi	Анализ диска
+Disk analizi: 	Анализ диска: 
+Diğer panelde hedef klasöre dokunun	Нажмите на целевую папку в другой панели
+Diğer paneldeki klasöre çıkar	Распаковать в папку другой панели
+Dosya adı	Имя файла
+Dosya adı (bir kısmı)	Имя файла (или часть)
+Dosya açılamadı: 	Не удалось открыть файл: 
+Dosya ekranı açılamadı.	Не удалось открыть экран файлов.
+Dosya erişim izni	Доступ к файлам
+Dosya erişim izni gerekli	Нужен доступ к файлам
+Dosya erişim izni ver	Разрешить доступ к файлам
+Dosya hazırlanıyor: 	Подготовка файла: 
+Dosya inceleniyor…	Проверка файла…
+Dosya kaydetme ekranı açılamadı.	Не удалось открыть экран сохранения.
+Dosya oluşturuluyor	Создание файла
+Dosya seçici açılamadı.	Не удалось открыть выбор файла.
+Dosya sistemi	Файловая система
+Dosya yöneticisinin telefondaki dosyaları gösterebilmesi için 	Чтобы файловый менеджер показывал файлы телефона, 
+Dosya: 	Файл: 
+Dosyalar	Файлы
+Dosyalar: 	Файлы: 
+Düzenle	Изменить
+Ekle	Добавить
+FAT32 (her cihaz okur, tek dosya en çok 4 GB)	FAT32 (читается любым устройством, файл до 4 ГБ)
+FTP sunucusu açık	FTP-сервер включён
+FTP sunucusu başlatılamadı	Не удалось запустить FTP-сервер
+FTP sunucusu kapatıldı	FTP-сервер остановлен
+FTP ya da SFTP (SSH) sunucusu	FTP или SFTP (SSH) сервер
+FreeDOS açılış kartı hazırlansın mı?	Подготовить загрузочную карту FreeDOS?
+FreeDOS ile açılabilir yap (BIOS güncellemesi için; FAT32 + MBR)	Сделать загрузочной с FreeDOS (для обновления BIOS; FAT32 + MBR)
+FreeDOS kartı hazırlanıyor	Подготовка карты FreeDOS
+GPT (yalnızca UEFI)	GPT (только UEFI)
+GPT (yeni bilgisayarlar için)	GPT (для новых компьютеров)
+Geniş	Широкий
+Geri yükle	Восстановить
+Geri yüklendi: 	Восстановлено: 
+Geri yüklenemedi	Не удалось восстановить
+Gizli dosyaları göster	Показывать скрытые файлы
+Göster	Показать
+Hakkında	О приложении
+Hangi bölüm açılsın?	Какой раздел открыть?
+Hata: 	Ошибка: 
+Hedef dosya açılamadı	Не удалось открыть целевой файл
+Hedef salt okunur	Цель только для чтения
+Hedefte yeterli yer yok (	Недостаточно места в цели (
+Hesaplanıyor	Подсчёт
+Hex görüntüleyici	HEX-просмотр
+Hız testi	Тест скорости
+Hız ölçülüyor	Измерение скорости
+Hızlı sil (birkaç saniye; bölüm tablosunu ve dosya sistemini siler)	Быстрая очистка (несколько секунд; стирает таблицу разделов и файловую систему)
+Hızlı silme	Быстрая очистка
+ISO dosyası inceleniyor…	Проверка ISO…
+ISO okunamadı: 	Не удалось прочитать ISO: 
+Kaldır	Удалить
+Kalıcı sil	Удалить навсегда
+Kalıp	Шаблон
+Kapalı	Выкл
+Kapat	Закрыть
+Kart	Карта
+Kart Format açık başka bir telefon (adres ve kod)	Другой телефон с этим приложением (адрес и код)
+Kart adı (isteğe bağlı)	Имя карты (необязательно)
+Kart açılıyor…	Открытие карты…
+Kart bilgisi	Сведения о карте
+Kart bilgisi okunuyor	Чтение сведений о карте
+Kart okunuyor…	Чтение карты…
+Kart okuyucu bulunamadı	Картридер не найден
+Kart okuyucu bulunamadı.\n\nKartı OTG kart okuyucuya takıp 	Картридер не найден.\n\nВставьте карту в OTG-картридер и 
+Kart okuyucu çıkarıldı	Картридер отключён
+Kart okuyucu çıkarıldı.	Картридер отключён.
+Kart okuyucu: 	Картридер: 
+Kart silindi. Kullanmak için "Biçimlendir"e basın.	Карта очищена. Нажмите «Форматировать», чтобы использовать её.
+Kart siliniyor	Очистка карты
+Kart yedekleniyor	Резервное копирование карты
+Kart: 	Карта: 
+Karta kopyalanıyor	Копирование на карту
+Kartta açılabilen bölüm yok	На карте нет открываемых разделов
+Karttaki BÜTÜN dosyalar silinecek ve geri getirilemeyecek.\n\n	ВСЕ файлы на карте будут удалены без возможности восстановления.\n\n
+Kartı sil	Очистить карту
+Kasa	Сейф
+Kasa açık. Dosya eklemek için diğer panelden kopyalayın ya da taşıyın.	Сейф открыт. Скопируйте или переместите файлы из другой панели.
+Kasa açılıyor	Открытие сейфа
+Kasa kilitlendi	Сейф заблокирован
+Kasa parolası belirle	Задайте пароль сейфа
+Kasayı aç	Открыть сейф
+Kaydedildi	Сохранено
+Kaydedildi: İndirilenler/APK/	Сохранено: Загрузки/APK/
+Kaydedilemedi: 	Не удалось сохранить: 
+Kaydediliyor: 	Сохранение: 
+Kaydet	Сохранить
+Kaydetme	Не сохранять
+Kaynak salt okunur; taşınamaz, kopyalayın	Источник только для чтения; скопируйте вместо перемещения
+Klasör	Папка
+Klasör adı	Имя папки
+Klasör kendi içine yapıştırılamaz	Папку нельзя вставить в саму себя
+Klasör oluşturulamadı	Не удалось создать папку
+Klasör oluşturuluyor	Создание папки
+Klasör seçme ekranı açılamadı.	Не удалось открыть выбор папки.
+Klasör telefona kaydediliyor	Сохранение папки в телефон
+Klasör yapısı çok derin	Слишком глубокая структура папок
+Klasörler paylaşılamaz; önce ZIP yapın	Папки нельзя отправить; сначала создайте ZIP
+Klasörler önce	Сначала папки
+Kopyala	Копировать
+Kopyala (diğer panele)	Копировать (в другую панель)
+Kopyalanıyor	Копирование
+Kopyası oluşturuluyor	Создание копии
+Kopyasını oluştur	Создать копию
+Kullanıcı adı	Имя пользователя
+Küme boyutu (FAT32 / exFAT / NTFS)	Размер кластера (FAT32 / exFAT / NTFS)
+Küçük	Мелкий
+Küçük resimler	Миниатюры
+Listede görünecek bölümler	Разделы, показываемые в списке
+MBR (UEFI + eski BIOS; eski bilgisayarlar için)	MBR (UEFI + старый BIOS; для старых компьютеров)
+MBR (açılmazsa bunu deneyin)	MBR (попробуйте, если не загружается)
+MBR (önerilen; telefonlar ve kameralar için)	MBR (рекомендуется; для телефонов и камер)
+Metin dosyası	Текстовый файл
+Metin olarak	Как текст
+Microsoft hesabı zorunluluğunu atla (yerel hesap)	Пропустить учётную запись Microsoft (локальная учётная запись)
+NTFS (Windows bilgisayarlar için)	NTFS (для компьютеров с Windows)
+Normal	Обычный
+Not: telefonlar ve kameralar çoğunlukla yalnızca ilk bölümü görür.	Примечание: телефоны и камеры обычно видят только первый раздел.
+OTG ile takılan kart ve USB bellek araçları. Root gerekmez.	Инструменты для карт и USB-накопителей через OTG. Root не нужен.
+Okunamadı: 	Не удалось прочитать: 
+Okuyucuyu çıkarıp kartı kullanabilirsiniz.	Можно извлечь картридер и пользоваться картой.
+Oluştur	Создать
+Orta	Средний
+Otomatik	Авто
+Oyun inceleniyor…	Проверка игры…
+Oyun kodu: 	Код игры: 
+Oyun kopyalanıyor	Копирование игры
+Oyun okunamadı: 	Не удалось прочитать игру: 
+PDF açılamadı: 	Не удалось открыть PDF: 
+PS2 oyunu ekle	Добавить игру PS2
+PS2 oyunu karta eklensin mi?	Добавить игру PS2 на карту?
+Panelleri değiştir	Поменять панели
+Pano boş	Буфер пуст
+Pano boş: bir öğeye uzun basıp "Panoya kopyala" seçin	Буфер пуст: долго нажмите на объект и выберите «Копировать в буфер»
+Panoya kes	Вырезать в буфер
+Panoya kopyala	Копировать в буфер
+Parola	Пароль
+Parola (tekrar)	Пароль (ещё раз)
+Parola en az 4 karakter olmalı	Пароль должен быть не короче 4 символов
+Parola yanlış	Неверный пароль
+Parolalar aynı değil	Пароли не совпадают
+Parolayı unutursanız kasadaki dosyalar açılamaz.	Если забудете пароль, файлы в сейфе нельзя будет открыть.
+Paylaş	Поделиться
+Paylaşılamadı: 	Не удалось поделиться: 
+Paylaşım adı ve klasör (ör. /Belgeler)	Имя общей папки (напр. /Documents)
+Paylaşım hazırlanıyor	Подготовка к отправке
+Port	Порт
+Resim olarak	Как изображение
+SD kart	SD-карта
+Satır yüksekliği	Высота строки
+Sağda göster	Показать справа
+Sağlama toplamı	Контрольная сумма
+Seri no: 	Серийный номер: 
+Ses olarak	Как аудио
+Sil	Удалить
+Sil ve biçimlendir	Очистить и форматировать
+Sil ve hazırla	Очистить и подготовить
+Sil ve oluştur	Очистить и создать
+Sil ve yaz	Очистить и записать
+Silerken çöp kutusu kullan	Использовать корзину при удалении
+Siliniyor	Удаление
+Siliniyor: 	Удаление: 
+Silinsin mi?	Удалить?
+Sistem	Системные
+Solda göster	Показать слева
+Son dosyalar	Недавние файлы
+Sonra	Позже
+Sunucu	Сервер
+Sunucu başlatılamadı	Не удалось запустить сервер
+Sunucu başlatılamadı: 	Не удалось запустить сервер: 
+Sunucu ekle	Добавить сервер
+Sunucuyu düzenle	Изменить сервер
+Sık kullan.	Избранное
+Sık kullanılanlar	Избранное
+Sık kullanılanlara ekle	Добавить в избранное
+Sık kullanılanlara eklendi	Добавлено в избранное
+Sık kullanılanlardan çıkarıldı	Удалено из избранного
+Sıkı	Плотный
+Sıkıştırılıyor	Сжатие
+Sıkıştırılıyor: 	Сжатие: 
+Sıralama	Сортировка
+Tam ekran	Полный экран
+Tam sil (kartın tamamını sıfırla doldurur; uzun sürer)	Полная очистка (заполняет всю карту нулями; долго)
+Tam silme	Полная очистка
+Tamam	ОК
+Tamamlandı. 	Готово. 
+Tamamlandı. Kart 	Готово. Карта 
+Tarihe göre	По дате
+Taşı	Переместить
+Taşı (diğer panele)	Переместить (в другую панель)
+Taşınıyor	Перемещение
+Telefon	Телефон
+Telefon belleğinde bir klasöre dokunun	Нажмите на папку в памяти телефона
+Telefona kaydediliyor	Сохранение в телефон
+Telefona kaydet	Сохранить в телефон
+Telefondaki dosyaları görmek için gerekli	Нужно, чтобы видеть файлы телефона
+Toplu yeniden adlandır	Пакетное переименование
+Tümünü seç	Выбрать все
+Türe göre	По типу
+USB depolama	USB-накопитель
+USB izni bekleniyor…	Ожидание разрешения USB…
+USB izni verilmedi	Доступ к USB не разрешён
+USB izni verilmedi. "Yenile"ye basıp izin verin.	Доступ к USB не разрешён. Нажмите «Обновить» и разрешите.
+USB kart	USB-карта
+USB kart (OTG)	USB-карта (OTG)
+USB kart araçları	Инструменты USB-карт
+USB kart açılıyor	Открытие USB-карты
+USB kart – 	USB-карта – 
+USB kimliği: %04X:%04X\n	USB ID: %04X:%04X\n
+Uygulama bilgisi	О приложении
+Uygulama yöneticisi	Менеджер приложений
+Uygulamadan çıkılsın mı?	Выйти из приложения?
+Uzun bas: geri yükle	Долгое нажатие: восстановить
+Vazgeç	Отмена
+Veritabanı açılamadı: 	Не удалось открыть базу данных: 
+Video olarak	Как видео
+Web depolama	Веб-хранилище
+WebDAV: Nextcloud, Yandex Disk, NAS…	WebDAV: Nextcloud, Яндекс Диск, NAS…
+WiFi dosya paylaşımı	Обмен файлами по WiFi
+WiFi dosya paylaşımı açık	Обмен файлами по WiFi включён
+WiFi paylaşımı kapatıldı	Обмен по WiFi остановлен
+WiFi'ye bağlı değilsiniz	Нет подключения к WiFi
+WiFi'ye bağlı değilsiniz (ya da erişim noktası kapalı)	Нет подключения к WiFi (или точка доступа выключена)
+Windows 11 denetimlerini atla (TPM, Güvenli Önyükleme, RAM)	Пропустить проверки Windows 11 (TPM, Secure Boot, RAM)
+Windows kartı hazırlansın mı?	Подготовить карту Windows?
+Windows kartı hazırlanıyor	Подготовка карты Windows
+Windows kurulum kartı	Установочная карта Windows
+Windows kurulum kartı (ISO)	Установочная карта Windows (ISO)
+Windows paylaşımı ya da NAS (SMB)	Общая папка Windows или NAS (SMB)
+Yalnız telefondaki dosyalar için	Только для файлов телефона
+Yapıştır (	Вставить (
+Yazı boyutu	Размер текста
+Yazılan veri doğrulanamadı; kart bozuk ya da sahte olabilir	Не удалось проверить записанные данные; карта может быть повреждена или поддельной
+Yazılan veri doğrulanıyor… Kartı çıkarmayın.	Проверка записанных данных… Не извлекайте карту.
+Yazılırsa bilgisayar bu karttan açılmayabilir.	Если записать, компьютер может не загрузиться с этой карты.
+Yedek al	Резервная копия
+Yedek alındı (	Копия создана (
+Yedek dosyası oluşturulamadı	Не удалось создать файл копии
+Yeni ad	Новое имя
+Yeni klasör	Новая папка
+Yeni: 	Новый: 
+Yeniden adlandır	Переименовать
+Yeniden adlandırılıyor	Переименование
+Yenile	Обновить
+Yer: 	Место: 
+Yükleniyor…	Загрузка…
+Yüklü	Установленные
+ZIP içi • uzun bas: kapat	Внутри ZIP • долгое нажатие: закрыть
+ZIP içine göz atılamadı (	Не удалось просмотреть ZIP (
+ZIP oluştur	Создать ZIP
+ZIP yap	ZIP
+ZIP'in kaydedileceği klasörü açın	Откройте папку для сохранения ZIP
+" klasörüne açıldı	" распакован в папку
+" klasörüne açıldı.	" распакован в папку.
+"Tüm dosyalara erişim" izni gerekiyor. Açılan ekranda izni verin.	Нужно разрешение «Доступ ко всем файлам». Разрешите его на открывшемся экране.
+\n(Bu uygulama parçalı APK kullanıyor; yalnızca ana parça kaydedildi)	\n(Приложение использует разделённые APK; сохранена только основная часть)
+\nAd: 	\nИмя: 
+\nBoyut: 	\nРазмер: 
+\nBu bölüm salt okunur açıldı.	\nРаздел открыт только для чтения.
+\nBölüm tablosu: 	\nТаблица разделов: 
+\nKart: 	\nКарта: 
+\nKarttaki BÜTÜN dosyalar silinecek ve geri 	\nВСЕ файлы на карте будут удалены без возможности 
+\nKlasör: 	\nПапка: 
+\nKüme: 	\nКластер: 
+\nSilinen dosyalar geri getirilemez.	\nУдалённые файлы нельзя восстановить.
+\n\nDosya indirip yükleyebilirsiniz. Uygulama açıkken çalışır; işiniz 	\n\nМожно скачивать и загружать файлы. Работает, пока приложение открыто; выключите, 
+\n\nGPT seçilirse kart yalnızca UEFI ile, MBR seçilirse eski BIOS'lu 	\n\nС GPT карта загружается только через UEFI; с MBR — и на старых BIOS 
+\n\nKart yalnızca UEFI ile açılır (2012 sonrası bilgisayarların çoğu).	\n\nКарта загружается только через UEFI (большинство компьютеров после 2012 г.).
+\n\nKarttaki BÜTÜN dosyalar silinecek ve geri getirilemeyecek.	\n\nВСЕ файлы на карте будут удалены без возможности восстановления.
+\n\nKarttaki dosyalar silinmez; oyun OPL'nin okuyacağı adla eklenir.	\n\nФайлы на карте сохраняются; игра добавляется под именем для OPL.
+\n\nKlasörün içindeki her şey de silinecek.	\n\nВсё содержимое папки тоже будет удалено.
+\n\nKod: 	\n\nКод: 
+\n\nKullanıcı: kart\nParola: 	\n\nПользователь: kart\nПароль: 
+\n\nSildikten sonra kartı kullanmak için 	\n\nПосле очистки, чтобы пользоваться картой, 
+\n\nSilinen dosyalar geri getirilemez.	\n\nУдалённые файлы нельзя восстановить.
+\n\nUyarı: bu dosya doğrudan yazılmaya uygun bir disk imajına 	\n\nВнимание: файл не похож на образ диска 
+\n\nUygulama açıkken çalışır; işiniz bitince kapatın.	\n\nРаботает, пока приложение открыто; выключите после работы.
+\n\ninstall.wim 4 GB'tan büyük; 	\n\ninstall.wim больше 4 ГБ; 
+\n\nİşlem kartın hızına göre 10-40 dakika 	\n\nВ зависимости от скорости карты это займёт 10–40 минут 
+\nÇöp kutusuna taşınanlar 30 gün içinde geri yüklenebilir.	\nОбъекты в корзине можно восстановить в течение 30 дней.
+benzemiyor (örneğin Windows kurulum ISO'ları bu yöntemle çalışmaz). 	для прямой записи (напр. установочные ISO Windows так не работают). 
+bilgisayarlarda da açılır.	компьютерах тоже.
+bitince kapatın.	после работы.
+biçimlendirin.	отформатируйте её.
+biçimlendirmeniz gerekir.	её нужно отформатировать.
+exFAT (4 GB'tan büyük dosyalar, 64 GB+ kartlar)	exFAT (файлы больше 4 ГБ, карты от 64 ГБ)
+ext4 (Linux, Raspberry Pi, bazı Android cihazlar)	ext4 (Linux, Raspberry Pi, некоторые Android)
+kalan alan	свободно
+kopyalandı	скопировано
+okunur 	чтение 
+okuyucuyu telefona bağlayın.	подключите картридер к телефону.
+seçin.	выберите.
+sürebilir. Telefonu şarja takmanız önerilir.	. Рекомендуется поставить телефон на зарядку.
+tar.gz, tar.xz, tar.bz2 ya da ISO olmalı)	tar.gz, tar.xz, tar.bz2 или ISO)
+taşınamadı	не удалось переместить
+yazılır 	запись 
+Çal	Воспроизвести
+Çalınamadı: 	Не удалось воспроизвести: 
+Çöp kutusu	Корзина
+Çöp kutusuna	В корзину
+Çöp kutusuna taşınıyor	Перемещение в корзину
+Çık	Выйти
+Çıkarken onay sor	Спрашивать при выходе
+Çıkarılacak yazılabilir bir klasör açın	Откройте папку с правом записи для распаковки
+Çıkmak için tekrar basın	Нажмите ещё раз для выхода
+Önbellek oluşturulamadı	Не удалось создать кэш
+Önbellek temizlendi	Кэш очищен
+Önbelleği temizle	Очистить кэш
+Önce bir klasör açın	Сначала откройте папку
+Önce bir klasöre dokunun	Сначала нажмите на папку
+Önce bir öğeye dokunun	Сначала нажмите на объект
+Önce bir öğeye dokunun ya da uzun basıp seçin	Сначала нажмите на объект или выберите долгим нажатием
+Önce yazılabilir bir klasöre dokunun	Сначала нажмите на папку с правом записи
+Özellikler	Свойства
+Üretici: 	Производитель: 
+Ürün: 	Продукт: 
+Üst klasör	Вверх
+İki panelli dosya yöneticisi ve USB kart araçları.\n\n	Двухпанельный файловый менеджер и инструменты USB-карт.\n\n
+İmaj karta yazılsın mı?	Записать образ на карту?
+İmaj yaz	Записать образ
+İmaj yazılıyor	Запись образа
+İnceleniyor: 	Проверка: 
+İptal	Отмена
+İptal edildi	Отменено
+İptal edildi.	Отменено.
+İptal edildi. Yazma işlemi yarıda kaldıysa kartı kullanmadan önce 	Отменено. Если запись прервалась, перед использованием карты 
+İptal ediliyor…	Отмена…
+İzin ver	Разрешить
+İzinler: 	Права: 
+İçerik: 	Содержимое: 
+İçindekileri birleştir (defrag)	Дефрагментировать содержимое
+İşareti kaldır	Снять отметку
+İşaretle	Отметить
+Şifreli dosyalar	Зашифрованные файлы
+Şununla aç…	Открыть с помощью…
+… Kartı çıkarmayın, uygulamayı kapatmayın.	… Не извлекайте карту и не закрывайте приложение.
+… ve 	… и ещё 
+⬆ Yukarı	⬆ Вверх
+💾 Kaydet	💾 Сохранить
+📁  Dosyalar	📁  Файлы
+Dil	Язык
+Sistem dili	Язык системы
+Bir dosya seçin	Выберите файл
+Tara	Поиск
+Aynı WiFi'deki telefonları bul	Найти телефоны в той же сети WiFi
+Bağlantı isteği	Запрос на подключение
+bu telefonun dosyalarına erişmek istiyor. İzin verilsin mi?	хочет получить доступ к файлам этого телефона. Разрешить?
+Reddet	Отклонить
+Aranıyor… Diğer telefonda WiFi dosya paylaşımı › Sunucu açık olmalı.	Поиск… На другом телефоне должен быть включён Обмен файлами по WiFi › Сервер.
+Tarama başlatılamadı: 	Не удалось начать поиск: 
+Telefon bulunamadı. Diğer telefonda sunucunun açık ve iki telefonun aynı WiFi'de olduğundan emin olun.	Телефоны не найдены. Убедитесь, что на другом телефоне включён сервер и оба телефона в одной сети WiFi.
+Diğer telefonda onay bekleniyor	Ожидание подтверждения на другом телефоне
+Diğer telefon izin vermedi	Другой телефон не дал разрешения
+bağlandı	подключён
+Tarama desteklenmiyor	Поиск не поддерживается
+Okuyucudaki kart çıkarıldı	Карта извлечена из картридера
+Yeni kart okundu	Обнаружена новая карта
+Kart değişmiş; yeni kartta Disk analizine tekrar basın	Карта сменилась; нажмите «Анализ диска» ещё раз
+İnceleniyor: 	Сканирование: 
+Dokun: yakınlaş • İki parmak: büyüt • Uzun bas: klasörü aç	Нажатие: приблизить • Два пальца: масштаб • Долгое нажатие: открыть папку
+Üst klasör	Вверх
+Parolalı ZIP dosyaları	ZIP-файлы с паролем
+Açık • uzun bas: kilitle	Открыт • долгое нажатие: заблокировать
+Kilitli • açmak için dokunun	Заблокирован • нажмите, чтобы открыть
+Dosya bulunamadı	Файл не найден
+Kilitle	Заблокировать
+Dosyanın yerini göster	Показать расположение файла
+Listeden kaldır (dosya silinmez)	Убрать из списка (файл не удаляется)
+Eski kasa	Старый сейф
+Kasa oluştur	Создать сейф
+Parolalı ZIP dosyası (AES-256)	ZIP-файл с паролем (AES-256)
+Yer:	Место:
+Dosyalar AES-256 ile şifrelenir. Bilgisayarda 7-Zip ya da WinRAR ile aynı parolayla açılır. Parolayı unutursanız dosyalar açılamaz.	Файлы шифруются AES-256. На компьютере открываются в 7-Zip или WinRAR тем же паролем. Если забудете пароль, файлы нельзя будет открыть.
+Kasa oluşturuluyor	Создание сейфа
+Kasa açılıyor	Открытие сейфа
+Parola yanlış	Неверный пароль
+Kasa kilitlendi	Сейф заблокирован
+Görünüm	Внешний вид
+Tema	Тема
+Stil	Стиль
+Düz	Плоский
+Cam	Стекло
+Renk	Цвет
+Yazı boyutu	Размер текста
+Ön izleme	Предпросмотр
+Turuncu	Оранжевый
+Turkuaz	Бирюзовый
+Okyanus	Океан
+Lavanta	Лаванда
+Gül	Роза
+Mercan	Коралл
+Zümrüt	Изумруд
+Kehribar	Янтарь
+Grafit	Графит
+Küçük	Маленький
+Büyük	Крупный
+Çok büyük	Очень крупный
+Kopyalanıyor	Копирование
+tema:Açık	Светлая
+tema:Sistem	Системная
+tema:Koyu	Тёмная
+Kasadan çıkar (telefona taşı)	Извлечь из сейфа (переместить в телефон)
+Kasaya taşı	Переместить в сейф
+Henüz kasa yok. Önce Kasa bölümünden "Kasa oluştur" ile bir kasa oluşturun.	Сейфов пока нет. Сначала создайте сейф в разделе «Сейф» → «Создать сейф».
+Hangi kasaya?	В какой сейф?
+Kasaya taşınıyor	Перемещение в сейф
+Kasadan çıkar	Извлечь из сейфа
+Şuraya taşınacak:	Будет перемещено в:
+Taşı	Переместить
+Taşınıyor	Перемещение
+Taşı (diğer paneldeki klasöre)	Переместить (в папку другой панели)
+Kasayı sil	Удалить сейф
+Kasa dosyası ve içindeki her şey silinecek.	Файл сейфа и всё его содержимое будут удалены.
+Önce diğer panelde telefondaki bir klasöre dokunun	Сначала нажмите на папку телефона в другой панели
+Bu adda bir dosya zaten var: 	Файл с таким именем уже существует: 
+Kasa çöp kutusuna taşındı	Сейф перемещён в корзину
+Kasa silindi	Сейф удалён
+Yeniden adlandırılamadı	Не удалось переименовать
+Silinemedi	Не удалось удалить
+Kartı sil	Очистить карту
+Tüm araçlar	Все инструменты
+Biçimlendirme, imaj yazma ve silme karttaki tüm dosyaları siler. Önce yedek alın.	Форматирование, запись образа и очистка удаляют все файлы на карте. Сначала сделайте копию.
+Arşiv oluştur	Создать архив
+Parola (isteğe bağlı)	Пароль (необязательно)
+ZIP her yerde açılır. Parola verirseniz AES-256 ile şifrelenir.	ZIP открывается везде. С паролем шифруется AES-256.
+7z en iyi sıkıştırmayı yapar. Parola verirseniz dosya adları da gizlenir.	7z сжимает лучше всего. С паролем скрываются и имена файлов.
+TAR.GZ Linux ve Mac'te yaygındır; parola desteklemez.	TAR.GZ распространён в Linux и Mac; пароль не поддерживается.
+oluşturuldu	создан
+içi • uzun bas: kapat	содержимое • долгое нажатие: закрыть
+Bu arşiv parolalı	Архив защищён паролем
+Arşiv okunuyor	Чтение архива
+Arşiv açılıyor	Распаковка архива
+dosya	файлов
+klasörüne açıldı	распакован в папку
+Sıkıştırılıyor	Сжатие
+Dosya adı	Имя файла
+Diğer	Ещё
+Araçlar seçime göre değişsin	Инструменты зависят от выбора
+Geri al	Отменить
+öğe geri yüklendi	объектов восстановлено
+Yeniden adlandırıldı	Переименовано
+tekrar denemek için dokunun	нажмите, чтобы повторить
+Klasör boş · yeni klasör için dokunun	Папка пуста · нажмите, чтобы создать папку
+Basılı tutma menüsü alttan açılsın	Меню долгого нажатия снизу
+Uyku zamanlayıcısı	Таймер сна
+dakika	мин
+Çalma listesi	Очередь
+… Kartı çıkarmayın.	… Не извлекайте карту.
+Döndür	Повернуть
+Bilgi	Инфо
+Ayarla	Установить
+Boyut	Размер
+Çözünürlük	Разрешение
+Değiştirilme	Изменён
+Çekim tarihi	Дата съёмки
+Üretici	Производитель
+Model	Модель
+Diyafram	Диафрагма
+Pozlama (sn)	Выдержка (с)
+Odak uzaklığı	Фокусное расстояние
+Flaş	Вспышка
+Konum	Местоположение
+Haritada aç	Открыть на карте
+Şu olarak ayarla	Установить как
+(açılamadı)	(не удалось открыть)
+Bul	Найти
+Şununla değiştir	Заменить на
+Değiştir	Заменить
+Tümü	Все
+Satıra git	Перейти к строке
+Kodlama	Кодировка
+Satır sonu	Конец строки
+Kelime kaydırma	Перенос слов
+Satır numaraları	Номера строк
+Salt okunur	Только чтение
+İstatistik	Статистика
+Satır	Строк
+Kelime	Слов
+Karakter	Символов
+Satır numarası	Номер строки
+Git	Перейти
+Kodlama ile yeniden aç	Открыть в кодировке
+Desteklenmiyor	Не поддерживается
+değiştirildi	заменено
+(ilk 4 MB, salt okunur)	(первые 4 МБ, только чтение)
+Paket	Пакет
+Sürüm	Версия
+hayır	нет
+aynı sürüm yüklü	установлена та же версия
+güncelleme	обновление
+eski sürüm	старая версия
+İmza	Подпись
+İzinler	Разрешения
+İzinleri göster	Показать разрешения
+Güncelle	Обновить
+Kur	Установить
+İçine bak	Просмотреть
+Yine de kur	Всё равно установить
+APK okunamadı (bozuk ya da bölünmüş APK olabilir).	Не удалось прочитать APK (возможно, повреждён или разделён).
+APK içi • uzun bas: kapat	Внутри APK • долгое нажатие: закрыть
+Kaldığı yerden	Продолжение с
+Oynatma hızı	Скорость воспроизведения
+Bu Android sürümünde hız ayarı yok	Регулировка скорости недоступна на этой версии Android
+Resim içinde resim kullanılamıyor	Картинка в картинке недоступна
+Sayfaya git	Перейти к странице
+Uygulama son kez hatayla kapandı. Kayıt: 	В прошлый раз приложение завершилось с ошибкой. Журнал: 
+Kategoriler	Категории
+Resimler, videolar, müzik, belgeler…	Изображения, видео, музыка, документы…
+Resimler	Изображения
+Videolar	Видео
+Müzik ve sesler	Музыка и аудио
+Belgeler	Документы
+Arşivler	Архивы
+APK dosyaları	Файлы APK
+İndirilenler	Загрузки
+Büyük dosyalar (100 MB+)	Большие файлы (100 МБ+)
+Ekran görüntüleri	Скриншоты
+WhatsApp / Telegram	WhatsApp / Telegram
+İlk 1000 dosya gösteriliyor	Показаны первые 1000 файлов
+Hepsi	Все
+Resim	Изображение
+Video	Видео
+Ses	Аудио
+Belge	Документ
+Arşiv	Архив
+APK	APK
+Yalnız 10 MB'tan büyük	Только больше 10 МБ
+Hızlı arama (dizinden; gizli/yeni dosyalar çıkmayabilir)	Быстрый поиск (по индексу; скрытые/новые файлы могут не найтись)
+Ana ekrana ekle	Добавить на главный экран
+Ana ekran kısayolu desteklenmiyor	Ярлыки не поддерживаются
+Kasa otomatik kilit (uygulamadan çıkınca)	Автоблокировка сейфа (после выхода)
+1 dk	1 мин
+5 dk	5 мин
+Parmak iziyle açılsın mı?	Открывать отпечатком?
+Bu kasa bir dahaki sefere parmak izi (ya da yüz) ile açılır. Parola, telefonun güvenli bölgesinde şifreli saklanır.	В следующий раз сейф откроется отпечатком (или лицом). Пароль хранится зашифрованным в защищённой области телефона.
+Hayır	Нет
+Evet	Да
+Parmak izi kaydedildi	Отпечаток сохранён
+Parola ile	Пароль
+Parmak izini kaydet	Сохранить отпечаток
+Parmak izi kullanılamıyor: 	Отпечаток недоступен: 
+Parmak izi kaydı geçersiz; parolayla açın	Отпечаток недействителен; откройте паролем
+Sahte kart testi	Проверка на подделку
+Kartın gerçekten yazdığı kadar yer olup olmadığını kontrol eder (sahte 1 TB / 2 TB kartlar).\n\n	Проверяет, действительно ли у карты заявленный объём (поддельные карты на 1 ТБ / 2 ТБ).\n\n
+Dosyalar silinmez: test edilen küçük noktalar önce saklanır, sonra geri yazılır. 	Файлы не удаляются: проверяемые участки сохраняются и затем записываются обратно. 
+Test sırasında kartı çıkarmayın. Yaklaşık 1 dakika sürer.	Не извлекайте карту во время проверки. Около 1 минуты.
+Başlat	Начать
+Temizlik	Очистка
+Yinelenen dosyalar, boş klasörler, kurulu APK'lar…	Дубликаты, пустые папки, установленные APK…
+Temizlik taraması	Поиск мусора
+Taranıyor: 	Сканирование: 
+Yinelenenler karşılaştırılıyor: 	Сравнение дубликатов: 
+Temizlik sonuçları	Результаты очистки
+Gruba basılı tut: hepsini işaretle • sonra Sil	Долгое нажатие на группу: выбрать всё • затем Удалить
+Yinelenen dosyalar (en eskisi hariç)	Дубликаты (кроме самого старого)
+Zaten kurulu APK dosyaları	Уже установленные APK
+Küçük resim önbelleği (.thumbnails)	Кэш миниатюр (.thumbnails)
+90 günden eski indirilenler	Загрузки старше 90 дней
+Çok büyük dosyalar (500 MB+)	Очень большие файлы (500 МБ+)
+Boş klasörler	Пустые папки
+Temizlenecek bir şey bulunamadı	Нечего очищать
+Yinelenen dosyalar	Дубликаты
+öğe işaretlendi; Sil ile çöp kutusuna atabilirsiniz	объектов выбрано; удалите их в корзину
+Ağı tara	Сканировать сеть
+Aynı ağdaki bilgisayar ve NAS'ları bul	Найти компьютеры и NAS в этой сети
+Aynı ağdaki FTP / SFTP sunucularını bul	Найти FTP / SFTP серверы в этой сети
+WiFi bağlantısı yok	Нет подключения к WiFi
+Ağ taranıyor: 	Сканирование сети: 
+Ağda paylaşım bulunamadı	В сети ничего не найдено
+Bulunan cihazlar	Найденные устройства
+Renkleri duvar kâğıdından al (Material You)	Цвета из обоев (Material You)
+Saf siyah (AMOLED, şarjı korur)	Чистый чёрный (AMOLED, экономит заряд)
+Parçalara böl	Разделить на части
+Parçaları birleştir	Объединить части
+Diğer paneldeki klasörle karşılaştır	Сравнить с папкой в другой панели
+Parça boyutu	Размер части
+Dosya bu boyuttan küçük	Файл меньше этого размера
+Bölünüyor	Разделение
+parça oluşturuldu	частей создано
+Diğer parçalar bulunamadı	Остальные части не найдены
+parça	частей
+Birleştir	Объединить
+Karşılaştırılıyor	Сравнение
+Karşılaştırma	Сравнение
+aynı	одинаковых
+farklı	разных
+Yalnız burada	Только здесь
+Yalnız diğerinde	Только в другой
+Farklı (boyut ya da tarih)	Различаются (размер или дата)
+Klasörler aynı	Папки одинаковы
+EPUB açılamadı	Не удалось открыть EPUB
+İçindekiler	Содержание
+Çizgi roman açılıyor	Открытие комикса
+Resim bulunamadı	Изображения не найдены
+parça birlikte kurulacak:	частей будут установлены вместе:
+Önce bu uygulamaya 'bilinmeyen uygulamaları yükleme' izni verin	Сначала разрешите установку неизвестных приложений
+Uygulama kuruldu	Приложение установлено
+Kurulamadı	Не удалось установить
+Kuruluma hazırlanıyor	Подготовка установки
+Pakette APK bulunamadı	В пакете нет APK

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="accent">#1E88E5</color>
+    <color name="bg">#2A2B2F</color>
+    <color name="text">#F2F2F2</color>
+    <color name="muted">#A4A9B1</color>
+
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:colorPrimaryDark">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+    </style>
+
+    <style name="ExplorerTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#4FC3F7</item>
+        <item name="android:colorPrimary">#1565C0</item>
+        <item name="android:windowBackground">#1E1F22</item>
+        <item name="android:statusBarColor">#111214</item>
+        <item name="android:navigationBarColor">#111214</item>
+    </style>
+
+    <style name="GmDialogAnim">
+        <item name="android:windowEnterAnimation">@anim/gm_dialog_in</item>
+        <item name="android:windowExitAnimation">@anim/gm_dialog_out</item>
+    </style>
+    <style name="GmSheetAnim">
+        <item name="android:windowEnterAnimation">@anim/gm_sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/gm_sheet_out</item>
+    </style>
+    <style name="GmDialogLight" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowAnimationStyle">@style/GmDialogAnim</item>
+    </style>
+    <style name="GmDialogDark" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowAnimationStyle">@style/GmDialogAnim</item>
+    </style>
+</resources>

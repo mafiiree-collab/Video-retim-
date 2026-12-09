@@ -1,0 +1,726 @@
+  (açılamadı)	  (no se pudo abrir)
+  (salt okunur)	  (solo lectura)
+ açılamadı	 no se pudo abrir
+ boş / 	 libre / 
+ boş)	 libre)
+ dosya kopyalandı.	 archivos copiados.
+ dosya, 	 archivos, 
+ içi • uzun bas: kapat	 contenido • pulsación larga: cerrar
+ klasör	 carpetas
+ silindi.	 eliminado.
+ sonuç • uzun bas: kapat	 resultados • pulsación larga: cerrar
+ öğe	 elementos
+ öğe daha\n	 elementos más\n
+ öğe panoya 	 elementos al portapapeles: 
+ öğe seçili\n	 elementos seleccionados\n
+ öğe silindi	 elementos eliminados
+ öğe silinsin mi?	 elementos — ¿eliminar?
+ öğe taşındı.	 elementos movidos.
+ öğe çöp kutusuna taşındı	 elementos movidos a la papelera
+ öğe)	 elementos)
+ öğe\n→ 	 elementos\n→ 
+ öğeyi yeniden adlandır	 elementos — renombrar
+ • uzun bas: kapat	 • pulsación larga: cerrar
+# → sıra numarası (## = 01, 02…)\n* → eski ad (uzantısız)\nUzantılar korunur.	# → número de orden (## = 01, 02…)\n* → nombre anterior (sin extensión)\nSe conservan las extensiones.
+(boş)	(vacío)
+(geri) 	(restaurado) 
+. Hedef klasöre uzun basıp "Yapıştır" seçin.	. Mantén pulsada la carpeta de destino y elige "Pegar".
+Ad	Nombre
+Ad (ör. Bilgisayarım)	Nombre (ej. Mi ordenador)
+Ad değiştir	Renombrar
+Ad: 	Nombre: 
+Ada göre	Por nombre
+Adres (ör. 192.168.1.10)	Dirección (ej. 192.168.1.10)
+Adres (ör. https://webdav.yandex.ru)	Dirección (ej. https://webdav.yandex.ru)
+Adres gerekli	Se necesita la dirección
+Ara	Buscar
+Ara: 	Buscar: 
+Arama: "	Búsqueda: "
+Aranıyor	Buscando
+Aranıyor: 	Buscando: 
+Araç çubuğu yazıları	Etiquetas de la barra de herramientas
+Artan sırala	Orden ascendente
+Arşiv açılıyor	Abriendo archivo comprimido
+Arşiv hazırlanıyor…	Preparando archivo comprimido…
+Arşiv okunuyor	Leyendo archivo comprimido
+Arşivi aç	Extraer
+Arşivi bir klasöre çıkarmayı deneyin.	Intenta extraer el archivo a una carpeta.
+Arşivi çıkar	Extraer archivo comprimido
+Arşivin içine bak	Ver contenido del archivo
+Ayarlar	Ajustes
+Aynı WiFi'deki bilgisayarda tarayıcıyı açıp şu adrese gidin:\n\n	En un ordenador de la misma WiFi, abre el navegador y ve a:\n\n
+Azalan sırala	Orden descendente
+Aç	Abrir
+Açmak için dokunun	Toca para abrir
+Açık	Activo
+Açık • uzun bas: kilitle	Abierto • pulsación larga: bloquear
+Açılamadı: 	No se pudo abrir: 
+Açılışta son klasörler	Abrir las últimas carpetas al iniciar
+Ağaç çizgileri	Líneas del árbol
+Başka uygulamayla aç	Abrir con otra app
+Başlangıç klasörü	Carpeta inicial
+Beklenmeyen hata: 	Error inesperado: 
+Bilgisayardan (Windows Gezgini adres çubuğu ya da FileZilla) bağlanın:\n\n	Conéctate desde un ordenador (barra de direcciones del Explorador o FileZilla):\n\n
+Bir arşiv dosyası seçin	Elige un archivo comprimido
+Bir dosyaya dokunun	Toca un archivo
+Bir işlem sürüyor	Hay una operación en curso
+Bir klasör kendi içine kopyalanamaz: 	Una carpeta no se puede copiar dentro de sí misma: 
+Bir klasöre dokunup ⭐ ile ekleyebilirsiniz	Toca una carpeta y añádela con ⭐
+Birlikte aç	Abrir con
+Biçimlendir	Formatear
+Biçimlendir, imaj yaz, Windows / FreeDOS, PS2…	Formatear, escribir imagen, Windows / FreeDOS, PS2…
+Boyut: 	Tamaño: 
+Boyuta göre	Por tamaño
+Boş	Libre
+Bu dosya tanınan bir arşiv değil	Este archivo no es un archivo comprimido reconocido
+Bu dosyayı açacak uygulama yok	Ninguna app puede abrir este archivo
+Bu klasör boş.	Esta carpeta está vacía.
+Bu klasöre çıkar	Extraer aquí
+Bu konum salt okunur	Esta ubicación es de solo lectura
+Bu video oynatılamıyor; başka uygulamayla açmayı deneyin	Este vídeo no se puede reproducir; prueba otra app
+Bulunamadı	No encontrado
+Buraya yapıştır (	Pegar aquí (
+Buraya çıkar	Extraer aquí
+Büyük	Grande
+Cihaz ekle	Añadir dispositivo
+Dahili depolama	Almacenamiento interno
+Devam	Continuar
+Devre dışı	Desactivado
+Değişiklikler kaydedilsin mi?	¿Guardar los cambios?
+Değiştirilme: 	Modificado: 
+Disk analizi	Análisis de disco
+Disk analizi: 	Análisis de disco: 
+Diğer panelde hedef klasöre dokunun	Toca la carpeta de destino en el otro panel
+Diğer paneldeki klasöre çıkar	Extraer a la carpeta del otro panel
+Dosya adı	Nombre de archivo
+Dosya adı (bir kısmı)	Nombre de archivo (o parte)
+Dosya açılamadı: 	No se pudo abrir el archivo: 
+Dosya erişim izni	Permiso de acceso a archivos
+Dosya erişim izni gerekli	Se necesita permiso de acceso a archivos
+Dosya erişim izni ver	Permitir acceso a archivos
+Dosya hazırlanıyor: 	Preparando archivo: 
+Dosya oluşturuluyor	Creando archivo
+Dosya sistemi	Sistema de archivos
+Dosya yöneticisinin telefondaki dosyaları gösterebilmesi için 	Para que el gestor de archivos muestre los archivos del teléfono, 
+Dosya: 	Archivo: 
+Dosyalar	Archivos
+Dosyalar: 	Archivos: 
+Düzenle	Editar
+Ekle	Añadir
+FTP sunucusu açık	Servidor FTP activo
+FTP sunucusu başlatılamadı	No se pudo iniciar el servidor FTP
+FTP sunucusu kapatıldı	Servidor FTP detenido
+FTP ya da SFTP (SSH) sunucusu	Servidor FTP o SFTP (SSH)
+Geniş	Amplio
+Geri yükle	Restaurar
+Geri yüklendi: 	Restaurado: 
+Geri yüklenemedi	No se pudo restaurar
+Gizli dosyaları göster	Mostrar archivos ocultos
+Göster	Mostrar
+Hakkında	Acerca de
+Hata: 	Error: 
+Hedef salt okunur	El destino es de solo lectura
+Hedefte yeterli yer yok (	No hay espacio suficiente en el destino (
+Hesaplanıyor	Calculando
+Kaldır	Desinstalar
+Kalıcı sil	Eliminar definitivamente
+Kalıp	Patrón
+Kapalı	Apagado
+Kapat	Cerrar
+Kart	Tarjeta
+Kart Format açık başka bir telefon (adres ve kod)	Otro teléfono con esta app (dirección y código)
+Kasa	Caja fuerte
+Kasa açık. Dosya eklemek için diğer panelden kopyalayın ya da taşıyın.	Caja fuerte abierta. Copia o mueve archivos desde el otro panel para añadirlos.
+Kasa açılıyor	Abriendo caja fuerte
+Kasa kilitlendi	Caja fuerte bloqueada
+Kasa parolası belirle	Establecer contraseña de la caja fuerte
+Kasayı aç	Abrir caja fuerte
+Kaydedildi	Guardado
+Kaydedildi: İndirilenler/APK/	Guardado: Descargas/APK/
+Kaydedilemedi: 	No se pudo guardar: 
+Kaydediliyor: 	Guardando: 
+Kaydet	Guardar
+Kaydetme	No guardar
+Kaynak salt okunur; taşınamaz, kopyalayın	El origen es de solo lectura; copia en lugar de mover
+Klasör	Carpeta
+Klasör adı	Nombre de la carpeta
+Klasör kendi içine yapıştırılamaz	Una carpeta no se puede pegar dentro de sí misma
+Klasör oluşturulamadı	No se pudo crear la carpeta
+Klasör oluşturuluyor	Creando carpeta
+Klasörler paylaşılamaz; önce ZIP yapın	Las carpetas no se pueden compartir; crea primero un ZIP
+Klasörler önce	Carpetas primero
+Kopyala	Copiar
+Kopyala (diğer panele)	Copiar (al otro panel)
+Kopyalanıyor	Copiando
+Kopyası oluşturuluyor	Creando copia
+Kopyasını oluştur	Duplicar
+Kullanıcı adı	Usuario
+Küçük	Pequeño
+Küçük resimler	Miniaturas
+Listede görünecek bölümler	Secciones mostradas en la lista
+Metin dosyası	Archivo de texto
+Metin olarak	Como texto
+Okunamadı: 	No se pudo leer: 
+Oluştur	Crear
+Orta	Mediano
+Otomatik	Automático
+PDF açılamadı: 	No se pudo abrir el PDF: 
+Panelleri değiştir	Intercambiar paneles
+Pano boş	Portapapeles vacío
+Pano boş: bir öğeye uzun basıp "Panoya kopyala" seçin	Portapapeles vacío: mantén pulsado un elemento y elige "Copiar al portapapeles"
+Panoya kes	Cortar al portapapeles
+Panoya kopyala	Copiar al portapapeles
+Parola	Contraseña
+Parola (tekrar)	Contraseña (de nuevo)
+Parola en az 4 karakter olmalı	La contraseña debe tener al menos 4 caracteres
+Parola yanlış	Contraseña incorrecta
+Parolalar aynı değil	Las contraseñas no coinciden
+Parolayı unutursanız kasadaki dosyalar açılamaz.	Si olvidas la contraseña, no podrás abrir los archivos de la caja fuerte.
+Paylaş	Compartir
+Paylaşılamadı: 	No se pudo compartir: 
+Paylaşım adı ve klasör (ör. /Belgeler)	Recurso compartido y carpeta (ej. /Documentos)
+Paylaşım hazırlanıyor	Preparando para compartir
+Port	Puerto
+Resim olarak	Como imagen
+SD kart	Tarjeta SD
+Satır yüksekliği	Altura de fila
+Sağda göster	Mostrar a la derecha
+Sağlama toplamı	Suma de verificación
+Ses olarak	Como audio
+Sil	Eliminar
+Silerken çöp kutusu kullan	Usar la papelera al eliminar
+Siliniyor	Eliminando
+Siliniyor: 	Eliminando: 
+Silinsin mi?	¿Eliminar?
+Sistem	Sistema
+Solda göster	Mostrar a la izquierda
+Son dosyalar	Archivos recientes
+Sonra	Más tarde
+Sunucu	Servidor
+Sunucu başlatılamadı	No se pudo iniciar el servidor
+Sunucu başlatılamadı: 	No se pudo iniciar el servidor: 
+Sunucu ekle	Añadir servidor
+Sunucuyu düzenle	Editar servidor
+Sık kullan.	Favoritos
+Sık kullanılanlar	Favoritos
+Sık kullanılanlara ekle	Añadir a favoritos
+Sık kullanılanlara eklendi	Añadido a favoritos
+Sık kullanılanlardan çıkarıldı	Quitado de favoritos
+Sıkı	Compacto
+Sıkıştırılıyor	Comprimiendo
+Sıkıştırılıyor: 	Comprimiendo: 
+Sıralama	Ordenar
+Tam ekran	Pantalla completa
+Tamam	Aceptar
+Tamamlandı. 	Hecho. 
+Tarihe göre	Por fecha
+Taşı	Mover
+Taşı (diğer panele)	Mover (al otro panel)
+Taşınıyor	Moviendo
+Telefon	Teléfono
+Telefon belleğinde bir klasöre dokunun	Toca una carpeta del almacenamiento del teléfono
+Telefondaki dosyaları görmek için gerekli	Necesario para ver los archivos del teléfono
+Toplu yeniden adlandır	Renombrar en lote
+Tümünü seç	Seleccionar todo
+Türe göre	Por tipo
+USB depolama	Almacenamiento USB
+USB kart	Tarjeta USB
+USB kart (OTG)	Tarjeta USB (OTG)
+USB kart araçları	Herramientas de tarjeta USB
+Uygulama bilgisi	Información de la app
+Uygulama yöneticisi	Gestor de apps
+Uygulamadan çıkılsın mı?	¿Salir de la app?
+Uzun bas: geri yükle	Pulsación larga: restaurar
+Vazgeç	Cancelar
+Veritabanı açılamadı: 	No se pudo abrir la base de datos: 
+Video olarak	Como vídeo
+Web depolama	Almacenamiento web
+WiFi dosya paylaşımı	Compartir archivos por WiFi
+WiFi dosya paylaşımı açık	Compartir archivos por WiFi activo
+WiFi paylaşımı kapatıldı	Compartir por WiFi detenido
+WiFi'ye bağlı değilsiniz	No estás conectado a WiFi
+WiFi'ye bağlı değilsiniz (ya da erişim noktası kapalı)	No estás conectado a WiFi (o el punto de acceso está apagado)
+Windows paylaşımı ya da NAS (SMB)	Recurso compartido de Windows o NAS (SMB)
+Yalnız telefondaki dosyalar için	Solo para archivos del teléfono
+Yapıştır (	Pegar (
+Yazı boyutu	Tamaño del texto
+Yeni ad	Nuevo nombre
+Yeni klasör	Nueva carpeta
+Yeni: 	Nuevo: 
+Yeniden adlandır	Renombrar
+Yeniden adlandırılıyor	Renombrando
+Yenile	Actualizar
+Yer: 	Ubicación: 
+Yükleniyor…	Cargando…
+Yüklü	Instaladas
+ZIP içi • uzun bas: kapat	Dentro del ZIP • pulsación larga: cerrar
+ZIP oluştur	Crear ZIP
+ZIP yap	ZIP
+" klasörüne açıldı	" extraído en la carpeta
+" klasörüne açıldı.	" extraído en la carpeta.
+"Tüm dosyalara erişim" izni gerekiyor. Açılan ekranda izni verin.	Se necesita el permiso "Acceso a todos los archivos". Concédelo en la pantalla que se abre.
+\nAd: 	\nNombre: 
+\nBoyut: 	\nTamaño: 
+\nKlasör: 	\nCarpeta: 
+\nSilinen dosyalar geri getirilemez.	\nLos archivos eliminados no se pueden recuperar.
+\n\nKlasörün içindeki her şey de silinecek.	\n\nTodo lo que hay dentro de la carpeta también se eliminará.
+\n\nKod: 	\n\nCódigo: 
+\n\nKullanıcı: kart\nParola: 	\n\nUsuario: kart\nContraseña: 
+\n\nSilinen dosyalar geri getirilemez.	\n\nLos archivos eliminados no se pueden recuperar.
+\n\nUygulama açıkken çalışır; işiniz bitince kapatın.	\n\nFunciona mientras la app está abierta; desactívalo al terminar.
+\nÇöp kutusuna taşınanlar 30 gün içinde geri yüklenebilir.	\nLos elementos de la papelera se pueden restaurar durante 30 días.
+kalan alan	espacio libre
+kopyalandı	copiado
+taşınamadı	no se pudo mover
+Çal	Reproducir
+Çalınamadı: 	No se pudo reproducir: 
+Çöp kutusu	Papelera
+Çöp kutusuna	A la papelera
+Çöp kutusuna taşınıyor	Moviendo a la papelera
+Çık	Salir
+Çıkarken onay sor	Preguntar al salir
+Çıkarılacak yazılabilir bir klasör açın	Abre una carpeta con escritura para extraer
+Çıkmak için tekrar basın	Pulsa otra vez para salir
+Önbellek temizlendi	Caché borrada
+Önbelleği temizle	Borrar caché
+Önce bir klasör açın	Abre primero una carpeta
+Önce bir klasöre dokunun	Toca primero una carpeta
+Önce bir öğeye dokunun	Toca primero un elemento
+Önce bir öğeye dokunun ya da uzun basıp seçin	Toca primero un elemento o mantenlo pulsado para seleccionar
+Önce yazılabilir bir klasöre dokunun	Toca primero una carpeta con escritura
+Özellikler	Propiedades
+Üst klasör	Subir
+İki panelli dosya yöneticisi ve USB kart araçları.\n\n	Gestor de archivos de dos paneles y herramientas de tarjetas USB.\n\n
+İptal	Cancelar
+İptal edildi	Cancelado
+İptal edildi.	Cancelado.
+İptal ediliyor…	Cancelando…
+İzin ver	Permitir
+İzinler: 	Permisos: 
+İçerik: 	Contenido: 
+İşareti kaldır	Desmarcar
+İşaretle	Marcar
+Şifreli dosyalar	Archivos cifrados
+Şununla aç…	Abrir con…
+Dil	Idioma
+Sistem dili	Idioma del sistema
+Bir dosya seçin	Elige un archivo
+Diğer	Más
+Araçlar seçime göre değişsin	Herramientas según la selección
+Geri al	Deshacer
+öğe geri yüklendi	elementos restaurados
+Yeniden adlandırıldı	Renombrado
+tekrar denemek için dokunun	toca para reintentar
+Klasör boş · yeni klasör için dokunun	Carpeta vacía · toca para crear una
+Basılı tutma menüsü alttan açılsın	Menú de pulsación larga desde abajo
+Uyku zamanlayıcısı	Temporizador de apagado
+dakika	minutos
+Çalma listesi	Cola
+… Kartı çıkarmayın.	… No retires la tarjeta.
+Döndür	Girar
+Bilgi	Info
+Ayarla	Establecer
+Boyut	Tamaño
+Çözünürlük	Resolución
+Değiştirilme	Modificado
+Çekim tarihi	Fecha de captura
+Üretici	Fabricante
+Model	Modelo
+Diyafram	Apertura
+Pozlama (sn)	Exposición (s)
+Odak uzaklığı	Distancia focal
+Flaş	Flash
+Konum	Ubicación
+Haritada aç	Abrir en mapas
+Şu olarak ayarla	Establecer como
+Silinemedi	No se pudo eliminar
+(açılamadı)	(no se pudo abrir)
+Bul	Buscar
+Şununla değiştir	Reemplazar con
+Değiştir	Reemplazar
+Tümü	Todo
+Satıra git	Ir a línea
+Kodlama	Codificación
+Satır sonu	Fin de línea
+Kelime kaydırma	Ajuste de línea
+Satır numaraları	Números de línea
+Salt okunur	Solo lectura
+İstatistik	Estadísticas
+Satır	Líneas
+Kelime	Palabras
+Karakter	Caracteres
+Satır numarası	Número de línea
+Git	Ir
+Kodlama ile yeniden aç	Reabrir con codificación
+Desteklenmiyor	No compatible
+değiştirildi	reemplazados
+(ilk 4 MB, salt okunur)	(primeros 4 MB, solo lectura)
+Paket	Paquete
+Sürüm	Versión
+hayır	no
+aynı sürüm yüklü	misma versión instalada
+güncelleme	actualización
+eski sürüm	versión anterior
+İmza	Firma
+İzinler	Permisos
+İzinleri göster	Mostrar permisos
+Güncelle	Actualizar
+Kur	Instalar
+İçine bak	Ver contenido
+Yine de kur	Instalar de todos modos
+APK okunamadı (bozuk ya da bölünmüş APK olabilir).	No se pudo leer el APK (puede estar dañado o dividido).
+APK içi • uzun bas: kapat	Dentro del APK • mantén pulsado: cerrar
+Kaldığı yerden	Reanudando desde
+Oynatma hızı	Velocidad
+Bu Android sürümünde hız ayarı yok	Control de velocidad no disponible en esta versión
+Resim içinde resim kullanılamıyor	Imagen en imagen no disponible
+Sayfaya git	Ir a página
+   kod: 	   código: 
+   kullanıcı: kart   parola: 	   usuario: kart   contraseña: 
+  (ilk 4 MB, salt okunur)	  (primeros 4 MB, solo lectura)
+ (en çok 200 satır)	 (máximo 200 filas)
+ bayt)\n	 bytes)\n
+ bölüm oluşturuldu.\n\n	 particiones creadas.\n\n
+ dosya "	 archivo "
+ dosya birleştirildi.	 archivos desfragmentados.
+ dosya birleştirilemedi: 	 archivos no se pudieron desfragmentar: 
+ dosya incelendi, 	 archivos revisados, 
+ dosya karta kopyalandı.	 archivos copiados a la tarjeta.
+ dosya).	 archivos).
+ gerekli, 	 necesario, 
+ için boyut girin.	 introduce un tamaño.
+ kart, sıkıştırılmış 	 tarjeta, comprimida 
+ klasörü kaydedildi (	 carpeta guardada (
+ klasörü oluşturulamadı	 no se pudo crear la carpeta
+ olarak biçimlendirildi.\n\n	 formateada como\n\n
+ olarak biçimlendirilsin mi?	 — ¿formatear ahora?
+ oluşturulamadı	 no se pudo crear
+ oluşturuldu (	 creado (
+ oluşturuldu.	 creado.
+ parçaya bölünecek.	 partes se crearán.
+ satır)	 filas)
+ tablo	 tablas
+ telefona kaydedildi.	 guardado en el teléfono.
+ yazıldı ve doğrulandı.\n\nOkuyucuyu çıkarabilirsiniz.	 escrito y verificado.\n\nPuedes retirar el lector.
+(GPL), Apache Commons Compress ve Net (Apache-2.0), 	(GPL), Apache Commons Compress y Net (Apache-2.0), 
++ Dosya ekle	+ Añadir archivo
++ Klasör	+ Carpeta
+.img.gz dosyası).\n\nGeri yüklemek için "İmaj yaz" ile bu dosyayı 	archivo .img.gz).\n\nPara restaurar, escribe este archivo con "Escribir imagen" 
+7z en iyi sıkıştırmayı yapar. Parola verirseniz dosya adları da gizlenir.	7z comprime mejor. Con contraseña, también se ocultan los nombres de archivo.
+APK kopyalanıyor	Copiando APK
+APK paylaş	Compartir APK
+APK'yı paylaş	Compartir APK
+APK'yı yedekle (İndirilenler/APK)	Copia de seguridad del APK (Descargas/APK)
+Aranıyor… Diğer telefonda WiFi dosya paylaşımı › Sunucu açık olmalı.	Buscando… En el otro teléfono, Compartir archivos WiFi › el servidor debe estar activo.
+Arşiv / ISO aç (zip, 7z, tar, iso)	Abrir archivo comprimido / ISO (zip, 7z, tar, iso)
+Arşiv oluştur	Crear archivo comprimido
+Aynı WiFi'deki telefonları bul	Buscar teléfonos en la misma WiFi
+Açık kaynak bileşenler: ntfs-3g (GPL-2.0), Rufus/ms-sys 	Componentes de código abierto: ntfs-3g (GPL-2.0), Rufus/ms-sys 
+Bağlantı isteği	Solicitud de conexión
+Birleştir (defrag)	Desfragmentar
+Birleştiriliyor	Desfragmentando
+Birleştiriliyor: 	Desfragmentando: 
+Biçimlendir  •  	Formatear  •  
+Biçimlendiriliyor	Formateando
+Biçimlendirme, imaj yazma ve silme karttaki bütün dosyaları siler. Önce yedek alın.	Formatear, escribir una imagen y borrar eliminan todos los archivos de la tarjeta. Haz una copia antes.
+Biçimlendirme, imaj yazma ve silme karttaki tüm dosyaları siler. Önce yedek alın.	Formatear, escribir una imagen y borrar eliminan todos los archivos de la tarjeta. Haz una copia antes.
+Bu adda bir dosya zaten var: 	Ya existe un archivo con este nombre: 
+Bu arşiv parolalı	Este archivo comprimido tiene contraseña
+Bu dosya tanınan bir arşiv değil (zip, 7z, tar, 	Este archivo no es un comprimido reconocido (zip, 7z, tar, 
+Bu uygulamanın açılacak ekranı yok	Esta aplicación no tiene pantalla para abrir
+Bulunan kart: 	Tarjeta encontrada: 
+Bölüm 	Partición 
+Bölüm sayısı	Número de particiones
+Bölüm sihirbazı	Asistente de particiones
+Bölüm sihirbazı  •  	Asistente de particiones  •  
+Bölüm tablosu	Tabla de particiones
+Bölümler oluşturulsun mu?	¿Crear las particiones?
+Bölümler oluşturuluyor	Creando particiones
+Cam	Cristal
+Diğer telefon izin vermedi	El otro teléfono no lo permitió
+Diğer telefonda onay bekleniyor	Esperando aprobación en el otro teléfono
+Dokun: yakınlaş • İki parmak: büyüt • Uzun bas: klasörü aç	Toca: acercar • Dos dedos: ampliar • Mantener: abrir carpeta
+Dosya bulunamadı	Archivo no encontrado
+Dosya ekranı açılamadı.	No se pudo abrir la pantalla de archivos.
+Dosya inceleniyor…	Analizando archivo…
+Dosya kaydetme ekranı açılamadı.	No se pudo abrir la pantalla de guardado.
+Dosya seçici açılamadı.	No se pudo abrir el selector de archivos.
+Dosyalar AES-256 ile şifrelenir. Bilgisayarda 7-Zip ya da WinRAR ile aynı parolayla açılır. Parolayı unutursanız dosyalar açılamaz.	Los archivos se cifran con AES-256. En un ordenador se abren con 7-Zip o WinRAR con la misma contraseña. Si olvidas la contraseña, no se podrán abrir.
+Dosyanın yerini göster	Mostrar ubicación del archivo
+Düz	Plano
+Eski kasa	Bóveda antigua
+FAT32 (her cihaz okur, tek dosya en çok 4 GB)	FAT32 (legible en todos los dispositivos, máx. 4 GB por archivo)
+FreeDOS açılış kartı hazırlansın mı?	¿Preparar una tarjeta de arranque FreeDOS?
+FreeDOS ile açılabilir yap (BIOS güncellemesi için; FAT32 + MBR)	Hacer arrancable con FreeDOS (para actualizar BIOS; FAT32 + MBR)
+FreeDOS kartı hazırlanıyor	Preparando tarjeta FreeDOS
+GPT (yalnızca UEFI)	GPT (solo UEFI)
+GPT (yeni bilgisayarlar için)	GPT (para ordenadores nuevos)
+Grafit	Grafito
+Görünüm	Apariencia
+Gül	Rosa
+Hangi bölüm açılsın?	¿Qué partición abrir?
+Hangi kasaya?	¿Qué bóveda?
+Hedef dosya açılamadı	No se pudo abrir el archivo de destino
+Henüz kasa yok. Önce Kasa bölümünden "Kasa oluştur" ile bir kasa oluşturun.	Aún no hay bóveda. Crea una con "Crear bóveda" en la sección Bóveda.
+Hex görüntüleyici	Visor hexadecimal
+Hız testi	Prueba de velocidad
+Hız ölçülüyor	Midiendo velocidad
+Hızlı sil (birkaç saniye; bölüm tablosunu ve dosya sistemini siler)	Borrado rápido (unos segundos; borra la tabla de particiones y el sistema de archivos)
+Hızlı silme	Borrado rápido
+ISO dosyası inceleniyor…	Analizando ISO…
+ISO okunamadı: 	No se pudo leer la ISO: 
+Kart adı (isteğe bağlı)	Nombre de la tarjeta (opcional)
+Kart açılıyor…	Abriendo tarjeta…
+Kart bilgisi	Información de la tarjeta
+Kart bilgisi okunuyor	Leyendo información de la tarjeta
+Kart değişmiş; yeni kartta Disk analizine tekrar basın	La tarjeta ha cambiado; pulsa de nuevo Análisis de disco para la nueva tarjeta
+Kart okunuyor…	Leyendo tarjeta…
+Kart okuyucu bulunamadı	No se encontró lector de tarjetas
+Kart okuyucu bulunamadı.\n\nKartı OTG kart okuyucuya takıp 	No se encontró lector de tarjetas.\n\nInserta la tarjeta en un lector OTG y 
+Kart okuyucu çıkarıldı	Lector de tarjetas retirado
+Kart okuyucu çıkarıldı.	Lector de tarjetas retirado.
+Kart okuyucu: 	Lector de tarjetas: 
+Kart silindi. Kullanmak için "Biçimlendir"e basın.	Tarjeta borrada. Pulsa "Formatear" para usarla.
+Kart siliniyor	Borrando tarjeta
+Kart yedekleniyor	Copiando tarjeta
+Kart: 	Tarjeta: 
+Karta kopyalanıyor	Copiando a la tarjeta
+Kartta açılabilen bölüm yok	No se puede abrir ninguna partición de la tarjeta
+Karttaki BÜTÜN dosyalar silinecek ve geri getirilemeyecek.\n\n	TODOS los archivos de la tarjeta se borrarán y no se podrán recuperar.\n\n
+Kartı sil	Borrar tarjeta
+Kasa dosyası ve içindeki her şey silinecek.	Se eliminará el archivo de la bóveda y todo su contenido.
+Kasa oluştur	Crear bóveda
+Kasa oluşturuluyor	Creando bóveda
+Kasa silindi	Bóveda eliminada
+Kasa çöp kutusuna taşındı	Bóveda movida a la papelera
+Kasadan çıkar	Sacar de la bóveda
+Kasadan çıkar (telefona taşı)	Sacar de la bóveda (mover al teléfono)
+Kasaya taşı	Mover a la bóveda
+Kasaya taşınıyor	Moviendo a la bóveda
+Kasayı sil	Eliminar bóveda
+Kehribar	Ámbar
+Kilitle	Bloquear
+Kilitli • açmak için dokunun	Bloqueada • toca para abrir
+Klasör seçme ekranı açılamadı.	No se pudo abrir el selector de carpetas.
+Klasör telefona kaydediliyor	Guardando carpeta en el teléfono
+Klasör yapısı çok derin	La estructura de carpetas es demasiado profunda
+Küme boyutu (FAT32 / exFAT / NTFS)	Tamaño de clúster (FAT32 / exFAT / NTFS)
+Lavanta	Lavanda
+Listeden kaldır (dosya silinmez)	Quitar de la lista (el archivo se conserva)
+MBR (UEFI + eski BIOS; eski bilgisayarlar için)	MBR (UEFI + BIOS antigua; para ordenadores viejos)
+MBR (açılmazsa bunu deneyin)	MBR (prueba esto si no arranca)
+MBR (önerilen; telefonlar ve kameralar için)	MBR (recomendado; para teléfonos y cámaras)
+Mercan	Coral
+Microsoft hesabı zorunluluğunu atla (yerel hesap)	Omitir cuenta Microsoft (cuenta local)
+NTFS (Windows bilgisayarlar için)	NTFS (para ordenadores Windows)
+Not: telefonlar ve kameralar çoğunlukla yalnızca ilk bölümü görür.	Nota: los teléfonos y cámaras suelen ver solo la primera partición.
+OTG ile takılan kart ve USB bellek araçları. Root gerekmez.	Herramientas para tarjetas y USB conectados por OTG. Sin root.
+Okuyucudaki kart çıkarıldı	La tarjeta se retiró del lector
+Okuyucuyu çıkarıp kartı kullanabilirsiniz.	Puedes retirar el lector y usar la tarjeta.
+Okyanus	Océano
+Oyun inceleniyor…	Analizando juego…
+Oyun kodu: 	Código del juego: 
+Oyun kopyalanıyor	Copiando juego
+Oyun okunamadı: 	No se pudo leer el juego: 
+PS2 oyunu ekle	Añadir juego de PS2
+PS2 oyunu karta eklensin mi?	¿Añadir el juego de PS2 a la tarjeta?
+Parola (isteğe bağlı)	Contraseña (opcional)
+Parolalı ZIP dosyaları	Archivos ZIP con contraseña
+Parolalı ZIP dosyası (AES-256)	Archivo ZIP con contraseña (AES-256)
+Reddet	Denegar
+Renk	Color
+Seri no: 	N.º de serie: 
+Sil ve biçimlendir	Borrar y formatear
+Sil ve hazırla	Borrar y preparar
+Sil ve oluştur	Borrar y crear
+Sil ve yaz	Borrar y escribir
+Stil	Estilo
+TAR.GZ Linux ve Mac'te yaygındır; parola desteklemez.	TAR.GZ es común en Linux y Mac; no admite contraseña.
+Tam sil (kartın tamamını sıfırla doldurur; uzun sürer)	Borrado completo (llena toda la tarjeta con ceros; tarda mucho)
+Tam silme	Borrado completo
+Tamamlandı. Kart 	Listo. Tarjeta 
+Tara	Buscar
+Tarama başlatılamadı: 	No se pudo iniciar la búsqueda: 
+Tarama desteklenmiyor	La búsqueda no es compatible
+Taşı (diğer paneldeki klasöre)	Mover (a la carpeta del otro panel)
+Telefon bulunamadı. Diğer telefonda sunucunun açık ve iki telefonun aynı WiFi'de olduğundan emin olun.	No se encontró ningún teléfono. Asegúrate de que el servidor esté activo en el otro teléfono y de que ambos estén en la misma WiFi.
+Telefona kaydediliyor	Guardando en el teléfono
+Telefona kaydet	Guardar en el teléfono
+Tema	Tema
+Turkuaz	Turquesa
+Turuncu	Naranja
+Tüm araçlar	Todas las herramientas
+USB izni bekleniyor…	Esperando permiso USB…
+USB izni verilmedi	Permiso USB denegado
+USB izni verilmedi. "Yenile"ye basıp izin verin.	Permiso USB denegado. Pulsa "Actualizar" y permítelo.
+USB kart açılıyor	Abriendo tarjeta USB
+USB kart – 	Tarjeta USB – 
+USB kimliği: %04X:%04X\n	ID USB: %04X:%04X\n
+Windows 11 denetimlerini atla (TPM, Güvenli Önyükleme, RAM)	Omitir comprobaciones de Windows 11 (TPM, Secure Boot, RAM)
+Windows kartı hazırlansın mı?	¿Preparar la tarjeta de Windows?
+Windows kartı hazırlanıyor	Preparando tarjeta de Windows
+Windows kurulum kartı	Tarjeta de instalación de Windows
+Windows kurulum kartı (ISO)	Tarjeta de instalación de Windows (ISO)
+Yazılan veri doğrulanamadı; kart bozuk ya da sahte olabilir	No se pudieron verificar los datos escritos; la tarjeta puede estar dañada o ser falsa
+Yazılan veri doğrulanıyor… Kartı çıkarmayın.	Verificando datos escritos… No retires la tarjeta.
+Yazılırsa bilgisayar bu karttan açılmayabilir.	Si se escribe, el ordenador podría no arrancar desde esta tarjeta.
+Yedek al	Copia de seguridad
+Yedek alındı (	Copia hecha (
+Yedek dosyası oluşturulamadı	No se pudo crear el archivo de copia
+Yeni kart okundu	Nueva tarjeta detectada
+Yeniden adlandırılamadı	No se pudo renombrar
+Yer:	Ubicación:
+ZIP her yerde açılır. Parola verirseniz AES-256 ile şifrelenir.	ZIP se abre en todas partes. Con contraseña se cifra con AES-256.
+ZIP içine göz atılamadı (	No se pudo explorar el ZIP (
+ZIP'in kaydedileceği klasörü açın	Abre la carpeta donde se guardará el ZIP
+Zümrüt	Esmeralda
+\n(Bu uygulama parçalı APK kullanıyor; yalnızca ana parça kaydedildi)	\n(Esta aplicación usa APK divididos; solo se guardó la parte base)
+\nBu bölüm salt okunur açıldı.	\nEsta partición se abrió en solo lectura.
+\nBölüm tablosu: 	\nTabla de particiones: 
+\nKart: 	\nTarjeta: 
+\nKarttaki BÜTÜN dosyalar silinecek ve geri 	\nTODOS los archivos de la tarjeta se borrarán y no 
+\nKüme: 	\nClúster: 
+\n\nDosya indirip yükleyebilirsiniz. Uygulama açıkken çalışır; işiniz 	\n\nPuedes descargar y subir archivos. Funciona mientras la app está abierta; desactívalo 
+\n\nGPT seçilirse kart yalnızca UEFI ile, MBR seçilirse eski BIOS'lu 	\n\nCon GPT la tarjeta arranca solo por UEFI; con MBR también arranca en BIOS antigua 
+\n\nKart yalnızca UEFI ile açılır (2012 sonrası bilgisayarların çoğu).	\n\nLa tarjeta arranca solo por UEFI (la mayoría de ordenadores desde 2012).
+\n\nKarttaki BÜTÜN dosyalar silinecek ve geri getirilemeyecek.	\n\nTODOS los archivos de la tarjeta se borrarán y no se podrán recuperar.
+\n\nKarttaki dosyalar silinmez; oyun OPL'nin okuyacağı adla eklenir.	\n\nLos archivos de la tarjeta se conservan; el juego se añade con el nombre que lee OPL.
+\n\nSildikten sonra kartı kullanmak için 	\n\nTras borrar, para usar la tarjeta 
+\n\nUyarı: bu dosya doğrudan yazılmaya uygun bir disk imajına 	\n\nAviso: este archivo no parece una imagen de disco 
+\n\ninstall.wim 4 GB'tan büyük; 	\n\ninstall.wim pesa más de 4 GB; 
+\n\nİşlem kartın hızına göre 10-40 dakika 	\n\nSegún la velocidad de la tarjeta puede tardar 10-40 minutos 
+bağlandı	conectado
+benzemiyor (örneğin Windows kurulum ISO'ları bu yöntemle çalışmaz). 	que se pueda escribir directamente (p. ej., las ISO de Windows no funcionan así). 
+bilgisayarlarda da açılır.	en ordenadores también.
+bitince kapatın.	al terminar.
+biçimlendirin.	formatéala.
+biçimlendirmeniz gerekir.	debes formatearla.
+bu telefonun dosyalarına erişmek istiyor. İzin verilsin mi?	quiere acceder a los archivos de este teléfono. ¿Permitir?
+dosya	archivos
+exFAT (4 GB'tan büyük dosyalar, 64 GB+ kartlar)	exFAT (archivos de más de 4 GB, tarjetas de 64 GB+)
+ext4 (Linux, Raspberry Pi, bazı Android cihazlar)	ext4 (Linux, Raspberry Pi, algunos Android)
+içi • uzun bas: kapat	contenido • mantener: cerrar
+klasörüne açıldı	extraído en la carpeta
+okunur 	legible 
+okuyucuyu telefona bağlayın.	conecta el lector al teléfono.
+oluşturuldu	creado
+seçin.	elige.
+sürebilir. Telefonu şarja takmanız önerilir.	. Se recomienda cargar el teléfono.
+tar.gz, tar.xz, tar.bz2 ya da ISO olmalı)	tar.gz, tar.xz, tar.bz2 o ISO)
+tema:Açık	Claro
+tema:Koyu	Oscuro
+tema:Sistem	Sistema
+yazılır 	escribible 
+Çok büyük	Muy grande
+Ön izleme	Vista previa
+Önbellek oluşturulamadı	No se pudo crear la caché
+Önce diğer panelde telefondaki bir klasöre dokunun	Primero toca una carpeta del teléfono en el otro panel
+Üretici: 	Fabricante: 
+Ürün: 	Producto: 
+İmaj karta yazılsın mı?	¿Escribir la imagen en la tarjeta?
+İmaj yaz	Escribir imagen
+İmaj yazılıyor	Escribiendo imagen
+İnceleniyor: 	Buscando: 
+İptal edildi. Yazma işlemi yarıda kaldıysa kartı kullanmadan önce 	Cancelado. Si la escritura se detuvo a medias, antes de usar la tarjeta 
+İçindekileri birleştir (defrag)	Desfragmentar contenido
+Şuraya taşınacak:	Se moverá a:
+… Kartı çıkarmayın, uygulamayı kapatmayın.	… No retires la tarjeta ni cierres la app.
+… ve 	… y 
+⬆ Yukarı	⬆ Arriba
+💾 Kaydet	💾 Guardar
+📁  Dosyalar	📁  Archivos
+Uygulama son kez hatayla kapandı. Kayıt: 	La app se cerró con un error la última vez. Registro: 
+Kategoriler	Categorías
+Resimler, videolar, müzik, belgeler…	Imágenes, vídeos, música, documentos…
+Resimler	Imágenes
+Videolar	Vídeos
+Müzik ve sesler	Música y audio
+Belgeler	Documentos
+Arşivler	Archivos comprimidos
+APK dosyaları	Archivos APK
+İndirilenler	Descargas
+Büyük dosyalar (100 MB+)	Archivos grandes (100 MB+)
+Ekran görüntüleri	Capturas
+WhatsApp / Telegram	WhatsApp / Telegram
+İlk 1000 dosya gösteriliyor	Mostrando los primeros 1000 archivos
+Hepsi	Todo
+Resim	Imagen
+Video	Vídeo
+Ses	Audio
+Belge	Documento
+Arşiv	Comprimido
+APK	APK
+Yalnız 10 MB'tan büyük	Solo mayores de 10 MB
+Hızlı arama (dizinden; gizli/yeni dosyalar çıkmayabilir)	Búsqueda rápida (del índice; pueden faltar ocultos/nuevos)
+Ana ekrana ekle	Añadir a pantalla de inicio
+Ana ekran kısayolu desteklenmiyor	Accesos directos no compatibles
+Kasa otomatik kilit (uygulamadan çıkınca)	Bloqueo automático de bóveda (al salir)
+1 dk	1 min
+5 dk	5 min
+Parmak iziyle açılsın mı?	¿Abrir con huella?
+Bu kasa bir dahaki sefere parmak izi (ya da yüz) ile açılır. Parola, telefonun güvenli bölgesinde şifreli saklanır.	La próxima vez la bóveda se abrirá con tu huella (o cara). La contraseña se guarda cifrada en el hardware seguro.
+Hayır	No
+Evet	Sí
+Parmak izi kaydedildi	Huella guardada
+Parola ile	Con contraseña
+Parmak izini kaydet	Guardar huella
+Parmak izi kullanılamıyor: 	Huella no disponible: 
+Parmak izi kaydı geçersiz; parolayla açın	Huella no válida; abre con contraseña
+Sahte kart testi	Prueba de tarjeta falsa
+Kartın gerçekten yazdığı kadar yer olup olmadığını kontrol eder (sahte 1 TB / 2 TB kartlar).\n\n	Comprueba si la tarjeta tiene realmente la capacidad indicada (tarjetas falsas de 1 TB / 2 TB).\n\n
+Dosyalar silinmez: test edilen küçük noktalar önce saklanır, sonra geri yazılır. 	No se borran archivos: los puntos probados se guardan antes y se restauran después. 
+Test sırasında kartı çıkarmayın. Yaklaşık 1 dakika sürer.	No retires la tarjeta durante la prueba. Tarda 1 minuto aprox.
+Başlat	Iniciar
+Temizlik	Limpieza
+Yinelenen dosyalar, boş klasörler, kurulu APK'lar…	Duplicados, carpetas vacías, APK instalados…
+Temizlik taraması	Análisis de limpieza
+Taranıyor: 	Analizando: 
+Yinelenenler karşılaştırılıyor: 	Comparando duplicados: 
+Temizlik sonuçları	Resultados de limpieza
+Gruba basılı tut: hepsini işaretle • sonra Sil	Mantén pulsado un grupo: marcar todo • luego Eliminar
+Yinelenen dosyalar (en eskisi hariç)	Duplicados (excepto el más antiguo)
+Zaten kurulu APK dosyaları	APK ya instalados
+Küçük resim önbelleği (.thumbnails)	Caché de miniaturas (.thumbnails)
+90 günden eski indirilenler	Descargas de más de 90 días
+Çok büyük dosyalar (500 MB+)	Archivos muy grandes (500 MB+)
+Boş klasörler	Carpetas vacías
+Temizlenecek bir şey bulunamadı	Nada que limpiar
+Yinelenen dosyalar	Duplicados
+öğe işaretlendi; Sil ile çöp kutusuna atabilirsiniz	elementos marcados; usa Eliminar para enviarlos a la papelera
+Ağı tara	Escanear red
+Aynı ağdaki bilgisayar ve NAS'ları bul	Buscar PCs y NAS en la misma red
+Aynı ağdaki FTP / SFTP sunucularını bul	Buscar servidores FTP / SFTP en la red
+WiFi bağlantısı yok	Sin conexión WiFi
+Ağ taranıyor: 	Escaneando red: 
+Ağda paylaşım bulunamadı	No se encontraron recursos en la red
+Bulunan cihazlar	Dispositivos encontrados
+Renkleri duvar kâğıdından al (Material You)	Usar colores del fondo (Material You)
+Saf siyah (AMOLED, şarjı korur)	Negro puro (AMOLED, ahorra batería)
+Parçalara böl	Dividir en partes
+Parçaları birleştir	Unir partes
+Diğer paneldeki klasörle karşılaştır	Comparar con la carpeta del otro panel
+Parça boyutu	Tamaño de parte
+Dosya bu boyuttan küçük	El archivo es menor que este tamaño
+Bölünüyor	Dividiendo
+parça oluşturuldu	partes creadas
+Diğer parçalar bulunamadı	No se encontraron las otras partes
+parça	partes
+Birleştir	Unir
+Karşılaştırılıyor	Comparando
+Karşılaştırma	Comparación
+aynı	iguales
+farklı	distintos
+Yalnız burada	Solo aquí
+Yalnız diğerinde	Solo en el otro
+Farklı (boyut ya da tarih)	Distintos (tamaño o fecha)
+Klasörler aynı	Las carpetas son iguales
+EPUB açılamadı	No se pudo abrir el EPUB
+İçindekiler	Índice
+Çizgi roman açılıyor	Abriendo cómic
+Resim bulunamadı	No se encontraron imágenes
+parça birlikte kurulacak:	partes se instalarán juntas:
+Önce bu uygulamaya 'bilinmeyen uygulamaları yükleme' izni verin	Primero permite instalar apps desconocidas
+Uygulama kuruldu	App instalada
+Kurulamadı	Error al instalar
+Kuruluma hazırlanıyor	Preparando instalación
+Pakette APK bulunamadı	No hay APK en el paquete
