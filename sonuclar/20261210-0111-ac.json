@@ -1,0 +1,20 @@
+{
+  "id": "20261210-0111-ac",
+  "zaman": "2026-12-10 01:15:29",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "zip_ac",
+      "atlanan": [
+        {
+          "dosya": "018_Kahf_Sahl_Yassin_uz.mp4",
+          "neden": "Reached end of entry, but crc verification failed for 018_Kahf_Sahl_Yassin_uz.mp4"
+        }
+      ],
+      "arsiv": "Sahl_Yassin_uz_1-qism_001-037.zip",
+      "hedef": "44 Sahl Yassin\/_gecici",
+      "dosya_sayisi": 110,
+      "durum": "tamam"
+    }
+  ]
+}
