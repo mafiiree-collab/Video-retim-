@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0017-ac",
+  "zaman": "2026-12-09 23:56:15",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "36 Ali Hajjaj Al-Suesy\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "36 Ali Hajjaj Al-Suesy\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "36 Ali Hajjaj Al-Suesy\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Ali_Hajjaj_Al_Suesy_uz_2-qism_026-114.zip",
+      "hedef": "36 Ali Hajjaj Al-Suesy",
+      "dosya_sayisi": 264,
+      "durum": "tamam"
+    }
+  ]
+}
