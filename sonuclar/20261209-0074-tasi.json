@@ -1,0 +1,655 @@
+{
+  "id": "20261209-0074-tasi",
+  "zaman": "2026-12-10 00:29:46",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/001_Fotiha_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/001_Fotiha.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/001_Fotiha_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/001_Fotiha.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/001_Fotiha_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/001_Fotiha.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/002_Baqara_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/002_Baqara.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/002_Baqara_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/002_Baqara.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/002_Baqara_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/002_Baqara.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/003_Oli-Imron_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/003_Oli-Imron.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/003_Oli-Imron_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/003_Oli-Imron.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/003_Oli-Imron_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/003_Oli-Imron.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/004_Niso_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/004_Niso.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/004_Niso_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/004_Niso.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/004_Niso_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/004_Niso.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/005_Moida_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/005_Moida.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/005_Moida_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/005_Moida.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/005_Moida_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/005_Moida.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/006_An-om_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/006_An-om.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/006_An-om_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/006_An-om.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/006_An-om_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/006_An-om.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/007_A-rof_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/007_A-rof.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/007_A-rof_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/007_A-rof.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/007_A-rof_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/007_A-rof.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/008_Anfol_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/008_Anfol.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/008_Anfol_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/008_Anfol.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/008_Anfol_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/008_Anfol.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/009_Tavba_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/009_Tavba.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/009_Tavba_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/009_Tavba.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/009_Tavba_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/009_Tavba.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/010_Yunus_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/010_Yunus.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/010_Yunus_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/010_Yunus.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/010_Yunus_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/010_Yunus.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/011_Hud_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/011_Hud.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/011_Hud_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/011_Hud.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/011_Hud_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/011_Hud.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/012_Yusuf_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/012_Yusuf.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/012_Yusuf_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/012_Yusuf.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/012_Yusuf_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/012_Yusuf.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/013_Ra-d_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/013_Ra-d.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/013_Ra-d_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/013_Ra-d.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/013_Ra-d_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/013_Ra-d.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/014_Ibrohim_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/014_Ibrohim.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/014_Ibrohim_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/014_Ibrohim.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/014_Ibrohim_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/014_Ibrohim.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/015_Hijr_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/015_Hijr.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/015_Hijr_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/015_Hijr.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/015_Hijr_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/015_Hijr.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/016_Nahl_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/016_Nahl.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/016_Nahl_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/016_Nahl.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/016_Nahl_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/016_Nahl.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/017_Isro_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/017_Isro.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/017_Isro_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/017_Isro.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/017_Isro_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/017_Isro.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/018_Kahf_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/018_Kahf.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/018_Kahf_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/018_Kahf.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/018_Kahf_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/018_Kahf.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/019_Maryam_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/019_Maryam.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/019_Maryam_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/019_Maryam.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/019_Maryam_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/019_Maryam.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/020_Toha_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/020_Toha.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/020_Toha_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/020_Toha.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/020_Toha_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/020_Toha.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/021_Anbiyo_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/021_Anbiyo.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/021_Anbiyo_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/021_Anbiyo.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/021_Anbiyo_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/021_Anbiyo.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/022_Haj_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/022_Haj.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/022_Haj_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/022_Haj.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/022_Haj_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/022_Haj.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/023_Mominun_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/023_Mominun.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/023_Mominun_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/023_Mominun.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/023_Mominun_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/023_Mominun.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/024_Nur_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/024_Nur.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/024_Nur_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/024_Nur.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/024_Nur_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/024_Nur.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/025_Furqon_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/025_Furqon.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/025_Furqon_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/025_Furqon.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/025_Furqon_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/025_Furqon.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/026_Shuaro_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/026_Shuaro.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/026_Shuaro_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/026_Shuaro.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/026_Shuaro_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/026_Shuaro.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/027_Naml_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/027_Naml.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/027_Naml_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/027_Naml.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/027_Naml_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/027_Naml.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/028_Qasas_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/028_Qasas.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/028_Qasas_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/028_Qasas.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/028_Qasas_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/028_Qasas.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/029_Ankabut_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/029_Ankabut.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/029_Ankabut_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/029_Ankabut.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/029_Ankabut_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/029_Ankabut.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/030_Rum_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/030_Rum.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/030_Rum_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/030_Rum.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/030_Rum_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/030_Rum.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/031_Luqmon_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/031_Luqmon.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/031_Luqmon_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/031_Luqmon.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/031_Luqmon_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/031_Luqmon.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/032_Sajda_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/032_Sajda.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/032_Sajda_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/032_Sajda.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/032_Sajda_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/032_Sajda.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/033_Ahzob_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/033_Ahzob.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/033_Ahzob_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/033_Ahzob.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/033_Ahzob_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/033_Ahzob.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/034_Saba_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/034_Saba.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/034_Saba_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/034_Saba.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/034_Saba_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/034_Saba.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/035_Fotir_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/035_Fotir.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/035_Fotir_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/035_Fotir.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/035_Fotir_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/035_Fotir.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/036_Yosin_Nabil_Ar_Rifai_uz.mp4",
+      "yeni": "42 Nabil Ar-Rifai\/videolar\/036_Yosin.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/036_Yosin_Nabil_Ar_Rifai_uz_baslik.txt",
+      "yeni": "42 Nabil Ar-Rifai\/metinler\/036_Yosin.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "42 Nabil Ar-Rifai\/036_Yosin_Nabil_Ar_Rifai_uz_kapak.jpg",
+      "yeni": "42 Nabil Ar-Rifai\/fotolar\/036_Yosin.jpg",
+      "durum": "tamam"
+    }
+  ]
+}
