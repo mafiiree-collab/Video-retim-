@@ -1,0 +1,655 @@
+{
+  "id": "20261209-0031-tasi",
+  "zaman": "2026-12-10 00:02:31",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/079_Nozi-ot_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/079_Nozi-ot.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/079_Nozi-ot_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/079_Nozi-ot.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/079_Nozi-ot_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/079_Nozi-ot.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/080_Abasa_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/080_Abasa.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/080_Abasa_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/080_Abasa.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/080_Abasa_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/080_Abasa.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/081_Takvir_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/081_Takvir.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/081_Takvir_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/081_Takvir.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/081_Takvir_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/081_Takvir.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/082_Infitor_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/082_Infitor.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/082_Infitor_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/082_Infitor.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/082_Infitor_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/082_Infitor.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/083_Mutaffifun_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/083_Mutaffifun.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/083_Mutaffifun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/083_Mutaffifun.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/083_Mutaffifun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/083_Mutaffifun.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/084_Inshiqoq_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/084_Inshiqoq.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/084_Inshiqoq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/084_Inshiqoq.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/084_Inshiqoq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/084_Inshiqoq.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/085_Buruj_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/085_Buruj.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/085_Buruj_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/085_Buruj.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/085_Buruj_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/085_Buruj.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/086_Toriq_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/086_Toriq.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/086_Toriq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/086_Toriq.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/086_Toriq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/086_Toriq.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/087_A-lo_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/087_A-lo.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/087_A-lo_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/087_A-lo.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/087_A-lo_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/087_A-lo.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/088_Goshiya_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/088_Goshiya.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/088_Goshiya_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/088_Goshiya.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/088_Goshiya_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/088_Goshiya.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/089_Fajr_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/089_Fajr.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/089_Fajr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/089_Fajr.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/089_Fajr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/089_Fajr.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/090_Balad_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/090_Balad.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/090_Balad_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/090_Balad.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/090_Balad_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/090_Balad.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/091_Shams_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/091_Shams.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/091_Shams_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/091_Shams.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/091_Shams_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/091_Shams.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/092_Layl_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/092_Layl.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/092_Layl_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/092_Layl.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/092_Layl_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/092_Layl.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/093_Zuho_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/093_Zuho.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/093_Zuho_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/093_Zuho.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/093_Zuho_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/093_Zuho.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/094_Sharh_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/094_Sharh.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/094_Sharh_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/094_Sharh.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/094_Sharh_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/094_Sharh.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/095_Tiyn_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/095_Tiyn.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/095_Tiyn_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/095_Tiyn.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/095_Tiyn_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/095_Tiyn.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/096_Alaq_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/096_Alaq.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/096_Alaq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/096_Alaq.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/096_Alaq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/096_Alaq.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/097_Qadr_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/097_Qadr.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/097_Qadr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/097_Qadr.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/097_Qadr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/097_Qadr.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/098_Bayyina_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/098_Bayyina.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/098_Bayyina_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/098_Bayyina.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/098_Bayyina_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/098_Bayyina.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/099_Zalzala_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/099_Zalzala.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/099_Zalzala_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/099_Zalzala.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/099_Zalzala_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/099_Zalzala.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/100_Odiyot_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/100_Odiyot.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/100_Odiyot_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/100_Odiyot.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/100_Odiyot_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/100_Odiyot.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/101_Qori-a_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/101_Qori-a.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/101_Qori-a_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/101_Qori-a.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/101_Qori-a_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/101_Qori-a.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/102_Takosur_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/102_Takosur.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/102_Takosur_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/102_Takosur.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/102_Takosur_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/102_Takosur.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/103_Asr_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/103_Asr.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/103_Asr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/103_Asr.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/103_Asr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/103_Asr.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/104_Humaza_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/104_Humaza.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/104_Humaza_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/104_Humaza.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/104_Humaza_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/104_Humaza.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/105_Fil_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/105_Fil.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/105_Fil_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/105_Fil.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/105_Fil_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/105_Fil.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/106_Quraysh_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/106_Quraysh.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/106_Quraysh_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/106_Quraysh.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/106_Quraysh_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/106_Quraysh.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/107_Moun_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/107_Moun.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/107_Moun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/107_Moun.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/107_Moun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/107_Moun.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/108_Kavsar_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/108_Kavsar.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/108_Kavsar_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/108_Kavsar.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/108_Kavsar_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/108_Kavsar.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/109_Kofirun_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/109_Kofirun.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/109_Kofirun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/109_Kofirun.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/109_Kofirun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/109_Kofirun.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/110_Nasr_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/110_Nasr.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/110_Nasr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/110_Nasr.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/110_Nasr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/110_Nasr.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/111_Masad_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/111_Masad.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/111_Masad_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/111_Masad.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/111_Masad_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/111_Masad.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/112_Ixlos_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/112_Ixlos.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/112_Ixlos_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/112_Ixlos.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/112_Ixlos_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/112_Ixlos.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/113_Falaq_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/113_Falaq.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/113_Falaq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/113_Falaq.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/113_Falaq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/113_Falaq.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/114_Nos_Ibrahim_Al_Akhdar_uz.mp4",
+      "yeni": "37 Ibrahim Al-Akhdar\/videolar\/114_Nos.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/114_Nos_Ibrahim_Al_Akhdar_uz_baslik.txt",
+      "yeni": "37 Ibrahim Al-Akhdar\/metinler\/114_Nos.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "37 Ibrahim Al-Akhdar\/114_Nos_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+      "yeni": "37 Ibrahim Al-Akhdar\/fotolar\/114_Nos.jpg",
+      "durum": "tamam"
+    }
+  ]
+}
