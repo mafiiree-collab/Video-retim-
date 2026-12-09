@@ -1,0 +1,913 @@
+{
+  "id": "20261209-0040-liste",
+  "zaman": "2026-12-10 00:06:38",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "38 Karim Mansoori",
+      "adet": 150,
+      "toplam_boyut": 264788065,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:05"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:05"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:05"
+        },
+        {
+          "ad": "066_Tahrim_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 15917082
+        },
+        {
+          "ad": "066_Tahrim_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 359
+        },
+        {
+          "ad": "066_Tahrim_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57033
+        },
+        {
+          "ad": "067_Mulk_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 14579326
+        },
+        {
+          "ad": "067_Mulk_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 355
+        },
+        {
+          "ad": "067_Mulk_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 54728
+        },
+        {
+          "ad": "068_Qalam_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 14431318
+        },
+        {
+          "ad": "068_Qalam_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "068_Qalam_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 54802
+        },
+        {
+          "ad": "069_Hoqqa_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 12384542
+        },
+        {
+          "ad": "069_Hoqqa_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "069_Hoqqa_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 56307
+        },
+        {
+          "ad": "070_Ma-orij_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 10857218
+        },
+        {
+          "ad": "070_Ma-orij_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 363
+        },
+        {
+          "ad": "070_Ma-orij_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57826
+        },
+        {
+          "ad": "071_Nuh_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 11666471
+        },
+        {
+          "ad": "071_Nuh_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 353
+        },
+        {
+          "ad": "071_Nuh_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 50054
+        },
+        {
+          "ad": "072_Jin_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 12235601
+        },
+        {
+          "ad": "072_Jin_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 353
+        },
+        {
+          "ad": "072_Jin_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 50459
+        },
+        {
+          "ad": "073_Muzzammil_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 9614182
+        },
+        {
+          "ad": "073_Muzzammil_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 365
+        },
+        {
+          "ad": "073_Muzzammil_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 59659
+        },
+        {
+          "ad": "074_Muddassir_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 12697284
+        },
+        {
+          "ad": "074_Muddassir_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 365
+        },
+        {
+          "ad": "074_Muddassir_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57707
+        },
+        {
+          "ad": "075_Qiyomat_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 7354947
+        },
+        {
+          "ad": "075_Qiyomat_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 361
+        },
+        {
+          "ad": "075_Qiyomat_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 58891
+        },
+        {
+          "ad": "076_Inson_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 11551702
+        },
+        {
+          "ad": "076_Inson_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "076_Inson_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 58055
+        },
+        {
+          "ad": "077_Mursalot_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 9002262
+        },
+        {
+          "ad": "077_Mursalot_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 363
+        },
+        {
+          "ad": "077_Mursalot_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 61452
+        },
+        {
+          "ad": "078_Naba_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 8860363
+        },
+        {
+          "ad": "078_Naba_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 359
+        },
+        {
+          "ad": "078_Naba_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 53022
+        },
+        {
+          "ad": "079_Nozi-ot_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 8558491
+        },
+        {
+          "ad": "079_Nozi-ot_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 363
+        },
+        {
+          "ad": "079_Nozi-ot_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 59721
+        },
+        {
+          "ad": "080_Abasa_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 6640555
+        },
+        {
+          "ad": "080_Abasa_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "080_Abasa_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 54318
+        },
+        {
+          "ad": "081_Takvir_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 4752106
+        },
+        {
+          "ad": "081_Takvir_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 359
+        },
+        {
+          "ad": "081_Takvir_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57415
+        },
+        {
+          "ad": "082_Infitor_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 3802659
+        },
+        {
+          "ad": "082_Infitor_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 361
+        },
+        {
+          "ad": "082_Infitor_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 59362
+        },
+        {
+          "ad": "083_Mutaffifun_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 8845100
+        },
+        {
+          "ad": "083_Mutaffifun_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 367
+        },
+        {
+          "ad": "083_Mutaffifun_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 64373
+        },
+        {
+          "ad": "084_Inshiqoq_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 5274169
+        },
+        {
+          "ad": "084_Inshiqoq_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 363
+        },
+        {
+          "ad": "084_Inshiqoq_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 63708
+        },
+        {
+          "ad": "085_Buruj_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 5608046
+        },
+        {
+          "ad": "085_Buruj_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "085_Buruj_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 56061
+        },
+        {
+          "ad": "086_Toriq_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 3172036
+        },
+        {
+          "ad": "086_Toriq_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "086_Toriq_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57725
+        },
+        {
+          "ad": "087_A-lo_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 3544881
+        },
+        {
+          "ad": "087_A-lo_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "087_A-lo_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 55573
+        },
+        {
+          "ad": "088_Goshiya_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 4570747
+        },
+        {
+          "ad": "088_Goshiya_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 365
+        },
+        {
+          "ad": "088_Goshiya_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 60480
+        },
+        {
+          "ad": "089_Fajr_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 6598138
+        },
+        {
+          "ad": "089_Fajr_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 355
+        },
+        {
+          "ad": "089_Fajr_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 53728
+        },
+        {
+          "ad": "090_Balad_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 3832957
+        },
+        {
+          "ad": "090_Balad_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "090_Balad_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 53294
+        },
+        {
+          "ad": "091_Shams_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 3162259
+        },
+        {
+          "ad": "091_Shams_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "091_Shams_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57129
+        },
+        {
+          "ad": "092_Layl_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 3828334
+        },
+        {
+          "ad": "092_Layl_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 355
+        },
+        {
+          "ad": "092_Layl_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 52999
+        },
+        {
+          "ad": "093_Zuho_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 2242058
+        },
+        {
+          "ad": "093_Zuho_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 355
+        },
+        {
+          "ad": "093_Zuho_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 55794
+        },
+        {
+          "ad": "094_Sharh_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1430451
+        },
+        {
+          "ad": "094_Sharh_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 356
+        },
+        {
+          "ad": "094_Sharh_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 55608
+        },
+        {
+          "ad": "095_Tiyn_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 2011045
+        },
+        {
+          "ad": "095_Tiyn_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 354
+        },
+        {
+          "ad": "095_Tiyn_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 52674
+        },
+        {
+          "ad": "096_Alaq_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 3445336
+        },
+        {
+          "ad": "096_Alaq_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 355
+        },
+        {
+          "ad": "096_Alaq_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 54511
+        },
+        {
+          "ad": "097_Qadr_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1549291
+        },
+        {
+          "ad": "097_Qadr_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 354
+        },
+        {
+          "ad": "097_Qadr_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 53975
+        },
+        {
+          "ad": "098_Bayyina_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 4815145
+        },
+        {
+          "ad": "098_Bayyina_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 360
+        },
+        {
+          "ad": "098_Bayyina_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57217
+        },
+        {
+          "ad": "099_Zalzala_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1959775
+        },
+        {
+          "ad": "099_Zalzala_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 360
+        },
+        {
+          "ad": "099_Zalzala_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 58475
+        },
+        {
+          "ad": "100_Odiyot_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 2191091
+        },
+        {
+          "ad": "100_Odiyot_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 360
+        },
+        {
+          "ad": "100_Odiyot_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 59559
+        },
+        {
+          "ad": "101_Qori-a_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 2040734
+        },
+        {
+          "ad": "101_Qori-a_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 362
+        },
+        {
+          "ad": "101_Qori-a_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57782
+        },
+        {
+          "ad": "102_Takosur_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1733768
+        },
+        {
+          "ad": "102_Takosur_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 361
+        },
+        {
+          "ad": "102_Takosur_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 59438
+        },
+        {
+          "ad": "103_Asr_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 966826
+        },
+        {
+          "ad": "103_Asr_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 353
+        },
+        {
+          "ad": "103_Asr_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 52977
+        },
+        {
+          "ad": "104_Humaza_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1763617
+        },
+        {
+          "ad": "104_Humaza_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 359
+        },
+        {
+          "ad": "104_Humaza_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57278
+        },
+        {
+          "ad": "105_Fil_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1368031
+        },
+        {
+          "ad": "105_Fil_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 353
+        },
+        {
+          "ad": "105_Fil_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 52672
+        },
+        {
+          "ad": "106_Quraysh_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1251704
+        },
+        {
+          "ad": "106_Quraysh_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 361
+        },
+        {
+          "ad": "106_Quraysh_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 58620
+        },
+        {
+          "ad": "107_Moun_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1599147
+        },
+        {
+          "ad": "107_Moun_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 359
+        },
+        {
+          "ad": "107_Moun_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 57860
+        },
+        {
+          "ad": "108_Kavsar_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 799655
+        },
+        {
+          "ad": "108_Kavsar_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 359
+        },
+        {
+          "ad": "108_Kavsar_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 58795
+        },
+        {
+          "ad": "109_Kofirun_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1641046
+        },
+        {
+          "ad": "109_Kofirun_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 361
+        },
+        {
+          "ad": "109_Kofirun_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 62347
+        },
+        {
+          "ad": "110_Nasr_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1233676
+        },
+        {
+          "ad": "110_Nasr_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 355
+        },
+        {
+          "ad": "110_Nasr_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 53162
+        },
+        {
+          "ad": "111_Masad_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1296664
+        },
+        {
+          "ad": "111_Masad_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "111_Masad_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 54231
+        },
+        {
+          "ad": "112_Ixlos_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 772205
+        },
+        {
+          "ad": "112_Ixlos_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "112_Ixlos_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 60620
+        },
+        {
+          "ad": "113_Falaq_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1196143
+        },
+        {
+          "ad": "113_Falaq_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 357
+        },
+        {
+          "ad": "113_Falaq_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 55375
+        },
+        {
+          "ad": "114_Nos_Karim_Mansoori_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 1342734
+        },
+        {
+          "ad": "114_Nos_Karim_Mansoori_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 353
+        },
+        {
+          "ad": "114_Nos_Karim_Mansoori_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:04",
+          "boyut": 52738
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
