@@ -1,0 +1,949 @@
+{
+  "id": "20261209-0069-liste",
+  "zaman": "2026-12-10 00:27:31",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "41 Muhammad AbdulKareem",
+      "adet": 156,
+      "toplam_boyut": 198331945,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:26"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:26"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:26"
+        },
+        {
+          "ad": "064_Tagobun_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 8205394
+        },
+        {
+          "ad": "064_Tagobun_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 396
+        },
+        {
+          "ad": "064_Tagobun_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60987
+        },
+        {
+          "ad": "065_Taloq_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 10245161
+        },
+        {
+          "ad": "065_Taloq_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "065_Taloq_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60844
+        },
+        {
+          "ad": "066_Tahrim_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 9035651
+        },
+        {
+          "ad": "066_Tahrim_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 390
+        },
+        {
+          "ad": "066_Tahrim_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 59472
+        },
+        {
+          "ad": "067_Mulk_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 10770842
+        },
+        {
+          "ad": "067_Mulk_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 386
+        },
+        {
+          "ad": "067_Mulk_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 57168
+        },
+        {
+          "ad": "068_Qalam_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 10001505
+        },
+        {
+          "ad": "068_Qalam_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "068_Qalam_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 57252
+        },
+        {
+          "ad": "069_Hoqqa_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 8562438
+        },
+        {
+          "ad": "069_Hoqqa_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "069_Hoqqa_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 58747
+        },
+        {
+          "ad": "070_Ma-orij_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 7245057
+        },
+        {
+          "ad": "070_Ma-orij_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 394
+        },
+        {
+          "ad": "070_Ma-orij_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60274
+        },
+        {
+          "ad": "071_Nuh_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 7383793
+        },
+        {
+          "ad": "071_Nuh_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 384
+        },
+        {
+          "ad": "071_Nuh_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 52502
+        },
+        {
+          "ad": "072_Jin_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 8508217
+        },
+        {
+          "ad": "072_Jin_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 384
+        },
+        {
+          "ad": "072_Jin_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 52899
+        },
+        {
+          "ad": "073_Muzzammil_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 6574852
+        },
+        {
+          "ad": "073_Muzzammil_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 396
+        },
+        {
+          "ad": "073_Muzzammil_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 62109
+        },
+        {
+          "ad": "074_Muddassir_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 7792421
+        },
+        {
+          "ad": "074_Muddassir_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 396
+        },
+        {
+          "ad": "074_Muddassir_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60153
+        },
+        {
+          "ad": "075_Qiyomat_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 5104485
+        },
+        {
+          "ad": "075_Qiyomat_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 392
+        },
+        {
+          "ad": "075_Qiyomat_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 61339
+        },
+        {
+          "ad": "076_Inson_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 8439657
+        },
+        {
+          "ad": "076_Inson_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "076_Inson_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60468
+        },
+        {
+          "ad": "077_Mursalot_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 6730027
+        },
+        {
+          "ad": "077_Mursalot_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 394
+        },
+        {
+          "ad": "077_Mursalot_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 63898
+        },
+        {
+          "ad": "078_Naba_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 6408965
+        },
+        {
+          "ad": "078_Naba_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 390
+        },
+        {
+          "ad": "078_Naba_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55472
+        },
+        {
+          "ad": "079_Nozi-ot_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 5895234
+        },
+        {
+          "ad": "079_Nozi-ot_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 394
+        },
+        {
+          "ad": "079_Nozi-ot_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 62166
+        },
+        {
+          "ad": "080_Abasa_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 4508997
+        },
+        {
+          "ad": "080_Abasa_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "080_Abasa_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 56763
+        },
+        {
+          "ad": "081_Takvir_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 3268330
+        },
+        {
+          "ad": "081_Takvir_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 390
+        },
+        {
+          "ad": "081_Takvir_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 59861
+        },
+        {
+          "ad": "082_Infitor_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 2609347
+        },
+        {
+          "ad": "082_Infitor_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 392
+        },
+        {
+          "ad": "082_Infitor_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 61801
+        },
+        {
+          "ad": "083_Mutaffifun_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 5798087
+        },
+        {
+          "ad": "083_Mutaffifun_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 398
+        },
+        {
+          "ad": "083_Mutaffifun_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 66823
+        },
+        {
+          "ad": "084_Inshiqoq_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 3534965
+        },
+        {
+          "ad": "084_Inshiqoq_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 394
+        },
+        {
+          "ad": "084_Inshiqoq_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 66121
+        },
+        {
+          "ad": "085_Buruj_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 3494583
+        },
+        {
+          "ad": "085_Buruj_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "085_Buruj_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 58500
+        },
+        {
+          "ad": "086_Toriq_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 2151510
+        },
+        {
+          "ad": "086_Toriq_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "086_Toriq_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60175
+        },
+        {
+          "ad": "087_A-lo_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 2325009
+        },
+        {
+          "ad": "087_A-lo_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "087_A-lo_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 58021
+        },
+        {
+          "ad": "088_Goshiya_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 3001225
+        },
+        {
+          "ad": "088_Goshiya_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 396
+        },
+        {
+          "ad": "088_Goshiya_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 62925
+        },
+        {
+          "ad": "089_Fajr_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 4617256
+        },
+        {
+          "ad": "089_Fajr_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 386
+        },
+        {
+          "ad": "089_Fajr_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 56173
+        },
+        {
+          "ad": "090_Balad_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 2579655
+        },
+        {
+          "ad": "090_Balad_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "090_Balad_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55734
+        },
+        {
+          "ad": "091_Shams_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 2016810
+        },
+        {
+          "ad": "091_Shams_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "091_Shams_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 59560
+        },
+        {
+          "ad": "092_Layl_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 2599897
+        },
+        {
+          "ad": "092_Layl_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 386
+        },
+        {
+          "ad": "092_Layl_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55447
+        },
+        {
+          "ad": "093_Zuho_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1400137
+        },
+        {
+          "ad": "093_Zuho_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 386
+        },
+        {
+          "ad": "093_Zuho_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 58240
+        },
+        {
+          "ad": "094_Sharh_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 896243
+        },
+        {
+          "ad": "094_Sharh_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 387
+        },
+        {
+          "ad": "094_Sharh_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 58048
+        },
+        {
+          "ad": "095_Tiyn_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1302167
+        },
+        {
+          "ad": "095_Tiyn_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 385
+        },
+        {
+          "ad": "095_Tiyn_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55105
+        },
+        {
+          "ad": "096_Alaq_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 2232430
+        },
+        {
+          "ad": "096_Alaq_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 386
+        },
+        {
+          "ad": "096_Alaq_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 56959
+        },
+        {
+          "ad": "097_Qadr_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1148681
+        },
+        {
+          "ad": "097_Qadr_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 385
+        },
+        {
+          "ad": "097_Qadr_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 56423
+        },
+        {
+          "ad": "098_Bayyina_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 3458271
+        },
+        {
+          "ad": "098_Bayyina_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 391
+        },
+        {
+          "ad": "098_Bayyina_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 59662
+        },
+        {
+          "ad": "099_Zalzala_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1424457
+        },
+        {
+          "ad": "099_Zalzala_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 391
+        },
+        {
+          "ad": "099_Zalzala_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60915
+        },
+        {
+          "ad": "100_Odiyot_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1487292
+        },
+        {
+          "ad": "100_Odiyot_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 391
+        },
+        {
+          "ad": "100_Odiyot_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 62009
+        },
+        {
+          "ad": "101_Qori-a_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1328700
+        },
+        {
+          "ad": "101_Qori-a_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 393
+        },
+        {
+          "ad": "101_Qori-a_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60230
+        },
+        {
+          "ad": "102_Takosur_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1146001
+        },
+        {
+          "ad": "102_Takosur_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 392
+        },
+        {
+          "ad": "102_Takosur_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 61883
+        },
+        {
+          "ad": "103_Asr_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 684150
+        },
+        {
+          "ad": "103_Asr_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 384
+        },
+        {
+          "ad": "103_Asr_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55425
+        },
+        {
+          "ad": "104_Humaza_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1216491
+        },
+        {
+          "ad": "104_Humaza_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 390
+        },
+        {
+          "ad": "104_Humaza_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 59709
+        },
+        {
+          "ad": "105_Fil_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 964637
+        },
+        {
+          "ad": "105_Fil_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 384
+        },
+        {
+          "ad": "105_Fil_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55120
+        },
+        {
+          "ad": "106_Quraysh_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 823168
+        },
+        {
+          "ad": "106_Quraysh_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 392
+        },
+        {
+          "ad": "106_Quraysh_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 61051
+        },
+        {
+          "ad": "107_Moun_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1053488
+        },
+        {
+          "ad": "107_Moun_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 390
+        },
+        {
+          "ad": "107_Moun_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 60305
+        },
+        {
+          "ad": "108_Kavsar_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 578592
+        },
+        {
+          "ad": "108_Kavsar_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 390
+        },
+        {
+          "ad": "108_Kavsar_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 61226
+        },
+        {
+          "ad": "109_Kofirun_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 1042763
+        },
+        {
+          "ad": "109_Kofirun_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 392
+        },
+        {
+          "ad": "109_Kofirun_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 64792
+        },
+        {
+          "ad": "110_Nasr_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 796357
+        },
+        {
+          "ad": "110_Nasr_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 386
+        },
+        {
+          "ad": "110_Nasr_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55608
+        },
+        {
+          "ad": "111_Masad_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 801752
+        },
+        {
+          "ad": "111_Masad_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "111_Masad_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 56677
+        },
+        {
+          "ad": "112_Ixlos_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 535297
+        },
+        {
+          "ad": "112_Ixlos_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "112_Ixlos_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 63065
+        },
+        {
+          "ad": "113_Falaq_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 759029
+        },
+        {
+          "ad": "113_Falaq_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 388
+        },
+        {
+          "ad": "113_Falaq_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 57788
+        },
+        {
+          "ad": "114_Nos_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 803540
+        },
+        {
+          "ad": "114_Nos_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 384
+        },
+        {
+          "ad": "114_Nos_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:12",
+          "boyut": 55177
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
