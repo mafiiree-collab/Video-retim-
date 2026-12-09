@@ -433,6 +433,7 @@ final class Kopru {
             case "find": case "search": return "ara";
             case "read": case "cat": return "oku";
             case "write": return "yaz";
+            case "hash": case "sha256": return "ozet";
             default: return o;
         }
     }
@@ -519,6 +520,34 @@ final class Kopru {
                     size(x, st);
                     r.put("boyut", st[0]).put("dosya_sayisi", st[1]);
                 } else r.put("boyut", x.length());
+                r.put("bos_alan", root().getUsableSpace());
+                break;
+            }
+            case "ozet": {
+                File x = must(cmd.optString("yol"));
+                if (x.isDirectory()) throw new IOException("Klasörün özeti alınamaz");
+                java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+                java.util.zip.CRC32 crc = new java.util.zip.CRC32();
+                long from = cmd.optLong("baslangic", 0), len = cmd.optLong("uzunluk", -1);
+                java.io.RandomAccessFile raf = new java.io.RandomAccessFile(x, "r");
+                try {
+                    raf.seek(from);
+                    long left = len < 0 ? x.length() - from : len;
+                    byte[] b = new byte[1 << 20];
+                    while (left > 0) {
+                        int k = raf.read(b, 0, (int) Math.min(b.length, left));
+                        if (k <= 0) break;
+                        md.update(b, 0, k);
+                        crc.update(b, 0, k);
+                        left -= k;
+                    }
+                } finally {
+                    raf.close();
+                }
+                StringBuilder h = new StringBuilder();
+                for (byte v : md.digest()) h.append(String.format(Locale.US, "%02x", v));
+                r.put("yol", rel(x)).put("boyut", x.length()).put("sha256", h.toString())
+                        .put("crc32", Long.toHexString(crc.getValue()));
                 break;
             }
             case "adlandir": {
@@ -579,13 +608,38 @@ final class Kopru {
                     net.lingala.zip4j.ZipFile z = cmd.has("sifre")
                             ? new net.lingala.zip4j.ZipFile(s, cmd.optString("sifre").toCharArray())
                             : new net.lingala.zip4j.ZipFile(s);
+                    boolean atla = cmd.optBoolean("bozuk_atla", false);
+                    JSONArray only = cmd.optJSONArray("sadece");
+                    Set<String> want = null;
+                    if (only != null) {
+                        want = new HashSet<>();
+                        for (int i = 0; i < only.length(); i++) want.add(only.getString(i));
+                    }
+                    JSONArray skipped = new JSONArray();
                     try {
-                        for (net.lingala.zip4j.model.FileHeader fh : z.getFileHeaders()) safe(d, fh.getFileName());
-                        z.extractAll(d.getAbsolutePath());
-                        for (net.lingala.zip4j.model.FileHeader fh : z.getFileHeaders()) if (!fh.isDirectory()) n[0]++;
+                        List<net.lingala.zip4j.model.FileHeader> hs = z.getFileHeaders();
+                        for (net.lingala.zip4j.model.FileHeader fh : hs) safe(d, fh.getFileName());
+                        for (net.lingala.zip4j.model.FileHeader fh : hs) {
+                            File out = safe(d, fh.getFileName());
+                            if (fh.isDirectory()) {
+                                out.mkdirs();
+                                continue;
+                            }
+                            if (want != null && !want.contains(fh.getFileName())) continue;
+                            try {
+                                z.extractFile(fh, d.getAbsolutePath());
+                                n[0]++;
+                            } catch (Exception e) {
+                                if (!atla) throw e;
+                                out.delete();
+                                skipped.put(new JSONObject().put("dosya", fh.getFileName())
+                                        .put("neden", String.valueOf(e.getMessage())));
+                            }
+                        }
                     } finally {
                         z.close();
                     }
+                    if (skipped.length() > 0) r.put("atlanan", skipped);
                 } else if (low.endsWith(".7z")) {
                     SevenZFile z = cmd.has("sifre") ? new SevenZFile(s, cmd.optString("sifre").toCharArray()) : new SevenZFile(s);
                     try {
