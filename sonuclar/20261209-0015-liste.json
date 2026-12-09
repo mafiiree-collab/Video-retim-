@@ -1,0 +1,481 @@
+{
+  "id": "20261209-0015-liste",
+  "zaman": "2026-12-09 23:55:26",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "36 Ali Hajjaj Al-Suesy",
+      "adet": 78,
+      "toplam_boyut": 2035611643,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-09 23:54"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-09 23:54"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-09 23:54"
+        },
+        {
+          "ad": "001_Fotiha_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 1076805
+        },
+        {
+          "ad": "001_Fotiha_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 386
+        },
+        {
+          "ad": "001_Fotiha_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 56692
+        },
+        {
+          "ad": "002_Baqara_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 264620083
+        },
+        {
+          "ad": "002_Baqara_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 388
+        },
+        {
+          "ad": "002_Baqara_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 56499
+        },
+        {
+          "ad": "003_Oli-Imron_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 154205122
+        },
+        {
+          "ad": "003_Oli-Imron_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 394
+        },
+        {
+          "ad": "003_Oli-Imron_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 60028
+        },
+        {
+          "ad": "004_Niso_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 165566538
+        },
+        {
+          "ad": "004_Niso_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 384
+        },
+        {
+          "ad": "004_Niso_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 53244
+        },
+        {
+          "ad": "005_Moida_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 128776768
+        },
+        {
+          "ad": "005_Moida_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 386
+        },
+        {
+          "ad": "005_Moida_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 57048
+        },
+        {
+          "ad": "006_An-om_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 127759207
+        },
+        {
+          "ad": "006_An-om_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 388
+        },
+        {
+          "ad": "006_An-om_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 57485
+        },
+        {
+          "ad": "007_A-rof_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 148735214
+        },
+        {
+          "ad": "007_A-rof_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 388
+        },
+        {
+          "ad": "007_A-rof_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 58340
+        },
+        {
+          "ad": "008_Anfol_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 54305662
+        },
+        {
+          "ad": "008_Anfol_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 385
+        },
+        {
+          "ad": "008_Anfol_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 58027
+        },
+        {
+          "ad": "009_Tavba_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 104407930
+        },
+        {
+          "ad": "009_Tavba_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 386
+        },
+        {
+          "ad": "009_Tavba_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 55206
+        },
+        {
+          "ad": "010_Yunus_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 74585615
+        },
+        {
+          "ad": "010_Yunus_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 387
+        },
+        {
+          "ad": "010_Yunus_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 54411
+        },
+        {
+          "ad": "011_Hud_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 79304008
+        },
+        {
+          "ad": "011_Hud_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 383
+        },
+        {
+          "ad": "011_Hud_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 50036
+        },
+        {
+          "ad": "012_Yusuf_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 78357585
+        },
+        {
+          "ad": "012_Yusuf_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 387
+        },
+        {
+          "ad": "012_Yusuf_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 54862
+        },
+        {
+          "ad": "013_Ra-d_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 37218122
+        },
+        {
+          "ad": "013_Ra-d_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 386
+        },
+        {
+          "ad": "013_Ra-d_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 52883
+        },
+        {
+          "ad": "014_Ibrohim_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 35556567
+        },
+        {
+          "ad": "014_Ibrohim_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 390
+        },
+        {
+          "ad": "014_Ibrohim_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 57500
+        },
+        {
+          "ad": "015_Hijr_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 26950326
+        },
+        {
+          "ad": "015_Hijr_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 384
+        },
+        {
+          "ad": "015_Hijr_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 51017
+        },
+        {
+          "ad": "016_Nahl_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 74015784
+        },
+        {
+          "ad": "016_Nahl_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 385
+        },
+        {
+          "ad": "016_Nahl_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 54075
+        },
+        {
+          "ad": "017_Isro_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 67091306
+        },
+        {
+          "ad": "017_Isro_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 385
+        },
+        {
+          "ad": "017_Isro_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 55082
+        },
+        {
+          "ad": "018_Kahf_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 72968008
+        },
+        {
+          "ad": "018_Kahf_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:00",
+          "boyut": 385
+        },
+        {
+          "ad": "018_Kahf_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 57549
+        },
+        {
+          "ad": "019_Maryam_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 40251146
+        },
+        {
+          "ad": "019_Maryam_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 388
+        },
+        {
+          "ad": "019_Maryam_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 54475
+        },
+        {
+          "ad": "020_Toha_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 58380911
+        },
+        {
+          "ad": "020_Toha_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 385
+        },
+        {
+          "ad": "020_Toha_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 50957
+        },
+        {
+          "ad": "021_Anbiyo_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 48371825
+        },
+        {
+          "ad": "021_Anbiyo_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 389
+        },
+        {
+          "ad": "021_Anbiyo_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 58762
+        },
+        {
+          "ad": "022_Haj_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 50415557
+        },
+        {
+          "ad": "022_Haj_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 382
+        },
+        {
+          "ad": "022_Haj_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 52262
+        },
+        {
+          "ad": "023_Mominun_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 43921217
+        },
+        {
+          "ad": "023_Mominun_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 395
+        },
+        {
+          "ad": "023_Mominun_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 62963
+        },
+        {
+          "ad": "024_Nur_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 58231375
+        },
+        {
+          "ad": "024_Nur_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 382
+        },
+        {
+          "ad": "024_Nur_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 52197
+        },
+        {
+          "ad": "025_Furqon_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 39138492
+        },
+        {
+          "ad": "025_Furqon_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 388
+        },
+        {
+          "ad": "025_Furqon_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:01",
+          "boyut": 59204
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
