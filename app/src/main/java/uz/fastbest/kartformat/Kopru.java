@@ -705,6 +705,13 @@ final class Kopru {
                     }
                 } else throw new IOException("Desteklenmeyen arşiv (zip, 7z, tar, tar.gz açılır): " + name);
                 r.put("arsiv", rel(s)).put("hedef", rel(d)).put("dosya_sayisi", n[0]);
+                if (!r.has("atlanan") && !cmd.has("sadece")) {
+                    // Hatasız açıldı: zip_sil bu arşivi onaysız silebilir
+                    Set<String> ok = new HashSet<>(sp(c).getStringSet("acilan", new HashSet<String>()));
+                    ok.add(zipKey(s));
+                    sp(c).edit().putStringSet("acilan", ok).apply();
+                    r.put("hatasiz", true);
+                }
                 break;
             }
             case "zipla": {
@@ -758,6 +765,17 @@ final class Kopru {
                 r.put("hedef", rel(t)).put("boyut", g.body.length);
                 break;
             }
+            case "zip_sil": {
+                File s = must(cmd.optString("yol"));
+                Set<String> ok = new HashSet<>(sp(c).getStringSet("acilan", new HashSet<String>()));
+                if (s.isDirectory() || !ok.contains(zipKey(s)))
+                    throw new IOException("Bu arşiv bu telefonda hatasız açılmadı; onaysız silinmez (onaylı 'sil' kullan)");
+                if (!s.delete()) throw new IOException("Silinemedi: " + rel(s));
+                ok.remove(zipKey(s));
+                sp(c).edit().putStringSet("acilan", ok).apply();
+                r.put("silinen", rel(s));
+                break;
+            }
             case "oku": {
                 File s = must(cmd.optString("yol"));
                 if (s.isDirectory()) throw new IOException("Klasör okunamaz; 'listele' kullan");
@@ -789,6 +807,10 @@ final class Kopru {
             default:
                 throw new IOException("Bilinmeyen işlem: '" + o + "'");
         }
+    }
+
+    private static String zipKey(File f) throws IOException {
+        return f.getCanonicalPath() + "|" + f.length() + "|" + f.lastModified();
     }
 
     private static File safe(File dir, String name) throws IOException {
