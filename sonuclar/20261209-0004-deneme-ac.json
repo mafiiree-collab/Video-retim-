@@ -1,0 +1,71 @@
+{
+  "id": "20261209-0004-deneme-ac",
+  "zaman": "2026-12-09 23:52:45",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "36 Ali Hajjaj Al-Suesy\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "36 Ali Hajjaj Al-Suesy\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "36 Ali Hajjaj Al-Suesy\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Ali_Hajjaj_Al_Suesy_uz_047.zip",
+      "hedef": "36 Ali Hajjaj Al-Suesy",
+      "dosya_sayisi": 3,
+      "durum": "tamam"
+    },
+    {
+      "islem": "listele",
+      "yol": "36 Ali Hajjaj Al-Suesy",
+      "adet": 6,
+      "toplam_boyut": 23634829,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-09 23:52"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-09 23:52"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-09 23:52"
+        },
+        {
+          "ad": "047_Muhammad_Ali_Hajjaj_Al_Suesy_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:08",
+          "boyut": 23578285
+        },
+        {
+          "ad": "047_Muhammad_Ali_Hajjaj_Al_Suesy_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:08",
+          "boyut": 392
+        },
+        {
+          "ad": "047_Muhammad_Ali_Hajjaj_Al_Suesy_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:08",
+          "boyut": 56152
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
