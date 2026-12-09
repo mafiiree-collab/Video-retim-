@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0043-ac",
+  "zaman": "2026-12-10 00:07:52",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "39 Khalifa Al-Tunaiji\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "39 Khalifa Al-Tunaiji\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "39 Khalifa Al-Tunaiji\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Khalifa_Al_Tunaiji_uz_1-qism_001-030.zip",
+      "hedef": "39 Khalifa Al-Tunaiji",
+      "dosya_sayisi": 90,
+      "durum": "tamam"
+    }
+  ]
+}
