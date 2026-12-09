@@ -1,0 +1,19 @@
+{
+  "id": "20261210-0116-indir",
+  "zaman": "2026-12-10 01:17:24",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "indir",
+      "hedef": "44 Sahl Yassin\/videolar\/018_Kahf.mp4",
+      "boyut": 53045755,
+      "durum": "tamam"
+    },
+    {
+      "islem": "indir",
+      "hedef": "44 Sahl Yassin\/videolar\/060_Mumtahana.mp4",
+      "boyut": 12175057,
+      "durum": "tamam"
+    }
+  ]
+}
