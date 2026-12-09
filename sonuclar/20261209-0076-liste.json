@@ -1,0 +1,1435 @@
+{
+  "id": "20261209-0076-liste",
+  "zaman": "2026-12-10 00:30:44",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "42 Nabil Ar-Rifai",
+      "adet": 237,
+      "toplam_boyut": 710996665,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:29"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:29"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:29"
+        },
+        {
+          "ad": "037_Soffot_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 29058171
+        },
+        {
+          "ad": "037_Soffot_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 362
+        },
+        {
+          "ad": "037_Soffot_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 58584
+        },
+        {
+          "ad": "038_Sod_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 22929191
+        },
+        {
+          "ad": "038_Sod_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "038_Sod_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 49592
+        },
+        {
+          "ad": "039_Zumar_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 40672360
+        },
+        {
+          "ad": "039_Zumar_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "039_Zumar_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53378
+        },
+        {
+          "ad": "040_Gofir_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 40353814
+        },
+        {
+          "ad": "040_Gofir_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "040_Gofir_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52253
+        },
+        {
+          "ad": "041_Fussilat_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 30230750
+        },
+        {
+          "ad": "041_Fussilat_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 365
+        },
+        {
+          "ad": "041_Fussilat_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 55593
+        },
+        {
+          "ad": "042_Shuro_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 29374420
+        },
+        {
+          "ad": "042_Shuro_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "042_Shuro_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57389
+        },
+        {
+          "ad": "043_Zuxruf_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 29704393
+        },
+        {
+          "ad": "043_Zuxruf_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "043_Zuxruf_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57042
+        },
+        {
+          "ad": "044_Duxon_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 12378668
+        },
+        {
+          "ad": "044_Duxon_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "044_Duxon_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 55868
+        },
+        {
+          "ad": "045_Josiya_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 17046440
+        },
+        {
+          "ad": "045_Josiya_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "045_Josiya_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56273
+        },
+        {
+          "ad": "046_Ahqof_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 23047033
+        },
+        {
+          "ad": "046_Ahqof_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "046_Ahqof_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 60150
+        },
+        {
+          "ad": "047_Muhammad_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 19963521
+        },
+        {
+          "ad": "047_Muhammad_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 365
+        },
+        {
+          "ad": "047_Muhammad_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 54810
+        },
+        {
+          "ad": "048_Fath_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 19444932
+        },
+        {
+          "ad": "048_Fath_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "048_Fath_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53508
+        },
+        {
+          "ad": "049_Hujurot_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 13192828
+        },
+        {
+          "ad": "049_Hujurot_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "049_Hujurot_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56966
+        },
+        {
+          "ad": "050_Qof_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 14078151
+        },
+        {
+          "ad": "050_Qof_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "050_Qof_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 48636
+        },
+        {
+          "ad": "051_Zoriyot_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 12537550
+        },
+        {
+          "ad": "051_Zoriyot_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "051_Zoriyot_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 59019
+        },
+        {
+          "ad": "052_Tur_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 10410519
+        },
+        {
+          "ad": "052_Tur_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "052_Tur_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52026
+        },
+        {
+          "ad": "053_Najm_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 11450068
+        },
+        {
+          "ad": "053_Najm_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "053_Najm_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53498
+        },
+        {
+          "ad": "054_Qamar_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 10847448
+        },
+        {
+          "ad": "054_Qamar_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "054_Qamar_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 54017
+        },
+        {
+          "ad": "055_Rohman_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 15290786
+        },
+        {
+          "ad": "055_Rohman_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "055_Rohman_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56373
+        },
+        {
+          "ad": "056_Voqi-a_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 14069848
+        },
+        {
+          "ad": "056_Voqi-a_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "056_Voqi-a_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57325
+        },
+        {
+          "ad": "057_Hadid_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 20892377
+        },
+        {
+          "ad": "057_Hadid_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "057_Hadid_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53871
+        },
+        {
+          "ad": "058_Mujodala_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 16945396
+        },
+        {
+          "ad": "058_Mujodala_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 365
+        },
+        {
+          "ad": "058_Mujodala_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 59739
+        },
+        {
+          "ad": "059_Hashr_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 16666763
+        },
+        {
+          "ad": "059_Hashr_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "059_Hashr_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53485
+        },
+        {
+          "ad": "060_Mumtahana_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 13284245
+        },
+        {
+          "ad": "060_Mumtahana_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 367
+        },
+        {
+          "ad": "060_Mumtahana_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 62025
+        },
+        {
+          "ad": "061_Soff_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 8093383
+        },
+        {
+          "ad": "061_Soff_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "061_Soff_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53267
+        },
+        {
+          "ad": "062_Jum-a_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 6248341
+        },
+        {
+          "ad": "062_Jum-a_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "062_Jum-a_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 54686
+        },
+        {
+          "ad": "063_Munofiqun_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 7043235
+        },
+        {
+          "ad": "063_Munofiqun_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 367
+        },
+        {
+          "ad": "063_Munofiqun_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 63419
+        },
+        {
+          "ad": "064_Tagobun_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 9274968
+        },
+        {
+          "ad": "064_Tagobun_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 367
+        },
+        {
+          "ad": "064_Tagobun_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 58023
+        },
+        {
+          "ad": "065_Taloq_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 10731314
+        },
+        {
+          "ad": "065_Taloq_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "065_Taloq_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57864
+        },
+        {
+          "ad": "066_Tahrim_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 9647047
+        },
+        {
+          "ad": "066_Tahrim_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "066_Tahrim_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56478
+        },
+        {
+          "ad": "067_Mulk_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 11786817
+        },
+        {
+          "ad": "067_Mulk_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "067_Mulk_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 54198
+        },
+        {
+          "ad": "068_Qalam_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 10930239
+        },
+        {
+          "ad": "068_Qalam_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "068_Qalam_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 54264
+        },
+        {
+          "ad": "069_Hoqqa_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 9499387
+        },
+        {
+          "ad": "069_Hoqqa_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "069_Hoqqa_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 55777
+        },
+        {
+          "ad": "070_Ma-orij_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 7912719
+        },
+        {
+          "ad": "070_Ma-orij_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 365
+        },
+        {
+          "ad": "070_Ma-orij_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57306
+        },
+        {
+          "ad": "071_Nuh_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 8023691
+        },
+        {
+          "ad": "071_Nuh_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "071_Nuh_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 49534
+        },
+        {
+          "ad": "072_Jin_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 9314793
+        },
+        {
+          "ad": "072_Jin_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "072_Jin_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 49929
+        },
+        {
+          "ad": "073_Muzzammil_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 7841719
+        },
+        {
+          "ad": "073_Muzzammil_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 367
+        },
+        {
+          "ad": "073_Muzzammil_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 59121
+        },
+        {
+          "ad": "074_Muddassir_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 8894194
+        },
+        {
+          "ad": "074_Muddassir_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 367
+        },
+        {
+          "ad": "074_Muddassir_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57178
+        },
+        {
+          "ad": "075_Qiyomat_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 5478525
+        },
+        {
+          "ad": "075_Qiyomat_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "075_Qiyomat_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 58371
+        },
+        {
+          "ad": "076_Inson_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 9006761
+        },
+        {
+          "ad": "076_Inson_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "076_Inson_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57509
+        },
+        {
+          "ad": "077_Mursalot_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 6997242
+        },
+        {
+          "ad": "077_Mursalot_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 365
+        },
+        {
+          "ad": "077_Mursalot_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 60923
+        },
+        {
+          "ad": "078_Naba_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 6063809
+        },
+        {
+          "ad": "078_Naba_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "078_Naba_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52484
+        },
+        {
+          "ad": "079_Nozi-ot_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 5605050
+        },
+        {
+          "ad": "079_Nozi-ot_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 365
+        },
+        {
+          "ad": "079_Nozi-ot_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 59202
+        },
+        {
+          "ad": "080_Abasa_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 4159283
+        },
+        {
+          "ad": "080_Abasa_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "080_Abasa_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53799
+        },
+        {
+          "ad": "081_Takvir_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 3150064
+        },
+        {
+          "ad": "081_Takvir_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "081_Takvir_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56886
+        },
+        {
+          "ad": "082_Infitor_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 2526436
+        },
+        {
+          "ad": "082_Infitor_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "082_Infitor_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 58807
+        },
+        {
+          "ad": "083_Mutaffifun_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 5484697
+        },
+        {
+          "ad": "083_Mutaffifun_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 369
+        },
+        {
+          "ad": "083_Mutaffifun_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 63835
+        },
+        {
+          "ad": "084_Inshiqoq_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 3266572
+        },
+        {
+          "ad": "084_Inshiqoq_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 365
+        },
+        {
+          "ad": "084_Inshiqoq_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 63162
+        },
+        {
+          "ad": "085_Buruj_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 3666048
+        },
+        {
+          "ad": "085_Buruj_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "085_Buruj_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 55506
+        },
+        {
+          "ad": "086_Toriq_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 2086579
+        },
+        {
+          "ad": "086_Toriq_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "086_Toriq_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57187
+        },
+        {
+          "ad": "087_A-lo_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 2290649
+        },
+        {
+          "ad": "087_A-lo_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "087_A-lo_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 55053
+        },
+        {
+          "ad": "088_Goshiya_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 2805095
+        },
+        {
+          "ad": "088_Goshiya_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 367
+        },
+        {
+          "ad": "088_Goshiya_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 59961
+        },
+        {
+          "ad": "089_Fajr_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 4311351
+        },
+        {
+          "ad": "089_Fajr_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "089_Fajr_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53209
+        },
+        {
+          "ad": "090_Balad_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 2539132
+        },
+        {
+          "ad": "090_Balad_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "090_Balad_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52764
+        },
+        {
+          "ad": "091_Shams_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1955390
+        },
+        {
+          "ad": "091_Shams_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "091_Shams_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56580
+        },
+        {
+          "ad": "092_Layl_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 2309144
+        },
+        {
+          "ad": "092_Layl_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "092_Layl_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52479
+        },
+        {
+          "ad": "093_Zuho_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1353366
+        },
+        {
+          "ad": "093_Zuho_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "093_Zuho_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 55265
+        },
+        {
+          "ad": "094_Sharh_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 858365
+        },
+        {
+          "ad": "094_Sharh_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 358
+        },
+        {
+          "ad": "094_Sharh_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 55078
+        },
+        {
+          "ad": "095_Tiyn_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1318888
+        },
+        {
+          "ad": "095_Tiyn_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 356
+        },
+        {
+          "ad": "095_Tiyn_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52125
+        },
+        {
+          "ad": "096_Alaq_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 2107081
+        },
+        {
+          "ad": "096_Alaq_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "096_Alaq_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53991
+        },
+        {
+          "ad": "097_Qadr_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1063309
+        },
+        {
+          "ad": "097_Qadr_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 356
+        },
+        {
+          "ad": "097_Qadr_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53455
+        },
+        {
+          "ad": "098_Bayyina_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 3104585
+        },
+        {
+          "ad": "098_Bayyina_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 362
+        },
+        {
+          "ad": "098_Bayyina_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56698
+        },
+        {
+          "ad": "099_Zalzala_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1132937
+        },
+        {
+          "ad": "099_Zalzala_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 362
+        },
+        {
+          "ad": "099_Zalzala_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57945
+        },
+        {
+          "ad": "100_Odiyot_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1331609
+        },
+        {
+          "ad": "100_Odiyot_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 362
+        },
+        {
+          "ad": "100_Odiyot_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 59021
+        },
+        {
+          "ad": "101_Qori-a_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1266911
+        },
+        {
+          "ad": "101_Qori-a_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 364
+        },
+        {
+          "ad": "101_Qori-a_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57262
+        },
+        {
+          "ad": "102_Takosur_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1131959
+        },
+        {
+          "ad": "102_Takosur_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "102_Takosur_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 58919
+        },
+        {
+          "ad": "103_Asr_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 575253
+        },
+        {
+          "ad": "103_Asr_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "103_Asr_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52457
+        },
+        {
+          "ad": "104_Humaza_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 1168298
+        },
+        {
+          "ad": "104_Humaza_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "104_Humaza_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 56729
+        },
+        {
+          "ad": "105_Fil_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 943488
+        },
+        {
+          "ad": "105_Fil_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "105_Fil_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52152
+        },
+        {
+          "ad": "106_Quraysh_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 796435
+        },
+        {
+          "ad": "106_Quraysh_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "106_Quraysh_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 58071
+        },
+        {
+          "ad": "107_Moun_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 937093
+        },
+        {
+          "ad": "107_Moun_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "107_Moun_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 57341
+        },
+        {
+          "ad": "108_Kavsar_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 441052
+        },
+        {
+          "ad": "108_Kavsar_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 361
+        },
+        {
+          "ad": "108_Kavsar_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 58246
+        },
+        {
+          "ad": "109_Kofirun_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 883966
+        },
+        {
+          "ad": "109_Kofirun_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 363
+        },
+        {
+          "ad": "109_Kofirun_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 61828
+        },
+        {
+          "ad": "110_Nasr_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 698026
+        },
+        {
+          "ad": "110_Nasr_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 357
+        },
+        {
+          "ad": "110_Nasr_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52633
+        },
+        {
+          "ad": "111_Masad_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 744860
+        },
+        {
+          "ad": "111_Masad_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "111_Masad_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 53702
+        },
+        {
+          "ad": "112_Ixlos_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 411047
+        },
+        {
+          "ad": "112_Ixlos_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "112_Ixlos_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 60101
+        },
+        {
+          "ad": "113_Falaq_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 708579
+        },
+        {
+          "ad": "113_Falaq_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 359
+        },
+        {
+          "ad": "113_Falaq_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 54829
+        },
+        {
+          "ad": "114_Nos_Nabil_Ar_Rifai_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 807882
+        },
+        {
+          "ad": "114_Nos_Nabil_Ar_Rifai_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 355
+        },
+        {
+          "ad": "114_Nos_Nabil_Ar_Rifai_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:37",
+          "boyut": 52183
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
