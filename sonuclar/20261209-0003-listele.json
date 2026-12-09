@@ -1,0 +1,154 @@
+{
+  "id": "20261209-0003-listele",
+  "zaman": "2026-12-09 23:46:53",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "",
+      "adet": 23,
+      "toplam_boyut": 26205468395,
+      "dosyalar": [
+        {
+          "ad": "Ali_Hajjaj_Al_Suesy_uz_047.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:41",
+          "boyut": 23635339
+        },
+        {
+          "ad": "Ali_Hajjaj_Al_Suesy_uz_1-qism_001-025.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:41",
+          "boyut": 2035623415
+        },
+        {
+          "ad": "Ali_Hajjaj_Al_Suesy_uz_2-qism_026-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:41",
+          "boyut": 1243721221
+        },
+        {
+          "ad": "Ibrahim_Al_Akhdar_uz_006.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:41",
+          "boyut": 110705951
+        },
+        {
+          "ad": "Ibrahim_Al_Akhdar_uz_1-qism_001-038.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:41",
+          "boyut": 2012023148
+        },
+        {
+          "ad": "Ibrahim_Al_Akhdar_uz_2-qism_039-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:41",
+          "boyut": 669965164
+        },
+        {
+          "ad": "Karim_Mansoori_uz_1-qism_001-015.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:42",
+          "boyut": 1954726610
+        },
+        {
+          "ad": "Karim_Mansoori_uz_2-qism_016-065.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:42",
+          "boyut": 2024651663
+        },
+        {
+          "ad": "Karim_Mansoori_uz_3-qism_066-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:42",
+          "boyut": 264809791
+        },
+        {
+          "ad": "Khalifa_Al_Tunaiji_uz_1-qism_001-030.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:43",
+          "boyut": 2033477422
+        },
+        {
+          "ad": "Khalifa_Al_Tunaiji_uz_2-qism_031-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:43",
+          "boyut": 969659469
+        },
+        {
+          "ad": "Mahmoud_Ali_Al_Banna_uz_010.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:43",
+          "boyut": 53933362
+        },
+        {
+          "ad": "Mahmoud_Ali_Al_Banna_uz_1-qism_001-056.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:43",
+          "boyut": 2023900633
+        },
+        {
+          "ad": "Mahmoud_Ali_Al_Banna_uz_2-qism_057-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:43",
+          "boyut": 273800594
+        },
+        {
+          "ad": "Muhammad_AbdulKareem_uz_004.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:43",
+          "boyut": 128059587
+        },
+        {
+          "ad": "Muhammad_AbdulKareem_uz_1-qism_001-063.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:44",
+          "boyut": 2033396892
+        },
+        {
+          "ad": "Muhammad_AbdulKareem_uz_2-qism_064-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:44",
+          "boyut": 198356399
+        },
+        {
+          "ad": "Nabil_Ar_Rifai_uz_1-qism_001-036.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:44",
+          "boyut": 2012292068
+        },
+        {
+          "ad": "Nabil_Ar_Rifai_uz_2-qism_037-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:45",
+          "boyut": 711031265
+        },
+        {
+          "ad": "Sahl_Yassin_uz_1-qism_001-037.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:45",
+          "boyut": 2032562533
+        },
+        {
+          "ad": "Sahl_Yassin_uz_2-qism_038-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:45",
+          "boyut": 686836447
+        },
+        {
+          "ad": "Shahriar_Parhizgar_uz_1-qism_001-036.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:46",
+          "boyut": 2023658054
+        },
+        {
+          "ad": "Shahriar_Parhizgar_uz_2-qism_037-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-09 23:46",
+          "boyut": 684641368
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
