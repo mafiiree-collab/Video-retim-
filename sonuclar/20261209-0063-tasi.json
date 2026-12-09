@@ -1,0 +1,25 @@
+{
+  "id": "20261209-0063-tasi",
+  "zaman": "2026-12-10 00:24:46",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/004_Niso_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/004_Niso.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/004_Niso_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/004_Niso.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/004_Niso_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/004_Niso.jpg",
+      "durum": "tamam"
+    }
+  ]
+}
