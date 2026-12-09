@@ -7,14 +7,17 @@ Claude, telefondaki dosyalara GitHub üzerinden ulaşır:
 3. Komutu telefonda uygular, sonucu `sonuclar/ID.json` olarak yazar.
 4. `sil` içeren komutlar telefonda **onaylanmadan** çalışmaz.
 
-Yollar dahili depolamaya göredir (`Download/x.zip` = `/storage/emulated/0/Download/x.zip`).
+**Claude sadece `Dahili depolama/Claude` klasörüne erişir** (uygulamada sol listede "Claude" bölümü).
+Yollar bu klasöre göredir (`proje.zip` = `/storage/emulated/0/Claude/proje.zip`); dışına çıkan yollar reddedilir.
 Bir dosyada tek komut (nesne) ya da komut listesi (dizi) olabilir.
 
 | islem | alanlar | ne yapar |
 |---|---|---|
-| `listele` | `yol` (vars. Download), `derin`, `gizli` | dosya listesi: ad, tür, boyut, tarih |
+| `listele` | `yol` (vars. Claude klasörünün kökü), `derin`, `gizli` | dosya listesi: ad, tür, boyut, tarih |
 | `ara` | `yol`, `desen` (`*.pdf` ya da parça) | ada göre arama |
 | `bilgi` | `yol` | boyut, tarih, dosya sayısı |
+| `oku` | `yol` | metin dosyasının içeriğini döndürür (en çok 1 MB) |
+| `yaz` | `yol`, `icerik`, `yedekle` (vars. true) | metin dosyası yazar/düzenler; eskisini `ad.yedek` olarak saklar |
 | `adlandir` | `yol`, `yeni_ad` | ad değiştirir |
 | `tasi` | `yol`, `hedef` (klasör ya da tam yol) | taşır |
 | `kopyala` | `yol`, `hedef` | kopyalar |
@@ -23,15 +26,15 @@ Bir dosyada tek komut (nesne) ya da komut listesi (dizi) olabilir.
 | `zip_ac` | `yol`, `hedef`?, `sifre`? | zip / 7z / tar / tar.gz açar |
 | `zipla` | `yol` ya da `yollar`, `hedef`?, `uzerine_yaz`? | zip yapar |
 | `gonder` | `yol`, `ad`? | telefondaki dosyayı depoda `dosyalar/` içine yükler (en çok 25 MB) |
-| `indir` | `kaynak` (depo yolu), `hedef` (vars. `Download/`) | depodaki dosyayı telefona yazar |
+| `indir` | `kaynak` (depo yolu), `hedef` (vars. kök) | depodaki dosyayı telefona yazar |
 
 Örnek:
 
 ```json
 [
-  {"islem": "listele", "yol": "Download"},
-  {"islem": "zip_ac", "yol": "Download/proje.zip"},
-  {"islem": "adlandir", "yol": "Download/IMG_001.jpg", "yeni_ad": "fatura.jpg"}
+  {"islem": "listele"},
+  {"islem": "zip_ac", "yol": "proje.zip"},
+  {"islem": "adlandir", "yol": "IMG_001.jpg", "yeni_ad": "fatura.jpg"}
 ]
 ```
 

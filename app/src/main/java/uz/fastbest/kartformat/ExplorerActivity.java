@@ -204,6 +204,7 @@ public class ExplorerActivity extends Activity {
 
     private SharedPreferences prefs;
     private LocalFs internal;
+    private LocalFs claudeFs;
     private final List<LocalFs> otherVolumes = new ArrayList<>();
     private UsbSession usb;
     private VaultFs vault;
@@ -2175,6 +2176,13 @@ public class ExplorerActivity extends Activity {
         for (TNode n : p.roots) if (n.temp) out.add(n);
         out.add(volumeNode(internal, R.drawable.ic_phone,
                 "vol:" + internal.rootFile().getAbsolutePath(), internal.rootFile().getAbsolutePath()));
+        File claudeDir = Kopru.root();
+        if (hasStorageAccess() && !claudeDir.isDirectory()) claudeDir.mkdirs();
+        if (claudeDir.isDirectory()) {
+            if (claudeFs == null) claudeFs = new LocalFs("Claude", claudeDir);
+            out.add(volumeNode(claudeFs, R.drawable.ic_cloud, "vol:" + claudeDir.getAbsolutePath(),
+                    L.t("Claude'un düzenleyebildiği klasör")));
+        }
         for (LocalFs v : otherVolumes) {
             out.add(volumeNode(v, R.drawable.ic_sdcard, "vol:" + v.rootFile().getAbsolutePath(),
                     v.rootFile().getAbsolutePath()));

@@ -431,18 +431,29 @@ final class Kopru {
             case "upload": return "gonder";
             case "download": return "indir";
             case "find": case "search": return "ara";
+            case "read": case "cat": return "oku";
+            case "write": return "yaz";
             default: return o;
         }
     }
 
+    /** Claude'un erişebildiği tek klasör: Dahili depolama/Claude. Dışına çıkılamaz. */
     static File root() {
-        return Environment.getExternalStorageDirectory();
+        return new File(Environment.getExternalStorageDirectory(), "Claude");
     }
 
-    private static File f(String p) {
-        if (p == null || p.trim().isEmpty()) return root();
+    private static File f(String p) throws IOException {
+        File r = root();
+        if (!r.isDirectory() && !r.mkdirs()) throw new IOException("Claude klasörü açılamadı (dosya izni?)");
+        if (p == null) return r;
         p = p.trim();
-        return p.startsWith("/") ? new File(p) : new File(root(), p);
+        while (p.startsWith("/")) p = p.substring(1);
+        if (p.startsWith("Claude/") && !new File(r, p).exists()) p = p.substring(7);
+        File x = p.isEmpty() ? r : new File(r, p);
+        String rc = r.getCanonicalPath(), xc = x.getCanonicalPath();
+        if (!xc.equals(rc) && !xc.startsWith(rc + File.separator))
+            throw new IOException("Sadece Claude klasöründe çalışabilirim: " + p);
+        return x;
     }
 
     private static String rel(File x) {
@@ -479,7 +490,7 @@ final class Kopru {
         String o = op(cmd);
         switch (o) {
             case "listele": {
-                File d = must(cmd.optString("yol", "Download"));
+                File d = must(cmd.optString("yol", ""));
                 if (!d.isDirectory()) throw new IOException("Klasör değil: " + rel(d));
                 JSONArray a = new JSONArray();
                 long[] tot = {0};
@@ -549,10 +560,8 @@ final class Kopru {
             }
             case "sil": {
                 File s = must(cmd.optString("yol"));
-                String cp = s.getCanonicalPath();
-                if (cp.equals(root().getCanonicalPath()) || cp.equals(new File(root(), "Android").getCanonicalPath())
-                        || !cp.startsWith("/storage/"))
-                    throw new IOException("Bu yol güvenlik için silinmez: " + rel(s));
+                if (s.getCanonicalPath().equals(root().getCanonicalPath()))
+                    throw new IOException("Claude klasörünün kendisi silinmez");
                 long[] n = {0};
                 countFiles(s, n);
                 delete(s);
@@ -663,10 +672,10 @@ final class Kopru {
             case "indir": {
                 String k = cmd.optString("kaynak", "").trim();
                 if (k.isEmpty()) throw new IOException("'kaynak' eksik (depodaki dosya yolu)");
-                String hedef = cmd.optString("hedef", "Download/");
+                String hedef = cmd.optString("hedef", "");
                 String fn = k.substring(k.lastIndexOf('/') + 1);
                 File t = f(hedef);
-                if (hedef.endsWith("/") || t.isDirectory()) t = new File(t, fn);
+                if (hedef.isEmpty() || hedef.endsWith("/") || t.isDirectory()) t = new File(t, fn);
                 if (t.exists() && !cmd.optBoolean("uzerine_yaz", false)) throw new IOException("Zaten var: " + rel(t));
                 Resp g = http(c, "GET", contents(c, k), null, "application/vnd.github.raw", null);
                 if (g.code != 200) throw new IOException("Depoda okunamadı (" + g.code + "): " + k);
@@ -678,6 +687,34 @@ final class Kopru {
                     os.close();
                 }
                 r.put("hedef", rel(t)).put("boyut", g.body.length);
+                break;
+            }
+            case "oku": {
+                File s = must(cmd.optString("yol"));
+                if (s.isDirectory()) throw new IOException("Klasör okunamaz; 'listele' kullan");
+                if (s.length() > 1024 * 1024) throw new IOException("Metin olarak okumak için çok büyük (1 MB üstü); 'gonder' kullan");
+                byte[] b = readAll(new FileInputStream(s));
+                r.put("yol", rel(s)).put("boyut", b.length).put("icerik", new String(b, "UTF-8"));
+                break;
+            }
+            case "yaz": {
+                if (!cmd.has("icerik")) throw new IOException("'icerik' eksik");
+                File t = f(cmd.optString("yol"));
+                if (t.isDirectory()) throw new IOException("Bu bir klasör: " + rel(t));
+                boolean existed = t.exists();
+                if (existed && cmd.optBoolean("yedekle", true)) {
+                    File bak = new File(t.getParentFile(), t.getName() + ".yedek");
+                    copy(t, bak);
+                }
+                if (t.getParentFile() != null) t.getParentFile().mkdirs();
+                byte[] b = cmd.optString("icerik").getBytes("UTF-8");
+                OutputStream os = new FileOutputStream(t);
+                try {
+                    os.write(b);
+                } finally {
+                    os.close();
+                }
+                r.put("yol", rel(t)).put("boyut", b.length).put("yeni_dosya", !existed);
                 break;
             }
             default:

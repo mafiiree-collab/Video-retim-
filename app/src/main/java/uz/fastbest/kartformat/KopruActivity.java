@@ -125,9 +125,10 @@ public class KopruActivity extends Activity {
         sv.addView(col, new ViewGroup.LayoutParams(MP, WC));
 
         col.addView(text("Claude Köprüsü", 24, Theme.TXT, true));
-        add(col, text("Claude, GitHub deposundaki 'komutlar' klasörüne komut yazar. Uygulama komutu bu telefonda "
-                + "uygular (listeleme, ad değiştirme, zip açma, taşıma…) ve sonucu 'sonuclar' klasörüne geri yazar. "
-                + "Silme işlemleri sadece burada onaylarsan yapılır.", 14, Theme.SUB, false), 8);
+        add(col, text("Claude sadece Dahili depolama/Claude klasörüne erişebilir. Düzenlemesini istediğin dosya ve "
+                + "klasörleri oraya koy. Claude GitHub'a komut yazar, uygulama komutu o klasörde uygular (listeleme, okuma, "
+                + "düzenleme, ad değiştirme, zip açma…) ve sonucu geri yazar. Silme işlemleri sadece burada onaylarsan yapılır.",
+                14, Theme.SUB, false), 8);
 
         perm = text("", 14, 0xFFFF6B6B, true);
         perm.setOnClickListener(v -> {
