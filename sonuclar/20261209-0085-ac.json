@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0085-ac",
+  "zaman": "2026-12-10 00:34:39",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "43 Shahriar Parhizgar\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "43 Shahriar Parhizgar\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "43 Shahriar Parhizgar\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Shahriar_Parhizgar_uz_1-qism_001-036.zip",
+      "hedef": "43 Shahriar Parhizgar",
+      "dosya_sayisi": 108,
+      "durum": "tamam"
+    }
+  ]
+}
