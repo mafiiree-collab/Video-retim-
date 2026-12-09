@@ -1,0 +1,20 @@
+{
+  "id": "20261210-0102-ac",
+  "zaman": "2026-12-10 01:12:51",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "zip_ac",
+      "atlanan": [
+        {
+          "dosya": "077_Mursalot_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "neden": "Reached end of entry, but crc verification failed for 077_Mursalot_Mahmoud_Ali_Al_Banna_uz.mp4"
+        }
+      ],
+      "arsiv": "Mahmoud_Ali_Al_Banna_uz_2-qism_057-114.zip",
+      "hedef": "40 Mahmoud Ali Al-Banna\/_gecici",
+      "dosya_sayisi": 173,
+      "durum": "tamam"
+    }
+  ]
+}
