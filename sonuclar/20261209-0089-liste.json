@@ -1,0 +1,1435 @@
+{
+  "id": "20261209-0089-liste",
+  "zaman": "2026-12-10 00:36:40",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "43 Shahriar Parhizgar",
+      "adet": 237,
+      "toplam_boyut": 684604896,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:35"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:35"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:35"
+        },
+        {
+          "ad": "037_Soffot_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 26151765
+        },
+        {
+          "ad": "037_Soffot_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 384
+        },
+        {
+          "ad": "037_Soffot_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 59923
+        },
+        {
+          "ad": "038_Sod_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 21494671
+        },
+        {
+          "ad": "038_Sod_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 377
+        },
+        {
+          "ad": "038_Sod_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 50934
+        },
+        {
+          "ad": "039_Zumar_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 37473244
+        },
+        {
+          "ad": "039_Zumar_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "039_Zumar_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 54721
+        },
+        {
+          "ad": "040_Gofir_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 40126673
+        },
+        {
+          "ad": "040_Gofir_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 385
+        },
+        {
+          "ad": "040_Gofir_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 53592
+        },
+        {
+          "ad": "041_Fussilat_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 28062682
+        },
+        {
+          "ad": "041_Fussilat_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 387
+        },
+        {
+          "ad": "041_Fussilat_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 56935
+        },
+        {
+          "ad": "042_Shuro_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 29804558
+        },
+        {
+          "ad": "042_Shuro_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "042_Shuro_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58727
+        },
+        {
+          "ad": "043_Zuxruf_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 28514310
+        },
+        {
+          "ad": "043_Zuxruf_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 383
+        },
+        {
+          "ad": "043_Zuxruf_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58385
+        },
+        {
+          "ad": "044_Duxon_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 11496844
+        },
+        {
+          "ad": "044_Duxon_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "044_Duxon_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 57206
+        },
+        {
+          "ad": "045_Josiya_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 16023120
+        },
+        {
+          "ad": "045_Josiya_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 383
+        },
+        {
+          "ad": "045_Josiya_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 57625
+        },
+        {
+          "ad": "046_Ahqof_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 20981757
+        },
+        {
+          "ad": "046_Ahqof_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "046_Ahqof_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 61489
+        },
+        {
+          "ad": "047_Muhammad_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 17707270
+        },
+        {
+          "ad": "047_Muhammad_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 387
+        },
+        {
+          "ad": "047_Muhammad_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 56148
+        },
+        {
+          "ad": "048_Fath_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 18125636
+        },
+        {
+          "ad": "048_Fath_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 379
+        },
+        {
+          "ad": "048_Fath_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 54851
+        },
+        {
+          "ad": "049_Hujurot_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 12066613
+        },
+        {
+          "ad": "049_Hujurot_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 385
+        },
+        {
+          "ad": "049_Hujurot_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58309
+        },
+        {
+          "ad": "050_Qof_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 10417149
+        },
+        {
+          "ad": "050_Qof_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 377
+        },
+        {
+          "ad": "050_Qof_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 49975
+        },
+        {
+          "ad": "051_Zoriyot_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 11179199
+        },
+        {
+          "ad": "051_Zoriyot_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 385
+        },
+        {
+          "ad": "051_Zoriyot_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 60354
+        },
+        {
+          "ad": "052_Tur_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 10100718
+        },
+        {
+          "ad": "052_Tur_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 377
+        },
+        {
+          "ad": "052_Tur_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 53361
+        },
+        {
+          "ad": "053_Najm_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 10941216
+        },
+        {
+          "ad": "053_Najm_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 379
+        },
+        {
+          "ad": "053_Najm_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 54861
+        },
+        {
+          "ad": "054_Qamar_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 11202263
+        },
+        {
+          "ad": "054_Qamar_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "054_Qamar_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 55356
+        },
+        {
+          "ad": "055_Rohman_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 12590758
+        },
+        {
+          "ad": "055_Rohman_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 383
+        },
+        {
+          "ad": "055_Rohman_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 57711
+        },
+        {
+          "ad": "056_Voqi-a_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 11993117
+        },
+        {
+          "ad": "056_Voqi-a_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 385
+        },
+        {
+          "ad": "056_Voqi-a_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58677
+        },
+        {
+          "ad": "057_Hadid_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 19039103
+        },
+        {
+          "ad": "057_Hadid_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "057_Hadid_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 55223
+        },
+        {
+          "ad": "058_Mujodala_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 18293037
+        },
+        {
+          "ad": "058_Mujodala_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 387
+        },
+        {
+          "ad": "058_Mujodala_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 61082
+        },
+        {
+          "ad": "059_Hashr_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 15508592
+        },
+        {
+          "ad": "059_Hashr_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "059_Hashr_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 54824
+        },
+        {
+          "ad": "060_Mumtahana_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 13149610
+        },
+        {
+          "ad": "060_Mumtahana_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 389
+        },
+        {
+          "ad": "060_Mumtahana_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 63368
+        },
+        {
+          "ad": "061_Soff_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 7683806
+        },
+        {
+          "ad": "061_Soff_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 379
+        },
+        {
+          "ad": "061_Soff_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 54609
+        },
+        {
+          "ad": "062_Jum-a_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 5920281
+        },
+        {
+          "ad": "062_Jum-a_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 383
+        },
+        {
+          "ad": "062_Jum-a_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 56038
+        },
+        {
+          "ad": "063_Munofiqun_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 6532507
+        },
+        {
+          "ad": "063_Munofiqun_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 389
+        },
+        {
+          "ad": "063_Munofiqun_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 64758
+        },
+        {
+          "ad": "064_Tagobun_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 8177457
+        },
+        {
+          "ad": "064_Tagobun_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 389
+        },
+        {
+          "ad": "064_Tagobun_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 59366
+        },
+        {
+          "ad": "065_Taloq_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 10739208
+        },
+        {
+          "ad": "065_Taloq_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "065_Taloq_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 59216
+        },
+        {
+          "ad": "066_Tahrim_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 9790203
+        },
+        {
+          "ad": "066_Tahrim_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 383
+        },
+        {
+          "ad": "066_Tahrim_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 57841
+        },
+        {
+          "ad": "067_Mulk_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 11183314
+        },
+        {
+          "ad": "067_Mulk_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 379
+        },
+        {
+          "ad": "067_Mulk_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 55540
+        },
+        {
+          "ad": "068_Qalam_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 11119693
+        },
+        {
+          "ad": "068_Qalam_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "068_Qalam_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 55607
+        },
+        {
+          "ad": "069_Hoqqa_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 9357516
+        },
+        {
+          "ad": "069_Hoqqa_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "069_Hoqqa_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 57119
+        },
+        {
+          "ad": "070_Ma-orij_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 8002822
+        },
+        {
+          "ad": "070_Ma-orij_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 387
+        },
+        {
+          "ad": "070_Ma-orij_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58641
+        },
+        {
+          "ad": "071_Nuh_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 7667492
+        },
+        {
+          "ad": "071_Nuh_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 377
+        },
+        {
+          "ad": "071_Nuh_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 50869
+        },
+        {
+          "ad": "072_Jin_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 9056808
+        },
+        {
+          "ad": "072_Jin_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 377
+        },
+        {
+          "ad": "072_Jin_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 51271
+        },
+        {
+          "ad": "073_Muzzammil_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 7309183
+        },
+        {
+          "ad": "073_Muzzammil_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 389
+        },
+        {
+          "ad": "073_Muzzammil_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 60464
+        },
+        {
+          "ad": "074_Muddassir_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 8118462
+        },
+        {
+          "ad": "074_Muddassir_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 389
+        },
+        {
+          "ad": "074_Muddassir_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58516
+        },
+        {
+          "ad": "075_Qiyomat_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 4930715
+        },
+        {
+          "ad": "075_Qiyomat_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 385
+        },
+        {
+          "ad": "075_Qiyomat_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 59706
+        },
+        {
+          "ad": "076_Inson_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 7984247
+        },
+        {
+          "ad": "076_Inson_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "076_Inson_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58848
+        },
+        {
+          "ad": "077_Mursalot_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 6276683
+        },
+        {
+          "ad": "077_Mursalot_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 387
+        },
+        {
+          "ad": "077_Mursalot_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 62261
+        },
+        {
+          "ad": "078_Naba_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 6250181
+        },
+        {
+          "ad": "078_Naba_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 383
+        },
+        {
+          "ad": "078_Naba_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 53827
+        },
+        {
+          "ad": "079_Nozi-ot_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 6249056
+        },
+        {
+          "ad": "079_Nozi-ot_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 387
+        },
+        {
+          "ad": "079_Nozi-ot_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 60545
+        },
+        {
+          "ad": "080_Abasa_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 4808200
+        },
+        {
+          "ad": "080_Abasa_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "080_Abasa_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 55142
+        },
+        {
+          "ad": "081_Takvir_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 3468213
+        },
+        {
+          "ad": "081_Takvir_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 383
+        },
+        {
+          "ad": "081_Takvir_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58224
+        },
+        {
+          "ad": "082_Infitor_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 2846577
+        },
+        {
+          "ad": "082_Infitor_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 385
+        },
+        {
+          "ad": "082_Infitor_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 60170
+        },
+        {
+          "ad": "083_Mutaffifun_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 5871647
+        },
+        {
+          "ad": "083_Mutaffifun_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 391
+        },
+        {
+          "ad": "083_Mutaffifun_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 65178
+        },
+        {
+          "ad": "084_Inshiqoq_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 3767232
+        },
+        {
+          "ad": "084_Inshiqoq_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 387
+        },
+        {
+          "ad": "084_Inshiqoq_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 64501
+        },
+        {
+          "ad": "085_Buruj_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 3809553
+        },
+        {
+          "ad": "085_Buruj_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "085_Buruj_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 56869
+        },
+        {
+          "ad": "086_Toriq_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 2490362
+        },
+        {
+          "ad": "086_Toriq_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "086_Toriq_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 58530
+        },
+        {
+          "ad": "087_A-lo_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 2795256
+        },
+        {
+          "ad": "087_A-lo_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 381
+        },
+        {
+          "ad": "087_A-lo_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 56388
+        },
+        {
+          "ad": "088_Goshiya_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 3353430
+        },
+        {
+          "ad": "088_Goshiya_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 389
+        },
+        {
+          "ad": "088_Goshiya_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 61304
+        },
+        {
+          "ad": "089_Fajr_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 4959465
+        },
+        {
+          "ad": "089_Fajr_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 379
+        },
+        {
+          "ad": "089_Fajr_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:02",
+          "boyut": 54552
+        },
+        {
+          "ad": "090_Balad_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 2826004
+        },
+        {
+          "ad": "090_Balad_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 381
+        },
+        {
+          "ad": "090_Balad_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 54106
+        },
+        {
+          "ad": "091_Shams_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 2148586
+        },
+        {
+          "ad": "091_Shams_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 381
+        },
+        {
+          "ad": "091_Shams_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 57932
+        },
+        {
+          "ad": "092_Layl_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 2754552
+        },
+        {
+          "ad": "092_Layl_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 379
+        },
+        {
+          "ad": "092_Layl_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 53814
+        },
+        {
+          "ad": "093_Zuho_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1663921
+        },
+        {
+          "ad": "093_Zuho_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 379
+        },
+        {
+          "ad": "093_Zuho_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 56603
+        },
+        {
+          "ad": "094_Sharh_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1088580
+        },
+        {
+          "ad": "094_Sharh_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 380
+        },
+        {
+          "ad": "094_Sharh_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 56420
+        },
+        {
+          "ad": "095_Tiyn_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1424437
+        },
+        {
+          "ad": "095_Tiyn_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 378
+        },
+        {
+          "ad": "095_Tiyn_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 53477
+        },
+        {
+          "ad": "096_Alaq_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 2497090
+        },
+        {
+          "ad": "096_Alaq_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 379
+        },
+        {
+          "ad": "096_Alaq_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 55326
+        },
+        {
+          "ad": "097_Qadr_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1164419
+        },
+        {
+          "ad": "097_Qadr_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 378
+        },
+        {
+          "ad": "097_Qadr_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 54790
+        },
+        {
+          "ad": "098_Bayyina_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 3585416
+        },
+        {
+          "ad": "098_Bayyina_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 384
+        },
+        {
+          "ad": "098_Bayyina_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 58041
+        },
+        {
+          "ad": "099_Zalzala_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1575320
+        },
+        {
+          "ad": "099_Zalzala_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 384
+        },
+        {
+          "ad": "099_Zalzala_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 59287
+        },
+        {
+          "ad": "100_Odiyot_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1650162
+        },
+        {
+          "ad": "100_Odiyot_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 384
+        },
+        {
+          "ad": "100_Odiyot_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 60364
+        },
+        {
+          "ad": "101_Qori-a_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1601301
+        },
+        {
+          "ad": "101_Qori-a_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 386
+        },
+        {
+          "ad": "101_Qori-a_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 58597
+        },
+        {
+          "ad": "102_Takosur_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1347883
+        },
+        {
+          "ad": "102_Takosur_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 385
+        },
+        {
+          "ad": "102_Takosur_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 60262
+        },
+        {
+          "ad": "103_Asr_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 761336
+        },
+        {
+          "ad": "103_Asr_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 377
+        },
+        {
+          "ad": "103_Asr_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 53792
+        },
+        {
+          "ad": "104_Humaza_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1393080
+        },
+        {
+          "ad": "104_Humaza_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 383
+        },
+        {
+          "ad": "104_Humaza_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 58081
+        },
+        {
+          "ad": "105_Fil_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1080303
+        },
+        {
+          "ad": "105_Fil_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 377
+        },
+        {
+          "ad": "105_Fil_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 53487
+        },
+        {
+          "ad": "106_Quraysh_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 999309
+        },
+        {
+          "ad": "106_Quraysh_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 385
+        },
+        {
+          "ad": "106_Quraysh_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 59423
+        },
+        {
+          "ad": "107_Moun_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1210870
+        },
+        {
+          "ad": "107_Moun_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 383
+        },
+        {
+          "ad": "107_Moun_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 58684
+        },
+        {
+          "ad": "108_Kavsar_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 669551
+        },
+        {
+          "ad": "108_Kavsar_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 383
+        },
+        {
+          "ad": "108_Kavsar_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 59598
+        },
+        {
+          "ad": "109_Kofirun_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1112227
+        },
+        {
+          "ad": "109_Kofirun_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 385
+        },
+        {
+          "ad": "109_Kofirun_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 63171
+        },
+        {
+          "ad": "110_Nasr_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 950372
+        },
+        {
+          "ad": "110_Nasr_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 379
+        },
+        {
+          "ad": "110_Nasr_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 53971
+        },
+        {
+          "ad": "111_Masad_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 985986
+        },
+        {
+          "ad": "111_Masad_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 381
+        },
+        {
+          "ad": "111_Masad_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 55040
+        },
+        {
+          "ad": "112_Ixlos_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 688056
+        },
+        {
+          "ad": "112_Ixlos_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 381
+        },
+        {
+          "ad": "112_Ixlos_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 61444
+        },
+        {
+          "ad": "113_Falaq_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 914811
+        },
+        {
+          "ad": "113_Falaq_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 381
+        },
+        {
+          "ad": "113_Falaq_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 56168
+        },
+        {
+          "ad": "114_Nos_Shahriar_Parhizgar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 1043055
+        },
+        {
+          "ad": "114_Nos_Shahriar_Parhizgar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 377
+        },
+        {
+          "ad": "114_Nos_Shahriar_Parhizgar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:03",
+          "boyut": 53546
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
