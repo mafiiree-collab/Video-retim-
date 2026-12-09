@@ -179,9 +179,11 @@ public class ExplorerActivity extends Activity {
         boolean temp;
         int dirs = -1;
         int files = -1;
+        /** ZIP dosyası: içeriği dosyanın altında, yerinde açılır (X-plore gibi). */
+        boolean arcable;
 
         boolean expandable() {
-            return kind == K_VOLUME || kind == K_DIR || kind == K_GROUP;
+            return kind == K_VOLUME || kind == K_DIR || kind == K_GROUP || arcable;
         }
 
         boolean fileish() {
@@ -1284,6 +1286,7 @@ public class ExplorerActivity extends Activity {
         final List<TNode> visible = new ArrayList<>();
         final Set<TNode> selected = new LinkedHashSet<>();
         TNode current;
+        TextView selCount;
 
         Pane(int index) {
             this.index = index;
@@ -1299,7 +1302,22 @@ public class ExplorerActivity extends Activity {
             chip.setOrientation(LinearLayout.HORIZONTAL);
             chip.setGravity(Gravity.CENTER_VERTICAL);
             chipScroll.addView(chip);
-            View chipRow = chipScroll;
+            LinearLayout chipRow = new LinearLayout(ExplorerActivity.this);
+            chipRow.setOrientation(LinearLayout.HORIZONTAL);
+            chipRow.setGravity(Gravity.CENTER_VERTICAL);
+            chipRow.addView(chipScroll, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+            selCount = new TextView(ExplorerActivity.this);
+            selCount.setTextSize(16 * Theme.SCALE);
+            selCount.setTextColor(Theme.ACCENT);
+            selCount.setTypeface(android.graphics.Typeface.create("sans-serif-medium", android.graphics.Typeface.BOLD));
+            selCount.setPadding(dp(6), 0, dp(10), 0);
+            selCount.setVisibility(View.GONE);
+            selCount.setOnClickListener(v -> {
+                selected.clear();
+                refresh();
+            });
+            chipRow.addView(selCount, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT));
             content.addView(chipRow);
             list = new RecyclerView(ExplorerActivity.this);
             lm = new LinearLayoutManager(ExplorerActivity.this);
@@ -1361,6 +1379,14 @@ public class ExplorerActivity extends Activity {
                 }, false).dispatchUpdatesTo(adapter);
             }
             updateChip();
+            if (selCount != null) {
+                if (selected.isEmpty()) {
+                    selCount.setVisibility(View.GONE);
+                } else {
+                    selCount.setText("✓ " + selected.size());
+                    selCount.setVisibility(View.VISIBLE);
+                }
+            }
             if (index == active) updateToolbar();
         }
 
@@ -2131,7 +2157,32 @@ public class ExplorerActivity extends Activity {
         t.icon = iconFor(v);
         String d = date(v.modified);
         t.sub = v.dir ? d : DiskOps.sizeText(Math.max(0, v.size)) + (d == null ? "" : "  •  " + d);
+        if (!v.dir) {
+            String e = v.ext();
+            if ((e.equals("zip") || e.equals("jar")) && v.fs.localFile(v) != null) t.arcable = true;
+        }
         return t;
+    }
+
+    private final Map<String, ZipFs> inlineZips = new HashMap<>();
+
+    /** Yerinde açılan ZIP'in kökü (gerekirse açar; arka planda çağrılır). */
+    private VNode inlineZipRoot(TNode n) throws IOException {
+        File f = n.node.fs.localFile(n.node);
+        if (f == null) throw new IOException("ZIP okunamadı");
+        String key = f.getAbsolutePath() + "|" + f.length() + "|" + f.lastModified();
+        ZipFs z;
+        synchronized (inlineZips) {
+            z = inlineZips.get(key);
+        }
+        if (z == null) {
+            if (Zip4jFs.isEncrypted(f)) throw new IOException(L.t("Parolalı ZIP: uzun basıp açın"));
+            z = new ZipFs(f);
+            synchronized (inlineZips) {
+                inlineZips.put(key, z);
+            }
+        }
+        return z.root();
     }
 
     private TNode special(String key, int kind, int icon, String title, String sub) {
@@ -2287,6 +2338,13 @@ public class ExplorerActivity extends Activity {
             return;
         }
         p.current = n;
+        if (n.arcable && n.kind == K_FILE) {
+            File lf = n.node.fs.localFile(n.node);
+            if (lf != null && !Zip4jFs.isEncrypted(lf)) {
+                toggle(p, n);
+                return;
+            }
+        }
         switch (n.kind) {
             case K_ACTION:
                 p.refresh();
@@ -2859,6 +2917,12 @@ public class ExplorerActivity extends Activity {
     }
 
     private Loader loaderFor(final Pane p, final TNode n) {
+        if (n.arcable && n.kind == K_FILE) {
+            return parent -> {
+                VNode r = inlineZipRoot(parent);
+                return dirChildren(parent, r.fs.list(r));
+            };
+        }
         if (n.kind == K_VOLUME || n.kind == K_DIR) {
             return parent -> dirChildren(parent, parent.node.fs.list(parent.node));
         }
