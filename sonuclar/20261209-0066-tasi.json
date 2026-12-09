@@ -1,0 +1,727 @@
+{
+  "id": "20261209-0066-tasi",
+  "zaman": "2026-12-10 00:26:12",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/001_Fotiha_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/001_Fotiha.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/001_Fotiha_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/001_Fotiha.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/001_Fotiha_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/001_Fotiha.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/003_Oli-Imron_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/003_Oli-Imron.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/003_Oli-Imron_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/003_Oli-Imron.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/003_Oli-Imron_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/003_Oli-Imron.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/005_Moida_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/005_Moida.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/005_Moida_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/005_Moida.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/005_Moida_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/005_Moida.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/006_An-om_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/006_An-om.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/006_An-om_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/006_An-om.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/006_An-om_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/006_An-om.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/007_A-rof_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/007_A-rof.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/007_A-rof_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/007_A-rof.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/007_A-rof_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/007_A-rof.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/008_Anfol_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/008_Anfol.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/008_Anfol_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/008_Anfol.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/008_Anfol_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/008_Anfol.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/009_Tavba_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/009_Tavba.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/009_Tavba_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/009_Tavba.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/009_Tavba_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/009_Tavba.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/010_Yunus_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/010_Yunus.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/010_Yunus_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/010_Yunus.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/010_Yunus_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/010_Yunus.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/011_Hud_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/011_Hud.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/011_Hud_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/011_Hud.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/011_Hud_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/011_Hud.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/012_Yusuf_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/012_Yusuf.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/012_Yusuf_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/012_Yusuf.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/012_Yusuf_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/012_Yusuf.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/013_Ra-d_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/013_Ra-d.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/013_Ra-d_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/013_Ra-d.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/013_Ra-d_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/013_Ra-d.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/014_Ibrohim_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/014_Ibrohim.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/014_Ibrohim_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/014_Ibrohim.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/014_Ibrohim_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/014_Ibrohim.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/015_Hijr_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/015_Hijr.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/015_Hijr_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/015_Hijr.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/015_Hijr_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/015_Hijr.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/016_Nahl_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/016_Nahl.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/016_Nahl_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/016_Nahl.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/016_Nahl_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/016_Nahl.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/017_Isro_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/017_Isro.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/017_Isro_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/017_Isro.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/017_Isro_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/017_Isro.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/018_Kahf_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/018_Kahf.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/018_Kahf_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/018_Kahf.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/018_Kahf_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/018_Kahf.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/019_Maryam_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/019_Maryam.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/019_Maryam_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/019_Maryam.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/019_Maryam_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/019_Maryam.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/020_Toha_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/020_Toha.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/020_Toha_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/020_Toha.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/020_Toha_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/020_Toha.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/021_Anbiyo_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/021_Anbiyo.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/021_Anbiyo_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/021_Anbiyo.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/021_Anbiyo_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/021_Anbiyo.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/022_Haj_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/022_Haj.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/022_Haj_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/022_Haj.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/022_Haj_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/022_Haj.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/023_Mominun_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/023_Mominun.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/023_Mominun_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/023_Mominun.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/023_Mominun_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/023_Mominun.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/024_Nur_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/024_Nur.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/024_Nur_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/024_Nur.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/024_Nur_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/024_Nur.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/025_Furqon_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/025_Furqon.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/025_Furqon_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/025_Furqon.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/025_Furqon_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/025_Furqon.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/026_Shuaro_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/026_Shuaro.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/026_Shuaro_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/026_Shuaro.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/026_Shuaro_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/026_Shuaro.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/027_Naml_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/027_Naml.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/027_Naml_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/027_Naml.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/027_Naml_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/027_Naml.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/028_Qasas_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/028_Qasas.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/028_Qasas_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/028_Qasas.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/028_Qasas_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/028_Qasas.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/029_Ankabut_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/029_Ankabut.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/029_Ankabut_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/029_Ankabut.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/029_Ankabut_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/029_Ankabut.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/031_Luqmon_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/031_Luqmon.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/031_Luqmon_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/031_Luqmon.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/031_Luqmon_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/031_Luqmon.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/032_Sajda_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/032_Sajda.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/032_Sajda_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/032_Sajda.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/032_Sajda_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/032_Sajda.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/033_Ahzob_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/033_Ahzob.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/033_Ahzob_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/033_Ahzob.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/033_Ahzob_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/033_Ahzob.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/034_Saba_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/034_Saba.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/034_Saba_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/034_Saba.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/034_Saba_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/034_Saba.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/035_Fotir_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/035_Fotir.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/035_Fotir_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/035_Fotir.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/035_Fotir_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/035_Fotir.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/036_Yosin_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/036_Yosin.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/036_Yosin_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/036_Yosin.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/036_Yosin_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/036_Yosin.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/037_Soffot_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/037_Soffot.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/037_Soffot_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/037_Soffot.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/037_Soffot_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/037_Soffot.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/038_Sod_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/038_Sod.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/038_Sod_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/038_Sod.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/038_Sod_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/038_Sod.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/039_Zumar_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/039_Zumar.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/039_Zumar_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/039_Zumar.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/039_Zumar_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/039_Zumar.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/040_Gofir_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/040_Gofir.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/040_Gofir_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/040_Gofir.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/040_Gofir_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/040_Gofir.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/041_Fussilat_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/041_Fussilat.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/041_Fussilat_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/041_Fussilat.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/041_Fussilat_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/041_Fussilat.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/042_Shuro_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/042_Shuro.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/042_Shuro_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/042_Shuro.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/042_Shuro_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/042_Shuro.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/043_Zuxruf_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/043_Zuxruf.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/043_Zuxruf_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/043_Zuxruf.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/043_Zuxruf_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/043_Zuxruf.jpg",
+      "durum": "tamam"
+    }
+  ]
+}
