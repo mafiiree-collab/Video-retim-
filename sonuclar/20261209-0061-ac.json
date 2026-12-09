@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0061-ac",
+  "zaman": "2026-12-10 00:23:58",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "41 Muhammad AbdulKareem\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "41 Muhammad AbdulKareem\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "41 Muhammad AbdulKareem\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Muhammad_AbdulKareem_uz_004.zip",
+      "hedef": "41 Muhammad AbdulKareem",
+      "dosya_sayisi": 3,
+      "durum": "tamam"
+    }
+  ]
+}
