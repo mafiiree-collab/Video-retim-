@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0032-ac",
+  "zaman": "2026-12-10 00:02:56",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "38 Karim Mansoori\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "38 Karim Mansoori\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "38 Karim Mansoori\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Karim_Mansoori_uz_1-qism_001-015.zip",
+      "hedef": "38 Karim Mansoori",
+      "dosya_sayisi": 45,
+      "durum": "tamam"
+    }
+  ]
+}
