@@ -323,6 +323,12 @@ public class ExplorerActivity extends Activity {
                 return;
             }
             if (f.isFile()) {
+                String e = f.getName().toLowerCase(Locale.ROOT);
+                if ((e.endsWith(".zip") || e.endsWith(".jar")) && !Zip4jFs.isEncrypted(f)) {
+                    // ZIP bulunduğu klasörde, kendi altında açılır
+                    startReveal(panes[active], f.getAbsolutePath());
+                    return;
+                }
                 startReveal(panes[active], f.getParent());
                 TNode t = fileNode(null, fsFor(f).node(f));
                 openFile(t);
@@ -377,6 +383,62 @@ public class ExplorerActivity extends Activity {
         String p = u.getPath();
         if (p != null && p.startsWith("/storage/")) return p;
         if (p != null && p.contains("/storage/emulated/")) return p.substring(p.indexOf("/storage/emulated/"));
+        if (!"content".equals(u.getScheme())) return null;
+        // İndirilenler: "raw:/storage/..." ya da "msf:123" belge kimlikleri
+        if ("com.android.providers.downloads.documents".equals(auth)) {
+            try {
+                String id = android.provider.DocumentsContract.getDocumentId(u);
+                if (id != null && id.startsWith("raw:")) return id.substring(4);
+                if (id != null && id.startsWith("msf:") && Build.VERSION.SDK_INT >= 29) {
+                    String d = dataColumn(android.provider.MediaStore.Files.getContentUri("external"),
+                            android.provider.MediaStore.MediaColumns._ID + "=?", new String[]{id.substring(4)});
+                    if (d != null) return d;
+                }
+            } catch (RuntimeException ignored) {
+            }
+        }
+        // Medya sağlayıcıları gerçek yolu "_data" sütununda verir
+        String d = dataColumn(u, null, null);
+        if (d != null && new File(d).isFile()) return d;
+        // Chrome ve diğerleri: aynı ad ve boyuttaki dosyayı indirilenlerde ara
+        String name = null;
+        long size = -1;
+        try (Cursor cur = getContentResolver().query(u, null, null, null, null)) {
+            if (cur != null && cur.moveToFirst()) {
+                int i = cur.getColumnIndex(android.provider.OpenableColumns.DISPLAY_NAME);
+                if (i >= 0) name = cur.getString(i);
+                int j = cur.getColumnIndex(android.provider.OpenableColumns.SIZE);
+                if (j >= 0 && !cur.isNull(j)) size = cur.getLong(j);
+            }
+        } catch (RuntimeException ignored) {
+        }
+        if (name == null && u.getLastPathSegment() != null) name = new File(u.getLastPathSegment()).getName();
+        if (name == null || name.isEmpty()) return null;
+        File root = internal.rootFile();
+        File[] places = {new File(root, "Download"), new File(root, "Downloads"), new File(root, "Claude"), root,
+                new File(root, "Documents")};
+        for (File dir : places) {
+            File f = new File(dir, name);
+            if (f.isFile() && (size < 0 || f.length() == size)) return f.getAbsolutePath();
+        }
+        File dl = new File(root, "Download");
+        File[] subs = dl.listFiles();
+        if (subs != null) for (File sd : subs) {
+            if (!sd.isDirectory()) continue;
+            File f = new File(sd, name);
+            if (f.isFile() && (size < 0 || f.length() == size)) return f.getAbsolutePath();
+        }
+        return null;
+    }
+
+    private String dataColumn(Uri u, String sel, String[] args) {
+        try (Cursor cur = getContentResolver().query(u, new String[]{"_data"}, sel, args, null)) {
+            if (cur != null && cur.moveToFirst()) {
+                int i = cur.getColumnIndex("_data");
+                if (i >= 0) return cur.getString(i);
+            }
+        } catch (RuntimeException ignored) {
+        }
         return null;
     }
 
