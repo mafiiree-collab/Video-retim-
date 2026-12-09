@@ -1,0 +1,337 @@
+{
+  "id": "20261209-0080-liste",
+  "zaman": "2026-12-10 00:32:34",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "44 Sahl Yassin",
+      "adet": 54,
+      "toplam_boyut": 1329584874,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:32"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:32"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:32"
+        },
+        {
+          "ad": "001_Fotiha_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 1053428
+        },
+        {
+          "ad": "001_Fotiha_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "001_Fotiha_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 54879
+        },
+        {
+          "ad": "002_Baqara_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 213544902
+        },
+        {
+          "ad": "002_Baqara_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "002_Baqara_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 54694
+        },
+        {
+          "ad": "003_Oli-Imron_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 127118408
+        },
+        {
+          "ad": "003_Oli-Imron_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 349
+        },
+        {
+          "ad": "003_Oli-Imron_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 58199
+        },
+        {
+          "ad": "004_Niso_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 133161909
+        },
+        {
+          "ad": "004_Niso_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 339
+        },
+        {
+          "ad": "004_Niso_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51415
+        },
+        {
+          "ad": "005_Moida_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 99650723
+        },
+        {
+          "ad": "005_Moida_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "005_Moida_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55219
+        },
+        {
+          "ad": "006_An-om_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 109825733
+        },
+        {
+          "ad": "006_An-om_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "006_An-om_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55672
+        },
+        {
+          "ad": "007_A-rof_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 117295153
+        },
+        {
+          "ad": "007_A-rof_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "007_A-rof_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56527
+        },
+        {
+          "ad": "008_Anfol_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 45948207
+        },
+        {
+          "ad": "008_Anfol_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 340
+        },
+        {
+          "ad": "008_Anfol_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56209
+        },
+        {
+          "ad": "009_Tavba_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 92855908
+        },
+        {
+          "ad": "009_Tavba_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "009_Tavba_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53388
+        },
+        {
+          "ad": "010_Yunus_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 62411297
+        },
+        {
+          "ad": "010_Yunus_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 342
+        },
+        {
+          "ad": "010_Yunus_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 52598
+        },
+        {
+          "ad": "011_Hud_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 67772296
+        },
+        {
+          "ad": "011_Hud_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 338
+        },
+        {
+          "ad": "011_Hud_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 48236
+        },
+        {
+          "ad": "012_Yusuf_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 60254054
+        },
+        {
+          "ad": "012_Yusuf_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 342
+        },
+        {
+          "ad": "012_Yusuf_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53044
+        },
+        {
+          "ad": "013_Ra-d_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 31037979
+        },
+        {
+          "ad": "013_Ra-d_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "013_Ra-d_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51067
+        },
+        {
+          "ad": "014_Ibrohim_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 32562363
+        },
+        {
+          "ad": "014_Ibrohim_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 345
+        },
+        {
+          "ad": "014_Ibrohim_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55671
+        },
+        {
+          "ad": "015_Hijr_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 22057215
+        },
+        {
+          "ad": "015_Hijr_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 339
+        },
+        {
+          "ad": "015_Hijr_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 49212
+        },
+        {
+          "ad": "016_Nahl_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 60436470
+        },
+        {
+          "ad": "016_Nahl_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 340
+        },
+        {
+          "ad": "016_Nahl_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 52275
+        },
+        {
+          "ad": "017_Isro_Sahl_Yassin_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51681451
+        },
+        {
+          "ad": "017_Isro_Sahl_Yassin_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 340
+        },
+        {
+          "ad": "017_Isro_Sahl_Yassin_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53266
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
