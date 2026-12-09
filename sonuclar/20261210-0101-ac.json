@@ -1,0 +1,20 @@
+{
+  "id": "20261210-0101-ac",
+  "zaman": "2026-12-10 01:12:28",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "zip_ac",
+      "atlanan": [
+        {
+          "dosya": "024_Nur_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "neden": "Reached end of entry, but crc verification failed for 024_Nur_Mahmoud_Ali_Al_Banna_uz.mp4"
+        }
+      ],
+      "arsiv": "Mahmoud_Ali_Al_Banna_uz_1-qism_001-056.zip",
+      "hedef": "40 Mahmoud Ali Al-Banna\/_gecici",
+      "dosya_sayisi": 161,
+      "durum": "tamam"
+    }
+  ]
+}
