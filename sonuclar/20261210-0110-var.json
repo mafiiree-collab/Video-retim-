@@ -1,0 +1,733 @@
+{
+  "id": "20261210-0110-var",
+  "zaman": "2026-12-10 01:15:20",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "44 Sahl Yassin",
+      "adet": 120,
+      "toplam_boyut": 1787229085,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:34"
+        },
+        {
+          "ad": "fotolar\/001_Fotiha.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 54879
+        },
+        {
+          "ad": "fotolar\/002_Baqara.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 54694
+        },
+        {
+          "ad": "fotolar\/003_Oli-Imron.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 58199
+        },
+        {
+          "ad": "fotolar\/004_Niso.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51415
+        },
+        {
+          "ad": "fotolar\/005_Moida.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55219
+        },
+        {
+          "ad": "fotolar\/006_An-om.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55672
+        },
+        {
+          "ad": "fotolar\/007_A-rof.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56527
+        },
+        {
+          "ad": "fotolar\/008_Anfol.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56209
+        },
+        {
+          "ad": "fotolar\/009_Tavba.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53388
+        },
+        {
+          "ad": "fotolar\/010_Yunus.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 52598
+        },
+        {
+          "ad": "fotolar\/011_Hud.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 48236
+        },
+        {
+          "ad": "fotolar\/012_Yusuf.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53044
+        },
+        {
+          "ad": "fotolar\/013_Ra-d.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51067
+        },
+        {
+          "ad": "fotolar\/014_Ibrohim.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55671
+        },
+        {
+          "ad": "fotolar\/015_Hijr.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 49212
+        },
+        {
+          "ad": "fotolar\/016_Nahl.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 52275
+        },
+        {
+          "ad": "fotolar\/017_Isro.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53266
+        },
+        {
+          "ad": "fotolar\/038_Sod.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 49092
+        },
+        {
+          "ad": "fotolar\/039_Zumar.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 52894
+        },
+        {
+          "ad": "fotolar\/040_Gofir.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51763
+        },
+        {
+          "ad": "fotolar\/041_Fussilat.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55093
+        },
+        {
+          "ad": "fotolar\/042_Shuro.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56899
+        },
+        {
+          "ad": "fotolar\/043_Zuxruf.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56558
+        },
+        {
+          "ad": "fotolar\/044_Duxon.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55378
+        },
+        {
+          "ad": "fotolar\/045_Josiya.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55799
+        },
+        {
+          "ad": "fotolar\/046_Ahqof.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 59660
+        },
+        {
+          "ad": "fotolar\/047_Muhammad.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 54320
+        },
+        {
+          "ad": "fotolar\/048_Fath.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53017
+        },
+        {
+          "ad": "fotolar\/049_Hujurot.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56482
+        },
+        {
+          "ad": "fotolar\/050_Qof.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 48146
+        },
+        {
+          "ad": "fotolar\/051_Zoriyot.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 58527
+        },
+        {
+          "ad": "fotolar\/052_Tur.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51534
+        },
+        {
+          "ad": "fotolar\/053_Najm.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53031
+        },
+        {
+          "ad": "fotolar\/054_Qamar.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53527
+        },
+        {
+          "ad": "fotolar\/055_Rohman.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 55883
+        },
+        {
+          "ad": "fotolar\/056_Voqi-a.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 56851
+        },
+        {
+          "ad": "fotolar\/057_Hadid.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 53397
+        },
+        {
+          "ad": "fotolar\/058_Mujodala.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 59248
+        },
+        {
+          "ad": "fotolar\/059_Hashr.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 52995
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:34"
+        },
+        {
+          "ad": "metinler\/001_Fotiha.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/002_Baqara.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "metinler\/003_Oli-Imron.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 349
+        },
+        {
+          "ad": "metinler\/004_Niso.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 339
+        },
+        {
+          "ad": "metinler\/005_Moida.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/006_An-om.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "metinler\/007_A-rof.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "metinler\/008_Anfol.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 340
+        },
+        {
+          "ad": "metinler\/009_Tavba.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/010_Yunus.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 342
+        },
+        {
+          "ad": "metinler\/011_Hud.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 338
+        },
+        {
+          "ad": "metinler\/012_Yusuf.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 342
+        },
+        {
+          "ad": "metinler\/013_Ra-d.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/014_Ibrohim.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 345
+        },
+        {
+          "ad": "metinler\/015_Hijr.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 339
+        },
+        {
+          "ad": "metinler\/016_Nahl.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 340
+        },
+        {
+          "ad": "metinler\/017_Isro.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 340
+        },
+        {
+          "ad": "metinler\/038_Sod.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 337
+        },
+        {
+          "ad": "metinler\/039_Zumar.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/040_Gofir.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 345
+        },
+        {
+          "ad": "metinler\/041_Fussilat.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 347
+        },
+        {
+          "ad": "metinler\/042_Shuro.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/043_Zuxruf.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "metinler\/044_Duxon.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/045_Josiya.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "metinler\/046_Ahqof.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/047_Muhammad.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 347
+        },
+        {
+          "ad": "metinler\/048_Fath.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 339
+        },
+        {
+          "ad": "metinler\/049_Hujurot.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 345
+        },
+        {
+          "ad": "metinler\/050_Qof.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 337
+        },
+        {
+          "ad": "metinler\/051_Zoriyot.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 345
+        },
+        {
+          "ad": "metinler\/052_Tur.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 337
+        },
+        {
+          "ad": "metinler\/053_Najm.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 339
+        },
+        {
+          "ad": "metinler\/054_Qamar.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/055_Rohman.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 343
+        },
+        {
+          "ad": "metinler\/056_Voqi-a.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 345
+        },
+        {
+          "ad": "metinler\/057_Hadid.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "metinler\/058_Mujodala.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 347
+        },
+        {
+          "ad": "metinler\/059_Hashr.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 341
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:34"
+        },
+        {
+          "ad": "videolar\/001_Fotiha.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 1053428
+        },
+        {
+          "ad": "videolar\/002_Baqara.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 213544902
+        },
+        {
+          "ad": "videolar\/003_Oli-Imron.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 127118408
+        },
+        {
+          "ad": "videolar\/004_Niso.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 133161909
+        },
+        {
+          "ad": "videolar\/005_Moida.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 99650723
+        },
+        {
+          "ad": "videolar\/006_An-om.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 109825733
+        },
+        {
+          "ad": "videolar\/007_A-rof.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 117295153
+        },
+        {
+          "ad": "videolar\/008_Anfol.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 45948207
+        },
+        {
+          "ad": "videolar\/009_Tavba.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 92855908
+        },
+        {
+          "ad": "videolar\/010_Yunus.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 62411297
+        },
+        {
+          "ad": "videolar\/011_Hud.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 67772296
+        },
+        {
+          "ad": "videolar\/012_Yusuf.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 60254054
+        },
+        {
+          "ad": "videolar\/013_Ra-d.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 31037979
+        },
+        {
+          "ad": "videolar\/014_Ibrohim.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 32562363
+        },
+        {
+          "ad": "videolar\/015_Hijr.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 22057215
+        },
+        {
+          "ad": "videolar\/016_Nahl.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 60436470
+        },
+        {
+          "ad": "videolar\/017_Isro.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 51681451
+        },
+        {
+          "ad": "videolar\/038_Sod.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 26463804
+        },
+        {
+          "ad": "videolar\/039_Zumar.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 46469627
+        },
+        {
+          "ad": "videolar\/040_Gofir.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 47088916
+        },
+        {
+          "ad": "videolar\/041_Fussilat.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 29661062
+        },
+        {
+          "ad": "videolar\/042_Shuro.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 29193950
+        },
+        {
+          "ad": "videolar\/043_Zuxruf.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 29153679
+        },
+        {
+          "ad": "videolar\/044_Duxon.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 12899357
+        },
+        {
+          "ad": "videolar\/045_Josiya.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 18076153
+        },
+        {
+          "ad": "videolar\/046_Ahqof.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 22888937
+        },
+        {
+          "ad": "videolar\/047_Muhammad.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 19719908
+        },
+        {
+          "ad": "videolar\/048_Fath.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 19567381
+        },
+        {
+          "ad": "videolar\/049_Hujurot.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 12738766
+        },
+        {
+          "ad": "videolar\/050_Qof.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 13578496
+        },
+        {
+          "ad": "videolar\/051_Zoriyot.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 11452787
+        },
+        {
+          "ad": "videolar\/052_Tur.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 10443970
+        },
+        {
+          "ad": "videolar\/053_Najm.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 11371781
+        },
+        {
+          "ad": "videolar\/054_Qamar.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 11583644
+        },
+        {
+          "ad": "videolar\/055_Rohman.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 14299779
+        },
+        {
+          "ad": "videolar\/056_Voqi-a.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 14305147
+        },
+        {
+          "ad": "videolar\/057_Hadid.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 21425430
+        },
+        {
+          "ad": "videolar\/058_Mujodala.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 16871744
+        },
+        {
+          "ad": "videolar\/059_Hashr.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 10:22",
+          "boyut": 17182273
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
