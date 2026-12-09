@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0028-ac",
+  "zaman": "2026-12-10 00:01:10",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "37 Ibrahim Al-Akhdar\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "37 Ibrahim Al-Akhdar\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "37 Ibrahim Al-Akhdar\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Ibrahim_Al_Akhdar_uz_2-qism_039-114.zip",
+      "hedef": "37 Ibrahim Al-Akhdar",
+      "dosya_sayisi": 228,
+      "durum": "tamam"
+    }
+  ]
+}
