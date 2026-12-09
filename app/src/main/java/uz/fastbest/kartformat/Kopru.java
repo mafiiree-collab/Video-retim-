@@ -765,6 +765,32 @@ final class Kopru {
                 r.put("hedef", rel(t)).put("boyut", g.body.length);
                 break;
             }
+            case "url_indir": {
+                String url = cmd.optString("url", "").trim();
+                if (!url.matches("https://github\\.com/[^/]+/[^/]+/releases/download/.+"))
+                    throw new IOException("Sadece GitHub sürüm (releases/download) adreslerinden indirilir");
+                String fn = java.net.URLDecoder.decode(url.substring(url.lastIndexOf('/') + 1), "UTF-8");
+                String hedef = cmd.optString("hedef", "");
+                File t = f(hedef);
+                if (hedef.isEmpty() || hedef.endsWith("/") || t.isDirectory()) t = new File(t, fn);
+                if (t.exists() && !cmd.optBoolean("uzerine_yaz", false)) throw new IOException("Zaten var: " + rel(t));
+                if (t.getParentFile() != null) t.getParentFile().mkdirs();
+                long need = cmd.optLong("boyut", -1);
+                if (need > 0 && root().getUsableSpace() < need + 500L * 1024 * 1024)
+                    throw new IOException("Yer yetmiyor: " + (need >> 20) + " MB gerekli, boş " + (root().getUsableSpace() >> 20) + " MB");
+                File part = new File(t.getParentFile(), "." + t.getName() + ".part");
+                download(url, part);
+                String want = cmd.optString("sha256", "").toLowerCase(Locale.US).replace("sha256:", "");
+                String got = sha256(part);
+                if (!want.isEmpty() && !want.equals(got)) {
+                    part.delete();
+                    throw new IOException("İndirilen dosya bozuk (SHA-256 tutmadı), silindi");
+                }
+                if (t.exists()) t.delete();
+                if (!part.renameTo(t)) throw new IOException("Dosya yerine konamadı");
+                r.put("hedef", rel(t)).put("boyut", t.length()).put("sha256", got).put("dogrulandi", !want.isEmpty());
+                break;
+            }
             case "zip_sil": {
                 File s = must(cmd.optString("yol"));
                 Set<String> ok = new HashSet<>(sp(c).getStringSet("acilan", new HashSet<String>()));
@@ -807,6 +833,65 @@ final class Kopru {
             default:
                 throw new IOException("Bilinmeyen işlem: '" + o + "'");
         }
+    }
+
+    /** Kesilirse kaldığı yerden devam eder (3 deneme). */
+    private static void download(String url, File part) throws IOException {
+        IOException last = null;
+        for (int attempt = 0; attempt < 4; attempt++) {
+            long have = part.exists() ? part.length() : 0;
+            HttpURLConnection h = (HttpURLConnection) new URL(url).openConnection();
+            try {
+                h.setConnectTimeout(30000);
+                h.setReadTimeout(120000);
+                h.setInstanceFollowRedirects(true);
+                h.setRequestProperty("User-Agent", "GravityManager-Kopru");
+                if (have > 0) h.setRequestProperty("Range", "bytes=" + have + "-");
+                int code = h.getResponseCode();
+                if (code == 416) return;   // zaten tamam
+                if (code != 200 && code != 206) throw new IOException("İndirme hatası " + code);
+                boolean append = code == 206 && have > 0;
+                InputStream in = new BufferedInputStream(h.getInputStream(), 1 << 16);
+                OutputStream os = new FileOutputStream(part, append);
+                try {
+                    pipe(in, os);
+                } finally {
+                    os.close();
+                    in.close();
+                }
+                long cl = -1;
+                try {
+                    cl = Long.parseLong(h.getHeaderField("Content-Length"));
+                } catch (RuntimeException ignored) {
+                }
+                if (cl > 0 && part.length() < cl + (append ? have : 0)) throw new IOException("İndirme yarım kaldı");
+                return;
+            } catch (IOException e) {
+                last = e;
+                try {
+                    Thread.sleep(3000);
+                } catch (InterruptedException ignored) {
+                }
+            } finally {
+                h.disconnect();
+            }
+        }
+        throw last;
+    }
+
+    private static String sha256(File f) throws Exception {
+        java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+        InputStream in = new FileInputStream(f);
+        try {
+            byte[] b = new byte[1 << 20];
+            int k;
+            while ((k = in.read(b)) > 0) md.update(b, 0, k);
+        } finally {
+            in.close();
+        }
+        StringBuilder h = new StringBuilder();
+        for (byte v : md.digest()) h.append(String.format(Locale.US, "%02x", v));
+        return h.toString();
     }
 
     private static String zipKey(File f) throws IOException {

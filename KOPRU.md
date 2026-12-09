@@ -28,6 +28,7 @@ Bir dosyada tek komut (nesne) ya da komut listesi (dizi) olabilir.
 | `zip_ac` | `yol`, `hedef`?, `sifre`?, `bozuk_atla`?, `sadece`? (zip içi ad listesi) | zip / 7z / tar / tar.gz açar; `bozuk_atla` ile CRC hatalı dosyaları atlayıp `atlanan` listesine yazar |
 | `zipla` | `yol` ya da `yollar`, `hedef`?, `uzerine_yaz`? | zip yapar |
 | `gonder` | `yol`, `ad`? | telefondaki dosyayı depoda `dosyalar/` içine yükler (en çok 25 MB) |
+| `url_indir` | `url` (sadece github.com/…/releases/download/…), `hedef`?, `sha256`?, `boyut`? | GitHub sürümünden telefona indirir; kesilirse devam eder; SHA-256 tutmazsa siler |
 | `indir` | `kaynak` (depo yolu), `hedef` (vars. kök) | depodaki dosyayı telefona yazar |
 
 Örnek:
