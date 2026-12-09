@@ -1,0 +1,19 @@
+{
+  "id": "20261210-0106-indir",
+  "zaman": "2026-12-10 01:13:38",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "indir",
+      "hedef": "40 Mahmoud Ali Al-Banna\/videolar\/024_Nur.mp4",
+      "boyut": 42119729,
+      "durum": "tamam"
+    },
+    {
+      "islem": "indir",
+      "hedef": "40 Mahmoud Ali Al-Banna\/videolar\/077_Mursalot.mp4",
+      "boyut": 6498075,
+      "durum": "tamam"
+    }
+  ]
+}
