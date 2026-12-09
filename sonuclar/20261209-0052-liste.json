@@ -1,0 +1,49 @@
+{
+  "id": "20261209-0052-liste",
+  "zaman": "2026-12-10 00:11:55",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "40 Mahmoud Ali Al-Banna",
+      "adet": 6,
+      "toplam_boyut": 53932864,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:11"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:11"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:11"
+        },
+        {
+          "ad": "010_Yunus_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:04",
+          "boyut": 53877324
+        },
+        {
+          "ad": "010_Yunus_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:04",
+          "boyut": 389
+        },
+        {
+          "ad": "010_Yunus_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:04",
+          "boyut": 55151
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
