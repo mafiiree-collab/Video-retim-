@@ -24,6 +24,7 @@ Bir dosyada tek komut (nesne) ya da komut listesi (dizi) olabilir.
 | `kopyala` | `yol`, `hedef` | kopyalar |
 | `klasor` | `yol` | klasör açar |
 | `sil` | `yol` | **onaydan sonra** siler |
+| `zip_sil` | `yol` | arşivi onaysız siler; **sadece** bu telefonda hatasız açılmış (`hatasiz: true`) ve sonra değişmemiş arşiv için |
 | `zip_ac` | `yol`, `hedef`?, `sifre`?, `bozuk_atla`?, `sadece`? (zip içi ad listesi) | zip / 7z / tar / tar.gz açar; `bozuk_atla` ile CRC hatalı dosyaları atlayıp `atlanan` listesine yazar |
 | `zipla` | `yol` ya da `yollar`, `hedef`?, `uzerine_yaz`? | zip yapar |
 | `gonder` | `yol`, `ad`? | telefondaki dosyayı depoda `dosyalar/` içine yükler (en çok 25 MB) |
