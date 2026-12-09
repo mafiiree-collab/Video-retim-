@@ -1,0 +1,409 @@
+{
+  "id": "20261209-0056-liste",
+  "zaman": "2026-12-10 00:21:53",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "40 Mahmoud Ali Al-Banna",
+      "adet": 66,
+      "toplam_boyut": 1311581085,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:12"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:12"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:12"
+        },
+        {
+          "ad": "001_Fotiha_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 950370
+        },
+        {
+          "ad": "001_Fotiha_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 388
+        },
+        {
+          "ad": "001_Fotiha_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 57432
+        },
+        {
+          "ad": "002_Baqara_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 198746649
+        },
+        {
+          "ad": "002_Baqara_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 390
+        },
+        {
+          "ad": "002_Baqara_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 57239
+        },
+        {
+          "ad": "003_Oli-Imron_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 111304634
+        },
+        {
+          "ad": "003_Oli-Imron_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 396
+        },
+        {
+          "ad": "003_Oli-Imron_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 60752
+        },
+        {
+          "ad": "004_Niso_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 119060023
+        },
+        {
+          "ad": "004_Niso_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 386
+        },
+        {
+          "ad": "004_Niso_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 53968
+        },
+        {
+          "ad": "005_Moida_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 87971444
+        },
+        {
+          "ad": "005_Moida_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 388
+        },
+        {
+          "ad": "005_Moida_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 57772
+        },
+        {
+          "ad": "006_An-om_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 94669919
+        },
+        {
+          "ad": "006_An-om_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 390
+        },
+        {
+          "ad": "006_An-om_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 58225
+        },
+        {
+          "ad": "007_A-rof_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 104241683
+        },
+        {
+          "ad": "007_A-rof_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 390
+        },
+        {
+          "ad": "007_A-rof_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 59080
+        },
+        {
+          "ad": "008_Anfol_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 37679379
+        },
+        {
+          "ad": "008_Anfol_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 387
+        },
+        {
+          "ad": "008_Anfol_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 58757
+        },
+        {
+          "ad": "009_Tavba_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 79323425
+        },
+        {
+          "ad": "009_Tavba_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 388
+        },
+        {
+          "ad": "009_Tavba_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 55936
+        },
+        {
+          "ad": "011_Hud_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 55493727
+        },
+        {
+          "ad": "011_Hud_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 385
+        },
+        {
+          "ad": "011_Hud_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 50781
+        },
+        {
+          "ad": "012_Yusuf_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 52644729
+        },
+        {
+          "ad": "012_Yusuf_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 389
+        },
+        {
+          "ad": "012_Yusuf_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 55592
+        },
+        {
+          "ad": "013_Ra-d_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 26832980
+        },
+        {
+          "ad": "013_Ra-d_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 388
+        },
+        {
+          "ad": "013_Ra-d_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 53626
+        },
+        {
+          "ad": "014_Ibrohim_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 26556631
+        },
+        {
+          "ad": "014_Ibrohim_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 392
+        },
+        {
+          "ad": "014_Ibrohim_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 58224
+        },
+        {
+          "ad": "015_Hijr_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 18304103
+        },
+        {
+          "ad": "015_Hijr_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 386
+        },
+        {
+          "ad": "015_Hijr_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 51757
+        },
+        {
+          "ad": "016_Nahl_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 54166473
+        },
+        {
+          "ad": "016_Nahl_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 387
+        },
+        {
+          "ad": "016_Nahl_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 54820
+        },
+        {
+          "ad": "017_Isro_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 48696091
+        },
+        {
+          "ad": "017_Isro_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 387
+        },
+        {
+          "ad": "017_Isro_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 55825
+        },
+        {
+          "ad": "018_Kahf_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 50819761
+        },
+        {
+          "ad": "018_Kahf_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 387
+        },
+        {
+          "ad": "018_Kahf_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 58292
+        },
+        {
+          "ad": "019_Maryam_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 28835701
+        },
+        {
+          "ad": "019_Maryam_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 390
+        },
+        {
+          "ad": "019_Maryam_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 55218
+        },
+        {
+          "ad": "020_Toha_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 40166169
+        },
+        {
+          "ad": "020_Toha_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 387
+        },
+        {
+          "ad": "020_Toha_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 51697
+        },
+        {
+          "ad": "021_Anbiyo_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 34898043
+        },
+        {
+          "ad": "021_Anbiyo_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 391
+        },
+        {
+          "ad": "021_Anbiyo_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 59486
+        },
+        {
+          "ad": "022_Haj_Mahmoud_Ali_Al_Banna_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 39033530
+        },
+        {
+          "ad": "022_Haj_Mahmoud_Ali_Al_Banna_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 384
+        },
+        {
+          "ad": "022_Haj_Mahmoud_Ali_Al_Banna_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:55",
+          "boyut": 52986
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
