@@ -1,0 +1,31 @@
+{
+  "id": "20261210-0108-banna-temizlik",
+  "zaman": "2026-12-10 01:14:48",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "sil",
+      "yol": "40 Mahmoud Ali Al-Banna\/_gecici",
+      "silinen_dosya": 123,
+      "durum": "tamam"
+    },
+    {
+      "islem": "sil",
+      "yol": "Mahmoud_Ali_Al_Banna_uz_010.zip",
+      "silinen_dosya": 1,
+      "durum": "tamam"
+    },
+    {
+      "islem": "sil",
+      "yol": "Mahmoud_Ali_Al_Banna_uz_1-qism_001-056.zip",
+      "silinen_dosya": 1,
+      "durum": "tamam"
+    },
+    {
+      "islem": "sil",
+      "yol": "Mahmoud_Ali_Al_Banna_uz_2-qism_057-114.zip",
+      "silinen_dosya": 1,
+      "durum": "tamam"
+    }
+  ]
+}
