@@ -1,0 +1,49 @@
+{
+  "id": "20261209-0062-liste",
+  "zaman": "2026-12-10 00:24:22",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "41 Muhammad AbdulKareem",
+      "adet": 6,
+      "toplam_boyut": 128059095,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:23"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:23"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:23"
+        },
+        {
+          "ad": "004_Niso_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:29",
+          "boyut": 128003822
+        },
+        {
+          "ad": "004_Niso_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:29",
+          "boyut": 386
+        },
+        {
+          "ad": "004_Niso_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 09:29",
+          "boyut": 54887
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
