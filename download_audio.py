@@ -16,6 +16,10 @@ def get(url, path):
     if os.path.exists(path) and os.path.getsize(path) > 0:
         return True
     r = subprocess.run(["curl", "-sfL", "--retry", "6", "--retry-delay", "4", "-o", path, url])
+    if r.returncode == 0 and os.path.exists(path) and subprocess.run(
+            ["ffprobe", "-v", "error", "-show_entries", "format=duration", path],
+            capture_output=True).returncode != 0:
+        r = subprocess.CompletedProcess(r.args, 1)  # bozuk dosya
     if r.returncode or not os.path.exists(path) or os.path.getsize(path) == 0:
         if os.path.exists(path): os.remove(path)
         return False
