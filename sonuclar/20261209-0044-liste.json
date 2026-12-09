@@ -1,0 +1,571 @@
+{
+  "id": "20261209-0044-liste",
+  "zaman": "2026-12-10 00:08:30",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "39 Khalifa Al-Tunaiji",
+      "adet": 93,
+      "toplam_boyut": 2033463480,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:07"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:07"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:07"
+        },
+        {
+          "ad": "001_Fotiha_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 1216591
+        },
+        {
+          "ad": "001_Fotiha_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 377
+        },
+        {
+          "ad": "001_Fotiha_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 56201
+        },
+        {
+          "ad": "002_Baqara_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 230668053
+        },
+        {
+          "ad": "002_Baqara_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 379
+        },
+        {
+          "ad": "002_Baqara_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 56031
+        },
+        {
+          "ad": "003_Oli-Imron_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 136980057
+        },
+        {
+          "ad": "003_Oli-Imron_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 385
+        },
+        {
+          "ad": "003_Oli-Imron_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 59529
+        },
+        {
+          "ad": "004_Niso_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 143409228
+        },
+        {
+          "ad": "004_Niso_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 375
+        },
+        {
+          "ad": "004_Niso_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 52745
+        },
+        {
+          "ad": "005_Moida_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 108805576
+        },
+        {
+          "ad": "005_Moida_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 377
+        },
+        {
+          "ad": "005_Moida_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 56549
+        },
+        {
+          "ad": "006_An-om_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 117657615
+        },
+        {
+          "ad": "006_An-om_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 379
+        },
+        {
+          "ad": "006_An-om_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 56994
+        },
+        {
+          "ad": "007_A-rof_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 129868739
+        },
+        {
+          "ad": "007_A-rof_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 379
+        },
+        {
+          "ad": "007_A-rof_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 57849
+        },
+        {
+          "ad": "008_Anfol_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 50090845
+        },
+        {
+          "ad": "008_Anfol_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 376
+        },
+        {
+          "ad": "008_Anfol_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 57563
+        },
+        {
+          "ad": "009_Tavba_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 101760960
+        },
+        {
+          "ad": "009_Tavba_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 377
+        },
+        {
+          "ad": "009_Tavba_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 54742
+        },
+        {
+          "ad": "010_Yunus_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 72112646
+        },
+        {
+          "ad": "010_Yunus_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 378
+        },
+        {
+          "ad": "010_Yunus_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 53920
+        },
+        {
+          "ad": "011_Hud_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 73363197
+        },
+        {
+          "ad": "011_Hud_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 374
+        },
+        {
+          "ad": "011_Hud_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 49572
+        },
+        {
+          "ad": "012_Yusuf_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 73695194
+        },
+        {
+          "ad": "012_Yusuf_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 378
+        },
+        {
+          "ad": "012_Yusuf_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 54398
+        },
+        {
+          "ad": "013_Ra-d_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 32870128
+        },
+        {
+          "ad": "013_Ra-d_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 377
+        },
+        {
+          "ad": "013_Ra-d_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 52408
+        },
+        {
+          "ad": "014_Ibrohim_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 29056131
+        },
+        {
+          "ad": "014_Ibrohim_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 381
+        },
+        {
+          "ad": "014_Ibrohim_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 57001
+        },
+        {
+          "ad": "015_Hijr_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 26795036
+        },
+        {
+          "ad": "015_Hijr_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 375
+        },
+        {
+          "ad": "015_Hijr_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 50549
+        },
+        {
+          "ad": "016_Nahl_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 70188566
+        },
+        {
+          "ad": "016_Nahl_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 376
+        },
+        {
+          "ad": "016_Nahl_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 53611
+        },
+        {
+          "ad": "017_Isro_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 56284808
+        },
+        {
+          "ad": "017_Isro_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 376
+        },
+        {
+          "ad": "017_Isro_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 54607
+        },
+        {
+          "ad": "018_Kahf_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 55061324
+        },
+        {
+          "ad": "018_Kahf_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 376
+        },
+        {
+          "ad": "018_Kahf_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 57074
+        },
+        {
+          "ad": "019_Maryam_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 33061857
+        },
+        {
+          "ad": "019_Maryam_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 379
+        },
+        {
+          "ad": "019_Maryam_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 54000
+        },
+        {
+          "ad": "020_Toha_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 45229272
+        },
+        {
+          "ad": "020_Toha_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 376
+        },
+        {
+          "ad": "020_Toha_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 50489
+        },
+        {
+          "ad": "021_Anbiyo_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 50008963
+        },
+        {
+          "ad": "021_Anbiyo_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 380
+        },
+        {
+          "ad": "021_Anbiyo_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 58263
+        },
+        {
+          "ad": "022_Haj_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 48694191
+        },
+        {
+          "ad": "022_Haj_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 373
+        },
+        {
+          "ad": "022_Haj_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 51763
+        },
+        {
+          "ad": "023_Mominun_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 41574131
+        },
+        {
+          "ad": "023_Mominun_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 386
+        },
+        {
+          "ad": "023_Mominun_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 62472
+        },
+        {
+          "ad": "024_Nur_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 54094546
+        },
+        {
+          "ad": "024_Nur_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 373
+        },
+        {
+          "ad": "024_Nur_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 51706
+        },
+        {
+          "ad": "025_Furqon_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 32301157
+        },
+        {
+          "ad": "025_Furqon_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 379
+        },
+        {
+          "ad": "025_Furqon_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 58736
+        },
+        {
+          "ad": "026_Shuaro_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 50010838
+        },
+        {
+          "ad": "026_Shuaro_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 380
+        },
+        {
+          "ad": "026_Shuaro_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 58054
+        },
+        {
+          "ad": "027_Naml_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 42202345
+        },
+        {
+          "ad": "027_Naml_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 375
+        },
+        {
+          "ad": "027_Naml_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 53481
+        },
+        {
+          "ad": "028_Qasas_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 55689515
+        },
+        {
+          "ad": "028_Qasas_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 377
+        },
+        {
+          "ad": "028_Qasas_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 59267
+        },
+        {
+          "ad": "029_Ankabut_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 37782494
+        },
+        {
+          "ad": "029_Ankabut_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 381
+        },
+        {
+          "ad": "029_Ankabut_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 62841
+        },
+        {
+          "ad": "030_Rum_Khalifa_Al_Tunaiji_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 31252498
+        },
+        {
+          "ad": "030_Rum_Khalifa_Al_Tunaiji_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 373
+        },
+        {
+          "ad": "030_Rum_Khalifa_Al_Tunaiji_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 08:34",
+          "boyut": 53237
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
