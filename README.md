@@ -15,7 +15,8 @@ Bir dosyada tek komut (nesne) ya da komut listesi (dizi) olabilir.
 |---|---|---|
 | `listele` | `yol` (vars. Claude klasörünün kökü), `derin`, `gizli` | dosya listesi: ad, tür, boyut, tarih |
 | `ara` | `yol`, `desen` (`*.pdf` ya da parça) | ada göre arama |
-| `bilgi` | `yol` | boyut, tarih, dosya sayısı |
+| `bilgi` | `yol` | boyut, tarih, dosya sayısı, `bos_alan` |
+| `ozet` | `yol`, `baslangic`?, `uzunluk`? | SHA-256 ve CRC32 (dosya ya da bayt aralığı) |
 | `oku` | `yol` | metin dosyasının içeriğini döndürür (en çok 1 MB) |
 | `yaz` | `yol`, `icerik`, `yedekle` (vars. true) | metin dosyası yazar/düzenler; eskisini `ad.yedek` olarak saklar |
 | `adlandir` | `yol`, `yeni_ad` | ad değiştirir |
@@ -23,7 +24,7 @@ Bir dosyada tek komut (nesne) ya da komut listesi (dizi) olabilir.
 | `kopyala` | `yol`, `hedef` | kopyalar |
 | `klasor` | `yol` | klasör açar |
 | `sil` | `yol` | **onaydan sonra** siler |
-| `zip_ac` | `yol`, `hedef`?, `sifre`? | zip / 7z / tar / tar.gz açar |
+| `zip_ac` | `yol`, `hedef`?, `sifre`?, `bozuk_atla`?, `sadece`? (zip içi ad listesi) | zip / 7z / tar / tar.gz açar; `bozuk_atla` ile CRC hatalı dosyaları atlayıp `atlanan` listesine yazar |
 | `zipla` | `yol` ya da `yollar`, `hedef`?, `uzerine_yaz`? | zip yapar |
 | `gonder` | `yol`, `ad`? | telefondaki dosyayı depoda `dosyalar/` içine yükler (en çok 25 MB) |
 | `indir` | `kaynak` (depo yolu), `hedef` (vars. kök) | depodaki dosyayı telefona yazar |
