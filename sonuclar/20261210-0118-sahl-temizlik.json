@@ -1,0 +1,25 @@
+{
+  "id": "20261210-0118-sahl-temizlik",
+  "zaman": "2026-12-10 01:18:15",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "sil",
+      "yol": "44 Sahl Yassin\/_gecici",
+      "silinen_dosya": 117,
+      "durum": "tamam"
+    },
+    {
+      "islem": "sil",
+      "yol": "Sahl_Yassin_uz_1-qism_001-037.zip",
+      "silinen_dosya": 1,
+      "durum": "tamam"
+    },
+    {
+      "islem": "sil",
+      "yol": "Sahl_Yassin_uz_2-qism_038-114.zip",
+      "silinen_dosya": 1,
+      "durum": "tamam"
+    }
+  ]
+}
