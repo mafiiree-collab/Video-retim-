@@ -1,0 +1,1399 @@
+{
+  "id": "20261209-0029-liste",
+  "zaman": "2026-12-10 00:01:41",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "37 Ibrahim Al-Akhdar",
+      "adet": 231,
+      "toplam_boyut": 669930070,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:00"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:00"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:00"
+        },
+        {
+          "ad": "039_Zumar_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 42794909
+        },
+        {
+          "ad": "039_Zumar_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 375
+        },
+        {
+          "ad": "039_Zumar_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 54269
+        },
+        {
+          "ad": "040_Gofir_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 45440744
+        },
+        {
+          "ad": "040_Gofir_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 379
+        },
+        {
+          "ad": "040_Gofir_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 53160
+        },
+        {
+          "ad": "041_Fussilat_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 30283595
+        },
+        {
+          "ad": "041_Fussilat_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 381
+        },
+        {
+          "ad": "041_Fussilat_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 56479
+        },
+        {
+          "ad": "042_Shuro_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 31166475
+        },
+        {
+          "ad": "042_Shuro_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 375
+        },
+        {
+          "ad": "042_Shuro_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:25",
+          "boyut": 58271
+        },
+        {
+          "ad": "043_Zuxruf_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 30803636
+        },
+        {
+          "ad": "043_Zuxruf_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "043_Zuxruf_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57933
+        },
+        {
+          "ad": "044_Duxon_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 12863642
+        },
+        {
+          "ad": "044_Duxon_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "044_Duxon_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 56750
+        },
+        {
+          "ad": "045_Josiya_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 16779634
+        },
+        {
+          "ad": "045_Josiya_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "045_Josiya_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57173
+        },
+        {
+          "ad": "046_Ahqof_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 22838556
+        },
+        {
+          "ad": "046_Ahqof_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "046_Ahqof_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 61057
+        },
+        {
+          "ad": "047_Muhammad_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 19721322
+        },
+        {
+          "ad": "047_Muhammad_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 381
+        },
+        {
+          "ad": "047_Muhammad_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 55692
+        },
+        {
+          "ad": "048_Fath_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 19602502
+        },
+        {
+          "ad": "048_Fath_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "048_Fath_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54399
+        },
+        {
+          "ad": "049_Hujurot_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 13493873
+        },
+        {
+          "ad": "049_Hujurot_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "049_Hujurot_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57857
+        },
+        {
+          "ad": "050_Qof_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 12208200
+        },
+        {
+          "ad": "050_Qof_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 371
+        },
+        {
+          "ad": "050_Qof_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 49543
+        },
+        {
+          "ad": "051_Zoriyot_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 12300784
+        },
+        {
+          "ad": "051_Zoriyot_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "051_Zoriyot_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 59897
+        },
+        {
+          "ad": "052_Tur_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 10804230
+        },
+        {
+          "ad": "052_Tur_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 371
+        },
+        {
+          "ad": "052_Tur_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 52904
+        },
+        {
+          "ad": "053_Najm_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 11436742
+        },
+        {
+          "ad": "053_Najm_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "053_Najm_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54395
+        },
+        {
+          "ad": "054_Qamar_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 11350623
+        },
+        {
+          "ad": "054_Qamar_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "054_Qamar_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54924
+        },
+        {
+          "ad": "055_Rohman_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 15363419
+        },
+        {
+          "ad": "055_Rohman_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "055_Rohman_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57255
+        },
+        {
+          "ad": "056_Voqi-a_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 15212647
+        },
+        {
+          "ad": "056_Voqi-a_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "056_Voqi-a_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58225
+        },
+        {
+          "ad": "057_Hadid_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 21486078
+        },
+        {
+          "ad": "057_Hadid_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "057_Hadid_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54771
+        },
+        {
+          "ad": "058_Mujodala_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 18197743
+        },
+        {
+          "ad": "058_Mujodala_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 381
+        },
+        {
+          "ad": "058_Mujodala_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 60630
+        },
+        {
+          "ad": "059_Hashr_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 16533127
+        },
+        {
+          "ad": "059_Hashr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "059_Hashr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54392
+        },
+        {
+          "ad": "060_Mumtahana_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 13343868
+        },
+        {
+          "ad": "060_Mumtahana_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 383
+        },
+        {
+          "ad": "060_Mumtahana_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 62916
+        },
+        {
+          "ad": "061_Soff_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 8103105
+        },
+        {
+          "ad": "061_Soff_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "061_Soff_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54153
+        },
+        {
+          "ad": "062_Jum-a_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 5910341
+        },
+        {
+          "ad": "062_Jum-a_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "062_Jum-a_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 55586
+        },
+        {
+          "ad": "063_Munofiqun_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 6890174
+        },
+        {
+          "ad": "063_Munofiqun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 383
+        },
+        {
+          "ad": "063_Munofiqun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 64326
+        },
+        {
+          "ad": "064_Tagobun_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 8686549
+        },
+        {
+          "ad": "064_Tagobun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 383
+        },
+        {
+          "ad": "064_Tagobun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58914
+        },
+        {
+          "ad": "065_Taloq_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 10596160
+        },
+        {
+          "ad": "065_Taloq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "065_Taloq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58764
+        },
+        {
+          "ad": "066_Tahrim_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 9594520
+        },
+        {
+          "ad": "066_Tahrim_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "066_Tahrim_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57375
+        },
+        {
+          "ad": "067_Mulk_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 11245761
+        },
+        {
+          "ad": "067_Mulk_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "067_Mulk_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 55084
+        },
+        {
+          "ad": "068_Qalam_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 10789937
+        },
+        {
+          "ad": "068_Qalam_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "068_Qalam_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 55155
+        },
+        {
+          "ad": "069_Hoqqa_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 9238556
+        },
+        {
+          "ad": "069_Hoqqa_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "069_Hoqqa_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 56663
+        },
+        {
+          "ad": "070_Ma-orij_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 7613816
+        },
+        {
+          "ad": "070_Ma-orij_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 381
+        },
+        {
+          "ad": "070_Ma-orij_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58184
+        },
+        {
+          "ad": "071_Nuh_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 7601658
+        },
+        {
+          "ad": "071_Nuh_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 371
+        },
+        {
+          "ad": "071_Nuh_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 50412
+        },
+        {
+          "ad": "072_Jin_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 8901575
+        },
+        {
+          "ad": "072_Jin_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 371
+        },
+        {
+          "ad": "072_Jin_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 50815
+        },
+        {
+          "ad": "073_Muzzammil_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 6668743
+        },
+        {
+          "ad": "073_Muzzammil_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 383
+        },
+        {
+          "ad": "073_Muzzammil_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 60012
+        },
+        {
+          "ad": "074_Muddassir_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 8614334
+        },
+        {
+          "ad": "074_Muddassir_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 383
+        },
+        {
+          "ad": "074_Muddassir_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58060
+        },
+        {
+          "ad": "075_Qiyomat_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 5244337
+        },
+        {
+          "ad": "075_Qiyomat_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "075_Qiyomat_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 59249
+        },
+        {
+          "ad": "076_Inson_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 8196279
+        },
+        {
+          "ad": "076_Inson_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "076_Inson_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58416
+        },
+        {
+          "ad": "077_Mursalot_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 7119631
+        },
+        {
+          "ad": "077_Mursalot_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 381
+        },
+        {
+          "ad": "077_Mursalot_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 61805
+        },
+        {
+          "ad": "078_Naba_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 5928813
+        },
+        {
+          "ad": "078_Naba_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "078_Naba_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53375
+        },
+        {
+          "ad": "079_Nozi-ot_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 5761033
+        },
+        {
+          "ad": "079_Nozi-ot_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 381
+        },
+        {
+          "ad": "079_Nozi-ot_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 60093
+        },
+        {
+          "ad": "080_Abasa_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 4801333
+        },
+        {
+          "ad": "080_Abasa_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "080_Abasa_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54690
+        },
+        {
+          "ad": "081_Takvir_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 3422198
+        },
+        {
+          "ad": "081_Takvir_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "081_Takvir_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57768
+        },
+        {
+          "ad": "082_Infitor_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 2857935
+        },
+        {
+          "ad": "082_Infitor_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "082_Infitor_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 59704
+        },
+        {
+          "ad": "083_Mutaffifun_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 6664838
+        },
+        {
+          "ad": "083_Mutaffifun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 385
+        },
+        {
+          "ad": "083_Mutaffifun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 64726
+        },
+        {
+          "ad": "084_Inshiqoq_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 3518169
+        },
+        {
+          "ad": "084_Inshiqoq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 381
+        },
+        {
+          "ad": "084_Inshiqoq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 64069
+        },
+        {
+          "ad": "085_Buruj_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 3776312
+        },
+        {
+          "ad": "085_Buruj_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "085_Buruj_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 56403
+        },
+        {
+          "ad": "086_Toriq_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 2086682
+        },
+        {
+          "ad": "086_Toriq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "086_Toriq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58078
+        },
+        {
+          "ad": "087_A-lo_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 2273168
+        },
+        {
+          "ad": "087_A-lo_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "087_A-lo_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 55931
+        },
+        {
+          "ad": "088_Goshiya_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 3075121
+        },
+        {
+          "ad": "088_Goshiya_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 383
+        },
+        {
+          "ad": "088_Goshiya_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 60852
+        },
+        {
+          "ad": "089_Fajr_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 4742833
+        },
+        {
+          "ad": "089_Fajr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "089_Fajr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54100
+        },
+        {
+          "ad": "090_Balad_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 2581142
+        },
+        {
+          "ad": "090_Balad_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "090_Balad_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53650
+        },
+        {
+          "ad": "091_Shams_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1853422
+        },
+        {
+          "ad": "091_Shams_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "091_Shams_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57480
+        },
+        {
+          "ad": "092_Layl_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 2472238
+        },
+        {
+          "ad": "092_Layl_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "092_Layl_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53357
+        },
+        {
+          "ad": "093_Zuho_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1430008
+        },
+        {
+          "ad": "093_Zuho_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "093_Zuho_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 56147
+        },
+        {
+          "ad": "094_Sharh_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 899501
+        },
+        {
+          "ad": "094_Sharh_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 374
+        },
+        {
+          "ad": "094_Sharh_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 55964
+        },
+        {
+          "ad": "095_Tiyn_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1332391
+        },
+        {
+          "ad": "095_Tiyn_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 372
+        },
+        {
+          "ad": "095_Tiyn_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53025
+        },
+        {
+          "ad": "096_Alaq_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 2134966
+        },
+        {
+          "ad": "096_Alaq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "096_Alaq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54869
+        },
+        {
+          "ad": "097_Qadr_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 973932
+        },
+        {
+          "ad": "097_Qadr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 372
+        },
+        {
+          "ad": "097_Qadr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54333
+        },
+        {
+          "ad": "098_Bayyina_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 3070661
+        },
+        {
+          "ad": "098_Bayyina_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 378
+        },
+        {
+          "ad": "098_Bayyina_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57589
+        },
+        {
+          "ad": "099_Zalzala_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1212957
+        },
+        {
+          "ad": "099_Zalzala_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 378
+        },
+        {
+          "ad": "099_Zalzala_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58831
+        },
+        {
+          "ad": "100_Odiyot_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1421520
+        },
+        {
+          "ad": "100_Odiyot_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 378
+        },
+        {
+          "ad": "100_Odiyot_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 59912
+        },
+        {
+          "ad": "101_Qori-a_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1359193
+        },
+        {
+          "ad": "101_Qori-a_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 380
+        },
+        {
+          "ad": "101_Qori-a_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58140
+        },
+        {
+          "ad": "102_Takosur_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1147088
+        },
+        {
+          "ad": "102_Takosur_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "102_Takosur_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 59810
+        },
+        {
+          "ad": "103_Asr_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 544382
+        },
+        {
+          "ad": "103_Asr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 371
+        },
+        {
+          "ad": "103_Asr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53335
+        },
+        {
+          "ad": "104_Humaza_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1170127
+        },
+        {
+          "ad": "104_Humaza_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "104_Humaza_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 57629
+        },
+        {
+          "ad": "105_Fil_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 915876
+        },
+        {
+          "ad": "105_Fil_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 371
+        },
+        {
+          "ad": "105_Fil_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53030
+        },
+        {
+          "ad": "106_Quraysh_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 859370
+        },
+        {
+          "ad": "106_Quraysh_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "106_Quraysh_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58971
+        },
+        {
+          "ad": "107_Moun_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1073712
+        },
+        {
+          "ad": "107_Moun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "107_Moun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 58232
+        },
+        {
+          "ad": "108_Kavsar_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 496248
+        },
+        {
+          "ad": "108_Kavsar_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 377
+        },
+        {
+          "ad": "108_Kavsar_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 59146
+        },
+        {
+          "ad": "109_Kofirun_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 1079751
+        },
+        {
+          "ad": "109_Kofirun_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 379
+        },
+        {
+          "ad": "109_Kofirun_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 62719
+        },
+        {
+          "ad": "110_Nasr_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 694220
+        },
+        {
+          "ad": "110_Nasr_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 373
+        },
+        {
+          "ad": "110_Nasr_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53515
+        },
+        {
+          "ad": "111_Masad_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 811557
+        },
+        {
+          "ad": "111_Masad_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "111_Masad_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 54584
+        },
+        {
+          "ad": "112_Ixlos_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 462486
+        },
+        {
+          "ad": "112_Ixlos_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "112_Ixlos_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 60992
+        },
+        {
+          "ad": "113_Falaq_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 730696
+        },
+        {
+          "ad": "113_Falaq_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 375
+        },
+        {
+          "ad": "113_Falaq_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 55736
+        },
+        {
+          "ad": "114_Nos_Ibrahim_Al_Akhdar_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 894019
+        },
+        {
+          "ad": "114_Nos_Ibrahim_Al_Akhdar_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 371
+        },
+        {
+          "ad": "114_Nos_Ibrahim_Al_Akhdar_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 07:26",
+          "boyut": 53080
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
