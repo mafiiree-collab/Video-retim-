@@ -1,0 +1,12 @@
+{
+  "id": "20261210-0096-ac",
+  "zaman": "2026-12-10 00:47:50",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "zip_ac",
+      "durum": "hata",
+      "mesaj": "Reached end of entry, but crc verification failed for 024_Nur_Mahmoud_Ali_Al_Banna_uz.mp4"
+    }
+  ]
+}
