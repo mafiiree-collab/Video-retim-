@@ -1,0 +1,79 @@
+{
+  "id": "20261210-0094-bak",
+  "zaman": "2026-12-10 00:46:41",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "",
+      "adet": 12,
+      "toplam_boyut": 2351634589,
+      "dosyalar": [
+        {
+          "ad": "36 Ali Hajjaj Al-Suesy",
+          "tur": "klasor",
+          "tarih": "2026-12-09 23:58"
+        },
+        {
+          "ad": "37 Ibrahim Al-Akhdar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:02"
+        },
+        {
+          "ad": "38 Karim Mansoori",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:07"
+        },
+        {
+          "ad": "39 Khalifa Al-Tunaiji",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:11"
+        },
+        {
+          "ad": "40 Mahmoud Ali Al-Banna",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:23"
+        },
+        {
+          "ad": "41 Muhammad AbdulKareem",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:28"
+        },
+        {
+          "ad": "42 Nabil Ar-Rifai",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:31"
+        },
+        {
+          "ad": "43 Shahriar Parhizgar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:37"
+        },
+        {
+          "ad": "44 Sahl Yassin",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:34"
+        },
+        {
+          "ad": "Mahmoud_Ali_Al_Banna_uz_010.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-10 00:45",
+          "boyut": 53933362
+        },
+        {
+          "ad": "Mahmoud_Ali_Al_Banna_uz_1-qism_001-056.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-10 00:45",
+          "boyut": 2023900633
+        },
+        {
+          "ad": "Mahmoud_Ali_Al_Banna_uz_2-qism_057-114.zip",
+          "tur": "dosya",
+          "tarih": "2026-12-10 00:45",
+          "boyut": 273800594
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
