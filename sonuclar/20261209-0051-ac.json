@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0051-ac",
+  "zaman": "2026-12-10 00:11:31",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "40 Mahmoud Ali Al-Banna\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "40 Mahmoud Ali Al-Banna\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "40 Mahmoud Ali Al-Banna\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Mahmoud_Ali_Al_Banna_uz_010.zip",
+      "hedef": "40 Mahmoud Ali Al-Banna",
+      "dosya_sayisi": 3,
+      "durum": "tamam"
+    }
+  ]
+}
