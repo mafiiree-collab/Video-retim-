@@ -1,0 +1,29 @@
+{
+  "id": "20261209-0075-ac",
+  "zaman": "2026-12-10 00:30:12",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "klasor",
+      "yol": "42 Nabil Ar-Rifai\/videolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "42 Nabil Ar-Rifai\/fotolar",
+      "durum": "tamam"
+    },
+    {
+      "islem": "klasor",
+      "yol": "42 Nabil Ar-Rifai\/metinler",
+      "durum": "tamam"
+    },
+    {
+      "islem": "zip_ac",
+      "arsiv": "Nabil_Ar_Rifai_uz_2-qism_037-114.zip",
+      "hedef": "42 Nabil Ar-Rifai",
+      "dosya_sayisi": 234,
+      "durum": "tamam"
+    }
+  ]
+}
