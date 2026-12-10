@@ -1,0 +1,15 @@
+{
+  "id": "20261210-0120-akindir",
+  "zaman": "2026-12-10 15:14:09",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "url_indir",
+      "hedef": "Muhammad_AbdulKareem_uz_002-030.zip",
+      "boyut": 231567589,
+      "sha256": "a90f2873344dcf22ec5feff6e9f39a04b0b5d2547eacb4c2ba8f15d7879917ab",
+      "dogrulandi": true,
+      "durum": "tamam"
+    }
+  ]
+}
