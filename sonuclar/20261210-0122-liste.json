@@ -1,0 +1,67 @@
+{
+  "id": "20261210-0122-liste",
+  "zaman": "2026-12-10 15:17:59",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "listele",
+      "yol": "41 Muhammad AbdulKareem",
+      "adet": 9,
+      "toplam_boyut": 231566621,
+      "dosyalar": [
+        {
+          "ad": "fotolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:28"
+        },
+        {
+          "ad": "metinler",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:28"
+        },
+        {
+          "ad": "videolar",
+          "tur": "klasor",
+          "tarih": "2026-12-10 00:28"
+        },
+        {
+          "ad": "002_Baqara_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 14:20",
+          "boyut": 204432787
+        },
+        {
+          "ad": "002_Baqara_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 14:20",
+          "boyut": 390
+        },
+        {
+          "ad": "002_Baqara_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 14:20",
+          "boyut": 58148
+        },
+        {
+          "ad": "030_Rum_Muhammad_AbdulKareem_uz.mp4",
+          "tur": "dosya",
+          "tarih": "2026-12-09 14:20",
+          "boyut": 27019556
+        },
+        {
+          "ad": "030_Rum_Muhammad_AbdulKareem_uz_baslik.txt",
+          "tur": "dosya",
+          "tarih": "2026-12-09 14:20",
+          "boyut": 384
+        },
+        {
+          "ad": "030_Rum_Muhammad_AbdulKareem_uz_kapak.jpg",
+          "tur": "dosya",
+          "tarih": "2026-12-09 14:20",
+          "boyut": 55356
+        }
+      ],
+      "durum": "tamam"
+    }
+  ]
+}
