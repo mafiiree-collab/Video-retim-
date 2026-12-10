@@ -3069,36 +3069,6 @@ public class ExplorerActivity extends Activity {
         return new LocalFs(base.getName(), base);
     }
 
-    /** Doğal sıralama: "2" < "10", büyük/küçük harf duyarsız. */
-    static int natural(String a, String b) {
-        int i = 0, j = 0, na = a.length(), nb = b.length();
-        while (i < na && j < nb) {
-            char ca = a.charAt(i), cb = b.charAt(j);
-            if (Character.isDigit(ca) && Character.isDigit(cb)) {
-                int si = i, sj = j;
-                while (si < na && a.charAt(si) == '0') si++;
-                while (sj < nb && b.charAt(sj) == '0') sj++;
-                int ei = si, ej = sj;
-                while (ei < na && Character.isDigit(a.charAt(ei))) ei++;
-                while (ej < nb && Character.isDigit(b.charAt(ej))) ej++;
-                int la = ei - si, lb = ej - sj;
-                if (la != lb) return la - lb;
-                for (int k = 0; k < la; k++) {
-                    int d = a.charAt(si + k) - b.charAt(sj + k);
-                    if (d != 0) return d;
-                }
-                i = ei;
-                j = ej;
-            } else {
-                int d = Character.toLowerCase(Character.toUpperCase(ca)) - Character.toLowerCase(Character.toUpperCase(cb));
-                if (d != 0) return d;
-                i++;
-                j++;
-            }
-        }
-        return (na - i) - (nb - j);
-    }
-
     private static boolean isMedia(VNode v) {
         String e = v.ext();
         return IMAGES.contains(e) || VIDEO.contains(e) || AUDIO.contains(e);
