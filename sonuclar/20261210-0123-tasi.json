@@ -1,0 +1,43 @@
+{
+  "id": "20261210-0123-tasi",
+  "zaman": "2026-12-10 15:18:05",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/002_Baqara_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/002_Baqara.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/002_Baqara_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/002_Baqara.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/002_Baqara_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/002_Baqara.jpg",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/030_Rum_Muhammad_AbdulKareem_uz.mp4",
+      "yeni": "41 Muhammad AbdulKareem\/videolar\/030_Rum.mp4",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/030_Rum_Muhammad_AbdulKareem_uz_baslik.txt",
+      "yeni": "41 Muhammad AbdulKareem\/metinler\/030_Rum.txt",
+      "durum": "tamam"
+    },
+    {
+      "islem": "tasi",
+      "eski": "41 Muhammad AbdulKareem\/030_Rum_Muhammad_AbdulKareem_uz_kapak.jpg",
+      "yeni": "41 Muhammad AbdulKareem\/fotolar\/030_Rum.jpg",
+      "durum": "tamam"
+    }
+  ]
+}
