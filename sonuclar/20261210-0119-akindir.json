@@ -1,0 +1,12 @@
+{
+  "id": "20261210-0119-akindir",
+  "zaman": "2026-12-10 15:12:50",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "url_indir",
+      "durum": "hata",
+      "mesaj": "Bilinmeyen işlem: 'url_indir'"
+    }
+  ]
+}
