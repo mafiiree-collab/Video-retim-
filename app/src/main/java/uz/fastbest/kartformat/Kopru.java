@@ -64,6 +64,118 @@ final class Kopru {
     private Kopru() {
     }
 
+    // ------------------------------------------------------------------ canlı durum (Claude ekranı ve bildirim)
+
+    /** Şu an yapılan iş; boştaysa null. */
+    static volatile String isAd;
+    /** Komut listesinde kaçıncı adım / toplam. */
+    static volatile int adim, adimToplam;
+    /** Bayt ilerlemesi (indirme, zip açma); bilinmiyorsa -1. */
+    static volatile long bayt = -1, baytToplam = -1;
+
+    private static void progress(long done, long total) {
+        bayt = done;
+        baytToplam = total;
+    }
+
+    /** Ekranda gösterilecek yüzde; bilinmiyorsa -1. */
+    static int percent() {
+        long b = bayt, t = baytToplam;
+        if (t > 0 && b >= 0) return (int) Math.min(100, b * 100 / t);
+        int a = adim, n = adimToplam;
+        if (n > 1) return Math.min(100, a * 100 / n);
+        return -1;
+    }
+
+    /** İşlem geçmişi (en yeni başta, en çok 100). */
+    static JSONArray history(Context c) {
+        try {
+            return new JSONArray(sp(c).getString("gecmis", "[]"));
+        } catch (JSONException e) {
+            return new JSONArray();
+        }
+    }
+
+    private static void addHistory(Context c, String id, JSONObject res) {
+        try {
+            JSONArray old = history(c), out = new JSONArray();
+            int ok = 0, bad = 0;
+            StringBuilder err = new StringBuilder();
+            JSONArray a = res.optJSONArray("sonuclar");
+            if (a != null) for (int i = 0; i < a.length(); i++) {
+                JSONObject o = a.optJSONObject(i);
+                if (o == null) continue;
+                if ("tamam".equals(o.optString("durum"))) ok++;
+                else {
+                    bad++;
+                    if (err.length() < 300) err.append(o.optString("islem")).append(": ")
+                            .append(o.optString("mesaj", o.optString("durum"))).append('\n');
+                }
+            } else if (res.has("hata")) {
+                bad++;
+                err.append(res.optString("hata"));
+            }
+            JSONObject h = new JSONObject().put("id", id).put("zaman", System.currentTimeMillis())
+                    .put("ozet", describeResult(res)).put("tamam", ok).put("hata", bad)
+                    .put("hatalar", err.toString().trim());
+            out.put(h);
+            for (int i = 0; i < old.length() && out.length() < 100; i++) out.put(old.get(i));
+            sp(c).edit().putString("gecmis", out.toString()).apply();
+        } catch (JSONException ignored) {
+        }
+    }
+
+    /** Sonucu insan diliyle tek satırda anlatır. */
+    private static String describeResult(JSONObject res) {
+        JSONArray a = res.optJSONArray("sonuclar");
+        if (a == null) return res.optString("hata", "?");
+        java.util.LinkedHashMap<String, Integer> cnt = new java.util.LinkedHashMap<>();
+        for (int i = 0; i < a.length(); i++) {
+            JSONObject o = a.optJSONObject(i);
+            if (o == null) continue;
+            String k = o.optString("islem");
+            cnt.put(k, (cnt.containsKey(k) ? cnt.get(k) : 0) + 1);
+        }
+        StringBuilder b = new StringBuilder();
+        for (java.util.Map.Entry<String, Integer> e : cnt.entrySet()) {
+            if (b.length() > 0) b.append(", ");
+            String n = nice(e.getKey());
+            b.append(e.getValue() > 1 ? e.getValue() + " × " + n : n);
+        }
+        if (a.length() == 1) {
+            JSONObject o = a.optJSONObject(0);
+            if (o != null) {
+                String y = o.optString("yol", o.optString("hedef", o.optString("arsiv", "")));
+                if (!y.isEmpty()) b.append(": ").append(y);
+            }
+        }
+        return b.toString();
+    }
+
+    static String nice(String op) {
+        switch (op) {
+            case "listele": return "listeleme";
+            case "ara": return "arama";
+            case "bilgi": return "bilgi";
+            case "adlandir": return "ad değiştirme";
+            case "tasi": return "taşıma";
+            case "kopyala": return "kopyalama";
+            case "klasor": return "klasör açma";
+            case "sil": return "silme";
+            case "zip_ac": return "zip açma";
+            case "zipla": return "zip yapma";
+            case "gonder": return "dosya gönderme";
+            case "indir": return "dosya alma";
+            case "url_indir": return "indirme";
+            case "zip_sil": return "zip silme";
+            case "oku": return "okuma";
+            case "yaz": return "düzenleme";
+            case "ozet": return "doğrulama";
+            case "guncelleme": return "güncelleme kontrolü";
+            default: return op;
+        }
+    }
+
     // ------------------------------------------------------------------ ayarlar
 
     static SharedPreferences sp(Context c) {
@@ -250,6 +362,18 @@ final class Kopru {
     /** Bir eşitleme turu. Çalışan komut sayısını döndürür. */
     static int sync(Context c) throws Exception {
         synchronized (LOCK) {
+            try {
+                return syncLocked(c);
+            } finally {
+                isAd = null;
+                adim = adimToplam = 0;
+                progress(-1, -1);
+            }
+        }
+    }
+
+    private static int syncLocked(Context c) throws Exception {
+        {
             if (token(c).isEmpty()) throw new IOException("GitHub token girilmemiş");
             SharedPreferences p = sp(c);
             Set<String> done = new HashSet<>(p.getStringSet("done", new HashSet<String>()));
@@ -267,6 +391,7 @@ final class Kopru {
                     JSONObject res = "onay".equals(karar.optString(id))
                             ? execute(c, id, list) : rejected(id, list);
                     putFile(c, "sonuclar/" + id + ".json", res.toString(2).getBytes("UTF-8"), "sonuç: " + id, true);
+                    addHistory(c, id, res);
                     log(c, id + ": " + ("onay".equals(karar.optString(id)) ? "onaylandı ve uygulandı" : "reddedildi"));
                     ran++;
                 }
@@ -332,6 +457,7 @@ final class Kopru {
                             .put("hata", "Komut JSON değil: " + e.getMessage());
                 }
                 putFile(c, "sonuclar/" + id + ".json", res.toString(2).getBytes("UTF-8"), "sonuç: " + id, true);
+                    addHistory(c, id, res);
                 log(c, id + ": " + summary(res));
                 done.add(id);
                 p.edit().putStringSet("done", new HashSet<>(done)).apply();
@@ -410,9 +536,17 @@ final class Kopru {
         JSONObject out = new JSONObject().put("id", id).put("zaman", now())
                 .put("cihaz", Build.MANUFACTURER + " " + Build.MODEL);
         JSONArray a = new JSONArray();
+        adimToplam = list.length();
         for (int i = 0; i < list.length(); i++) {
             JSONObject cmd = list.optJSONObject(i);
             JSONObject r = new JSONObject();
+            adim = i;
+            progress(-1, -1);
+            if (cmd != null) {
+                String y = cmd.optString("yol", cmd.optString("hedef", cmd.optString("url", "")));
+                if (y.contains("/")) y = y.substring(y.lastIndexOf('/') + 1);
+                isAd = nice(op(cmd)) + (y.isEmpty() ? "" : ": " + y);
+            }
             if (cmd == null) {
                 a.put(r.put("durum", "hata").put("mesaj", "Komut nesne değil"));
                 continue;
@@ -426,6 +560,7 @@ final class Kopru {
             }
             a.put(r);
         }
+        adim = list.length();
         return out.put("sonuclar", a);
     }
 
@@ -633,8 +768,14 @@ final class Kopru {
                     JSONArray skipped = new JSONArray();
                     try {
                         List<net.lingala.zip4j.model.FileHeader> hs = z.getFileHeaders();
-                        for (net.lingala.zip4j.model.FileHeader fh : hs) safe(d, fh.getFileName());
+                        long zt = 0, zd = 0;
                         for (net.lingala.zip4j.model.FileHeader fh : hs) {
+                            safe(d, fh.getFileName());
+                            zt += Math.max(0, fh.getUncompressedSize());
+                        }
+                        for (net.lingala.zip4j.model.FileHeader fh : hs) {
+                            progress(zd, zt);
+                            zd += Math.max(0, fh.getUncompressedSize());
                             File out = safe(d, fh.getFileName());
                             if (fh.isDirectory()) {
                                 out.mkdirs();
@@ -791,6 +932,11 @@ final class Kopru {
                 r.put("hedef", rel(t)).put("boyut", t.length()).put("sha256", got).put("dogrulandi", !want.isEmpty());
                 break;
             }
+            case "guncelleme": {
+                String m = Guncelle.check(c, true);
+                r.put("mesaj", m).put("yuklu", Guncelle.myName(c)).put("yuklu_kod", Guncelle.myCode(c));
+                break;
+            }
             case "zip_sil": {
                 File s = must(cmd.optString("yol"));
                 Set<String> ok = new HashSet<>(sp(c).getStringSet("acilan", new HashSet<String>()));
@@ -853,8 +999,20 @@ final class Kopru {
                 boolean append = code == 206 && have > 0;
                 InputStream in = new BufferedInputStream(h.getInputStream(), 1 << 16);
                 OutputStream os = new FileOutputStream(part, append);
+                long cl0 = -1;
                 try {
-                    pipe(in, os);
+                    cl0 = Long.parseLong(h.getHeaderField("Content-Length"));
+                } catch (RuntimeException ignored) {
+                }
+                long base = append ? have : 0, tot = cl0 > 0 ? cl0 + base : -1, done = base;
+                try {
+                    byte[] buf = new byte[1 << 16];
+                    int k;
+                    while ((k = in.read(buf)) > 0) {
+                        os.write(buf, 0, k);
+                        done += k;
+                        progress(done, tot);
+                    }
                 } finally {
                     os.close();
                     in.close();

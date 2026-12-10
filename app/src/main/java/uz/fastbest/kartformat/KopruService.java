@@ -49,7 +49,38 @@ public class KopruService extends Service {
         c.stopService(new Intent(c, KopruService.class));
     }
 
+    private final android.os.Handler ui = new android.os.Handler(android.os.Looper.getMainLooper());
+    private String lastText = "";
+    private boolean wasBusy;
+    /** Bir iş sürerken bildirimde ilerleme çubuğu gösterir. */
+    private final Runnable ticker = new Runnable() {
+        @Override
+        public void run() {
+            String is = Kopru.isAd;
+            if (is != null) {
+                wasBusy = true;
+                int pc = Kopru.percent();
+                String step = Kopru.adimToplam > 1 ? " (" + Math.min(Kopru.adim + 1, Kopru.adimToplam) + "/" + Kopru.adimToplam + ")" : "";
+                try {
+                    Notification.Builder b = builder("Claude çalışıyor: " + is + step);
+                    b.setProgress(100, Math.max(0, pc), pc < 0);
+                    ((NotificationManager) getSystemService(NOTIFICATION_SERVICE)).notify(NID, b.build());
+                } catch (RuntimeException ignored) {
+                }
+                ui.postDelayed(this, 1000);
+            } else {
+                if (wasBusy) show(lastText);
+                wasBusy = false;
+                ui.postDelayed(this, 1500);
+            }
+        }
+    };
+
     private Notification note(String text) {
+        return builder(text).build();
+    }
+
+    private Notification.Builder builder(String text) {
         if (Build.VERSION.SDK_INT >= 26) {
             NotificationChannel ch = new NotificationChannel(CH, "Claude köprüsü", NotificationManager.IMPORTANCE_LOW);
             ch.setShowBadge(false);
@@ -65,11 +96,11 @@ public class KopruService extends Service {
                 .setContentIntent(open)
                 .setOngoing(true)
                 .setOnlyAlertOnce(true)
-                .setShowWhen(false)
-                .build();
+                .setShowWhen(false);
     }
 
     private void show(String text) {
+        lastText = text;
         try {
             ((NotificationManager) getSystemService(NOTIFICATION_SERVICE)).notify(NID, note(text));
         } catch (RuntimeException ignored) {
@@ -89,6 +120,8 @@ public class KopruService extends Service {
             return START_NOT_STICKY;
         }
         alive = true;
+        ui.removeCallbacks(ticker);
+        ui.postDelayed(ticker, 1000);
         if (worker == null || !worker.isAlive()) {
             worker = new Thread(this::loop, "kopru");
             worker.start();
@@ -123,6 +156,7 @@ public class KopruService extends Service {
                     if (wl.isHeld()) wl.release();
                 }
                 int w = Kopru.waiting(this).length();
+                Guncelle.checkSometimes(this);
                 long per = period(this) / 1000;
                 show((n > 0 ? n + " komut uygulandı • " : "") + (w > 0 ? w + " onay bekliyor • " : "")
                         + "son kontrol " + hm + " • " + per + " sn'de bir");
@@ -154,6 +188,7 @@ public class KopruService extends Service {
     @Override
     public void onDestroy() {
         alive = false;
+        ui.removeCallbacks(ticker);
         synchronized (waiter) {
             waiter.notifyAll();
         }
