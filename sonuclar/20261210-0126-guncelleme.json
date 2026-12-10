@@ -1,0 +1,14 @@
+{
+  "id": "20261210-0126-guncelleme",
+  "zaman": "2026-12-10 16:16:10",
+  "cihaz": "OnePlus DN2103",
+  "sonuclar": [
+    {
+      "islem": "guncelleme",
+      "mesaj": "Yeni sürüm var: 8.27.0 (yüklü: 8.26.0)",
+      "yuklu": "8.26.0",
+      "yuklu_kod": 82,
+      "durum": "tamam"
+    }
+  ]
+}
