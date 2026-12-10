@@ -3069,12 +3069,70 @@ public class ExplorerActivity extends Activity {
         return new LocalFs(base.getName(), base);
     }
 
+    /** Doğal sıralama: "2" < "10", büyük/küçük harf duyarsız. */
+    static int natural(String a, String b) {
+        int i = 0, j = 0, na = a.length(), nb = b.length();
+        while (i < na && j < nb) {
+            char ca = a.charAt(i), cb = b.charAt(j);
+            if (Character.isDigit(ca) && Character.isDigit(cb)) {
+                int si = i, sj = j;
+                while (si < na && a.charAt(si) == '0') si++;
+                while (sj < nb && b.charAt(sj) == '0') sj++;
+                int ei = si, ej = sj;
+                while (ei < na && Character.isDigit(a.charAt(ei))) ei++;
+                while (ej < nb && Character.isDigit(b.charAt(ej))) ej++;
+                int la = ei - si, lb = ej - sj;
+                if (la != lb) return la - lb;
+                for (int k = 0; k < la; k++) {
+                    int d = a.charAt(si + k) - b.charAt(sj + k);
+                    if (d != 0) return d;
+                }
+                i = ei;
+                j = ej;
+            } else {
+                int d = Character.toLowerCase(Character.toUpperCase(ca)) - Character.toLowerCase(Character.toUpperCase(cb));
+                if (d != 0) return d;
+                i++;
+                j++;
+            }
+        }
+        return (na - i) - (nb - j);
+    }
+
+    private static boolean isMedia(VNode v) {
+        String e = v.ext();
+        return IMAGES.contains(e) || VIDEO.contains(e) || AUDIO.contains(e);
+    }
+
     private Comparator<VNode> comparator() {
+        return comparator(null);
+    }
+
+    private Comparator<VNode> comparator(final Map<String, String> music) {
         final String sort = prefs.getString("sort", "name");
         final boolean desc = prefs.getBoolean("desc", false);
         final boolean foldersFirst = prefs.getBoolean("foldersFirst", true);
+        final String media = prefs.getString("mediaSort", "def");
+        final String dirSort = prefs.getString("dirSort", "name");
         return (a, b) -> {
             if (foldersFirst && a.dir != b.dir) return a.dir ? -1 : 1;
+            if (a.dir && b.dir && !"name".equals(dirSort)) {
+                int r = Long.compare(a.modified, b.modified);
+                if (r == 0) r = natural(a.name, b.name);
+                return "new".equals(dirSort) ? -r : r;
+            }
+            if (!a.dir && !b.dir && !"def".equals(media) && isMedia(a) && isMedia(b)) {
+                int r = Long.compare(a.modified, b.modified);
+                if (r == 0) r = natural(a.name, b.name);
+                return "new".equals(media) ? -r : r;
+            }
+            if (music != null && !a.dir && !b.dir) {
+                String ka = music.get(a.path), kb = music.get(b.path);
+                if (ka != null && kb != null) {
+                    int r = natural(ka, kb);
+                    if (r != 0) return desc ? -r : r;
+                }
+            }
             int r;
             switch (sort) {
                 case "size":
@@ -3085,13 +3143,54 @@ public class ExplorerActivity extends Activity {
                     break;
                 case "type":
                     r = a.ext().compareTo(b.ext());
-                    if (r == 0) r = a.name.compareToIgnoreCase(b.name);
+                    if (r == 0) r = natural(a.name, b.name);
                     break;
                 default:
-                    r = a.name.compareToIgnoreCase(b.name);
+                    r = natural(a.name, b.name);
             }
+            if (r == 0 && !"name".equals(sort)) r = natural(a.name, b.name);
             return desc ? -r : r;
         };
+    }
+
+    /** Müzik dosyaları için sanatçı / albüm / parça no / başlık anahtarı (MediaStore'dan). */
+    private Map<String, String> musicKeys(List<VNode> list) {
+        if (!prefs.getBoolean("musicMeta", false)) return null;
+        String dir = null;
+        for (VNode v : list) {
+            if (v.dir || !AUDIO.contains(v.ext())) continue;
+            File f = v.fs.localFile(v);
+            if (f != null && f.getParentFile() != null) {
+                dir = f.getParentFile().getAbsolutePath();
+                break;
+            }
+        }
+        if (dir == null) return null;
+        Map<String, String> byFile = new HashMap<>();
+        try (Cursor cur = getContentResolver().query(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI,
+                new String[]{"_data", MediaStore.Audio.Media.ARTIST, MediaStore.Audio.Media.ALBUM,
+                        MediaStore.Audio.Media.TRACK, MediaStore.Audio.Media.TITLE},
+                "_data LIKE ?", new String[]{dir + "/%"}, null)) {
+            if (cur != null) while (cur.moveToNext()) {
+                String path = cur.getString(0);
+                if (path == null) continue;
+                String ar = cur.getString(1), al = cur.getString(2), ti = cur.getString(4);
+                int tr = cur.getInt(3);
+                byFile.put(path, (ar == null ? "~" : ar) + "\u0001" + (al == null ? "~" : al) + "\u0001"
+                        + String.format(Locale.ROOT, "%05d", tr) + "\u0001" + (ti == null ? "" : ti));
+            }
+        } catch (RuntimeException ignored) {
+            return null;
+        }
+        Map<String, String> out = new HashMap<>();
+        for (VNode v : list) {
+            if (v.dir) continue;
+            File f = v.fs.localFile(v);
+            if (f == null) continue;
+            String k = byFile.get(f.getAbsolutePath());
+            if (k != null) out.put(v.path, k);
+        }
+        return out.isEmpty() ? null : out;
     }
 
     private List<TNode> dirChildren(TNode parent, List<VNode> list) {
@@ -3104,7 +3203,7 @@ public class ExplorerActivity extends Activity {
             sorted.add(k);
             if (k.dir) dirs++; else files++;
         }
-        Collections.sort(sorted, comparator());
+        Collections.sort(sorted, comparator(musicKeys(sorted)));
         parent.dirs = dirs;
         parent.files = files;
         List<TNode> out = new ArrayList<>();
@@ -5222,24 +5321,89 @@ public class ExplorerActivity extends Activity {
         return out;
     }
 
+    /** X-plore tarzı sıralama penceresi: seçim anında uygulanır, pencere açık kalır. */
     private void askSort() {
-        final String[] keys = {"name", "size", "date", "type"};
-        String[] names = {"Ada göre", "Boyuta göre", "Tarihe göre", "Türe göre"};
-        String cur = prefs.getString("sort", "name");
-        int sel = 0;
-        for (int i = 0; i < keys.length; i++) if (keys[i].equals(cur)) sel = i;
-        final boolean desc = prefs.getBoolean("desc", false);
-        new L.Builder(this).setTitle("Sıralama")
-                .setSingleChoiceItems(names, sel, (d, w) -> {
-                    prefs.edit().putString("sort", keys[w]).apply();
-                    d.dismiss();
-                    reloadAll();
-                })
-                .setNeutralButton(desc ? "Artan sırala" : "Azalan sırala", (d, w) -> {
-                    prefs.edit().putBoolean("desc", !desc).apply();
-                    reloadAll();
-                })
-                .show();
+        final LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        final List<Runnable> sync = new ArrayList<>();
+        sortHeader(box, "Sıralama");
+        String[][] main = {{"name", "İsim"}, {"size", "Boyut"}, {"type", "Uzantı"}, {"date", "Tarih"}};
+        for (String[] o : main) sortRadio(box, sync, "sort", "name", o[0], o[1]);
+        sortLine(box);
+        sortCheck(box, sync, "desc", false, "Tersine çevir");
+        sortHeader(box, "Medya sıralama");
+        String[][] med = {{"def", "Varsayılan"}, {"old", "Zamana göre (önce eski)"}, {"new", "Zamana göre (önce yeni)"}};
+        for (String[] o : med) sortRadio(box, sync, "mediaSort", "def", o[0], o[1]);
+        sortHeader(box, "Müzik");
+        sortCheck(box, sync, "musicMeta", false, "Müziği üst veriye göre sırala");
+        sortHeader(box, "Klasörlere göre sıralama");
+        String[][] dir = {{"name", "İsim"}, {"old", "Zamana göre (önce eski)"}, {"new", "Zamana göre (önce yeni)"}};
+        for (String[] o : dir) sortRadio(box, sync, "dirSort", "name", o[0], o[1]);
+        sortLine(box);
+        sortCheck(box, sync, "foldersFirst", true, "Klasörler önce");
+        for (Runnable r : sync) r.run();
+        ScrollView sv = new ScrollView(this);
+        sv.addView(box);
+        new L.Builder(this).setView(sv).setPositiveButton("Kapat", null).show();
+    }
+
+    private void sortHeader(LinearLayout box, String t) {
+        TextView h = label(L.t(t), 15, MUTED);
+        h.setPadding(dp(20), dp(10), dp(20), dp(10));
+        h.setBackgroundColor(Theme.alpha(Theme.TXT, 0x10));
+        box.addView(h, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+    }
+
+    private void sortLine(LinearLayout box) {
+        View v = new View(this);
+        v.setBackgroundColor(Theme.alpha(Theme.TXT, 0x22));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(1));
+        lp.leftMargin = lp.rightMargin = dp(16);
+        box.addView(v, lp);
+    }
+
+    /** Solda yazı, sağda işaret; işaret TextView'ını döndürür. */
+    private TextView sortRow(LinearLayout box, String text, View.OnClickListener click) {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        row.setMinimumHeight(dp(56));
+        row.setPadding(dp(20), dp(6), dp(20), dp(6));
+        row.setOnClickListener(click);
+        TypedValue tv = new TypedValue();
+        if (getTheme().resolveAttribute(android.R.attr.selectableItemBackground, tv, true))
+            row.setBackgroundResource(tv.resourceId);
+        TextView t = label(L.t(text), 18, TEXT);
+        row.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        TextView m = label("", 24, MUTED);
+        m.setGravity(Gravity.CENTER);
+        row.addView(m, new LinearLayout.LayoutParams(dp(36), ViewGroup.LayoutParams.WRAP_CONTENT));
+        box.addView(row, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        return m;
+    }
+
+    private void setMark(TextView m, boolean on, boolean radio) {
+        m.setText(radio ? (on ? "◉" : "○") : (on ? "☑" : "☐"));
+        m.setTextColor(on ? ACCENT : MUTED);
+    }
+
+    private void sortRadio(LinearLayout box, List<Runnable> sync, final String key, final String def,
+                           final String val, String text) {
+        final TextView t = sortRow(box, text, v -> {
+            prefs.edit().putString(key, val).apply();
+            for (Runnable x : sync) x.run();
+            reloadAll();
+        });
+        sync.add(() -> setMark(t, val.equals(prefs.getString(key, def)), true));
+    }
+
+    private void sortCheck(LinearLayout box, List<Runnable> sync, final String key, final boolean def, String text) {
+        final TextView t = sortRow(box, text, v -> {
+            prefs.edit().putBoolean(key, !prefs.getBoolean(key, def)).apply();
+            for (Runnable x : sync) x.run();
+            reloadAll();
+        });
+        sync.add(() -> setMark(t, prefs.getBoolean(key, def), false));
     }
 
     private float fontScale() {
